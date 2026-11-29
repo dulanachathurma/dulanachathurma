@@ -120,7 +120,6 @@
 <br>
 <hr>
 <br>
-
 <!-- 🌐 OPEN SOURCE CONTRIBUTIONS -->
 <h2 align="center">🚀 Open-Source Engineering & Upstream Contributions</h2>
 
@@ -156,7 +155,7 @@ STANDARDS   : WCAG 2.1 AA · Unit & Regression Testing (Go/Vitest/Jest) · CLA/D
     <ul>
       <li>├─ <a href="https://github.com/wso2/oxygen-ui/pull/704"><b>[PR #704]</b></a> Architected enterprise <code>AIAssistant</code> &amp; Copilot component suite (WCAG 2.1 AA, Vitest, Storybook) → <code>wso2/oxygen-ui#704</code></li>
       <li>├─ <a href="https://github.com/wso2/apim-apps/pull/1437"><b>[PR #1437]</b></a> Refactored dynamic scope pagination &amp; hardened utility null-safety with Jest suites → <code>wso2/apim-apps#1437</code></li>
-      <li>├─ <a href="https://github.com/wso2/docs-is/pull/6442"><b>[PR #6442 – #6446]</b></a> Standardized Identity Server documentation headings to sentence case across <code>master</code> &amp; release branches (<code>6.1.0</code>–<code>5.11.0</code>) → <code>wso2/docs-is#6442</code></li>
+      <li>├─ <b>[PRs <a href="https://github.com/wso2/docs-is/pull/6442">#6442</a>, <a href="https://github.com/wso2/docs-is/pull/6443">#6443</a>, <a href="https://github.com/wso2/docs-is/pull/6444">#6444</a>, <a href="https://github.com/wso2/docs-is/pull/6445">#6445</a>, <a href="https://github.com/wso2/docs-is/pull/6446">#6446</a>]</b> Standardized Identity Server documentation headings to sentence case across <code>master</code> &amp; release branches (<code>6.1.0</code>–<code>5.11.0</code>) → <code>wso2/docs-is</code></li>
       <li>└─ <a href="https://github.com/ballerina-platform/ballerina-dev-website/pull/10487"><b>[PR #10487]</b></a> Improved official platform guides, resource references &amp; contributor templates → <code>ballerina-dev-website#10487</code></li>
     </ul>
   </li>
