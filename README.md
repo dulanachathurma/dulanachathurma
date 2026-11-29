@@ -1,6 +1,6 @@
 <!-- 🌟 HEADER SECTION (Auto-running Terminal SVG) 🌟 -->
 <div align="center">
-  <img src="assets/header.svg" width="100%" alt="Dulana Chathurma Terminal Header"/>
+  <img src="assets/header.svg" width="100%" alt="Dulana Chathurm Terminal Header"/>
 </div>
 <br><br>
 <div align="center">
