@@ -15,7 +15,7 @@
         <img src="https://github.com/user-attachments/assets/255391c9-5e74-4ce2-a7d9-969c3746686e" width="180px" style="border-radius: 50%; box-shadow: 0 0 20px rgba(10,31,94,0.8);" alt="Dulana Profile"/>
       </td>
       <td align="left" width="40%">
-        <h2>Hi there! 👋 I'm Dulana</h2>
+        <h2>Hi there! 👋 I'm Dulanaa</h2>
         <p>I blend <b>logical problem-solving</b> with <b>aesthetic UI/UX</b> to build robust software systems. Currently mastering Full-Stack Development while diving deep into the world of AI/ML.</p>
         <p>🎓 <b>Undergrad:</b> University of Kelaniya '29<br>
         🎯 <b>Goal:</b> 2027 SE / AI-ML Internship<br>
