@@ -61,7 +61,7 @@
 
 <div align="center">
 
-[![Review CV](https://img.shields.io/badge/📄_Executive_CV-0E75B6?style=for-the-badge&logo=googledrive&logoColor=white)](Dulana_Chathurma_Resume.pdf)
+[![Review CV](https://img.shields.io/badge/%20%20%20%20📄_Executive_CV___Dulana_Chathurma%20%20%20%20-0E75B6?style=for-the-badge&logo=googledrive&logoColor=white)](Dulana_Chathurma_Resume.pdf)
 
 </div>
 </div>
@@ -567,7 +567,7 @@ Open to <b>2027 Software Engineering &amp; AI/ML Internships</b>, cloud-native o
 </p>
 
 <div align="center">
-<h1><i>"First, solve the problem. Then, write the code." – John Johnson</i></h1>h1>
+<h5><i>"First, solve the problem. Then, write the code." – John Johnson</i></h5>
 </div>
 
 <br>
