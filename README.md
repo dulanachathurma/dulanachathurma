@@ -46,20 +46,18 @@
 <br>
 
 <div align="center">
-<table width="100%" cellpadding="14" cellspacing="0" border="1">
+<table width="100%" cellpadding="12" cellspacing="0" border="0">
   <tr>
-    <td width="28%" align="center" valign="middle" bgcolor="#eef6fb">
-      <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="190" alt="Auto-Typing Developer Animation" />
+    <td width="27%" align="center" valign="middle">
+      <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="195" alt="Auto-Typing Developer Animation" />
     </td>
-    <td width="72%" align="left" valign="middle" bgcolor="#ffffff">
-
-### `dulana@kelaniya` — Dulana Chathurma &nbsp; `UoK SE '29`
-
-[![Ranked #34 Sri Lanka](https://img.shields.io/badge/🏆_Ranked_%2334_Sri_Lanka-Top_Active_GitHub_Contributor_(2K%2B_Commits)-F59E0B?style=for-the-badge&logo=github&logoColor=white)](https://committers.top/sri_lanka)
-
-#### **BSc (Hons) Software Engineering Undergraduate @ University of Kelaniya**
-
-#### I am an **AI-Integrated Full-Stack & UI/UX Developer** working with **React**, **Node** and **Python** across **AI/ML**. I build end-to-end **AI-Integrated Full-Stack Web & UI/UX Platforms**, **Mobile Apps** (native Android with **Kotlin** & **Jetpack Compose** alongside cross-platform companions like ***HealthPulse AI***) and **AI/ML & Cloud-Native Systems**.
+    <td width="73%" align="center" valign="middle">
+      <a href="https://committers.top/sri_lanka" target="_blank">
+        <img src="./assets/about-card.svg" width="100%" alt="Dulana Chathurma Terminal Profile Card" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dulana-chathurma-97748331a/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dulanachathurma99@gmail.com)
@@ -67,21 +65,6 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-252F3F?style=for-the-badge&logo=vercel&logoColor=white)](https://dulanaportfolio.vercel.app/)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/94767574844)
 [![Review CV](https://img.shields.io/badge/📄_Executive_CV-0E75B6?style=for-the-badge&logo=googledrive&logoColor=white)](Dulana_Chathurma_Resume.pdf)
-
-![#0f172a](https://img.shields.io/badge/-0f172a?style=flat-square)
-![#ef4444](https://img.shields.io/badge/-ef4444?style=flat-square)
-![#10b981](https://img.shields.io/badge/-10b981?style=flat-square)
-![#f59e0b](https://img.shields.io/badge/-f59e0b?style=flat-square)
-![#3b82f6](https://img.shields.io/badge/-3b82f6?style=flat-square)
-![#8b5cf6](https://img.shields.io/badge/-8b5cf6?style=flat-square)
-![#06b6d4](https://img.shields.io/badge/-06b6d4?style=flat-square)
-![#e2e8f0](https://img.shields.io/badge/-e2e8f0?style=flat-square)
-
-> **`> status`** `--open-to` **"2027 Software Engineering & AI-ML Internships"**
-
-    </td>
-  </tr>
-</table>
 </div>
 
 <p align="right"><a href="#top">⬆️ Back to Top</a></p>
