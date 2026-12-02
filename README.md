@@ -48,10 +48,10 @@
 <div align="center">
 <table>
 <tr>
-<td align="center" width="32%">
-<img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="210px" alt="Auto-Typing Developer Animation"/>
+<td align="center" width="46%">
+<img src="./assets/about-me-neofetch.svg" width="100%" alt="Dulana Chathurma ASCII Portrait and Terminal Profile"/>
 </td>
-<td align="left" width="68%">
+<td align="left" width="54%">
 <p>
 <a href="https://committers.top/sri_lanka" target="_blank"><img src="https://img.shields.io/badge/🏆_Ranked_%2334_Sri_Lanka-Top_Active_GitHub_Contributor_(2K%2B_Commits)-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="Ranked #34 GitHub Contributor in Sri Lanka"/></a>
 </p>
