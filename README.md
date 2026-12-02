@@ -51,28 +51,78 @@
 <td align="center" width="30%" style="padding: 18px; vertical-align: middle;">
 <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="210px" alt="Auto-Typing Developer Animation"/>
 </td>
-<td align="left" width="70%" style="padding: 14px; vertical-align: middle;">
-<div style="background: rgba(255, 255, 255, 0.94); border: 1px solid #bfdbfe; border-radius: 12px; padding: 18px 20px;">
-<p style="margin-top: 0;">
-<a href="https://committers.top/sri_lanka" target="_blank"><img src="https://img.shields.io/badge/🏆_Ranked_%2334_Sri_Lanka-Top_Active_GitHub_Contributor_(2K%2B_Commits)-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="Ranked #34 GitHub Contributor in Sri Lanka"/></a>
-</p>
-<p style="color: #0f172a; line-height: 1.6;">
-I am a <b>BSc (Hons) Software Engineering Undergraduate @ University of Kelaniya</b> and an <b>AI-Integrated Full-Stack &amp; UI/UX Developer</b> working with <b>React</b>, <b>Node</b> and <b>Python</b> across <b>AI/ML</b>. I build end-to-end <b>AI-Integrated Full-Stack Web &amp; UI/UX Platforms</b>, <b>Mobile Apps</b> (native Android with <b>Kotlin</b> &amp; <b>Jetpack Compose</b> alongside cross-platform companions like <i><b>HealthPulse AI</b></i>) and <b>AI/ML &amp; Cloud-Native Systems</b>.
-</p>
-<p style="margin-bottom: 0;">
-<a href="https://www.linkedin.com/in/dulana-chathurma-97748331a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:dulanachathurma99@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://medium.com/@dulanachathurma99"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
-<a href="https://dulanaportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-252F3F?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://wa.me/94767574844"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
-<a href="Dulana_Chathurma_Resume.pdf" target="_blank"><img src="https://img.shields.io/badge/📄_Executive_CV-0E75B6?style=for-the-badge&logo=googledrive&logoColor=white" alt="Review CV"/></a>
-</p>
-</div>
+<td align="left" width="70%" style="padding: 16px; vertical-align: middle;">
+
+  <!-- Terminal Style Card Box -->
+  <div style="background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 14px; overflow: hidden; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);">
+    
+    <!-- Top Window Bar -->
+    <div style="background: #f1f5f9; border-bottom: 1px solid #e2e8f0; padding: 10px 18px; display: flex; justify-content: space-between; align-items: center;">
+      <span style="font-family: 'Courier New', Consolas, monospace; font-size: 13.5px; font-weight: 700; color: #475569;">
+        dulana@kelaniya: ~/about-me — profile
+      </span>
+      <span style="background: #e0f2fe; color: #0284c7; border: 1px solid #7dd3fc; border-radius: 999px; padding: 3px 12px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 12px; font-weight: 700;">
+        UoK SE '29
+      </span>
+    </div>
+
+    <!-- Main Content Body -->
+    <div style="background: #ffffff; padding: 20px 22px;">
+      
+      <!-- Rank Badge -->
+      <p style="margin-top: 0; margin-bottom: 14px;">
+        <a href="https://committers.top/sri_lanka" target="_blank">
+          <img src="https://img.shields.io/badge/🏆_Ranked_%2334_Sri_Lanka-Top_Active_GitHub_Contributor_(2K%2B_Commits)-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="Ranked #34 GitHub Contributor in Sri Lanka"/>
+        </a>
+      </p>
+
+      <!-- Terminal Title -->
+      <div style="font-family: 'Courier New', Consolas, monospace; font-size: 18px; font-weight: 800; margin-bottom: 12px; color: #0f172a;">
+        <span style="color: #0284c7;">dulana</span>@<span style="color: #d97706;">kelaniya</span> <span style="color: #94a3b8;">—</span> Dulana Chathurma
+      </div>
+
+      <!-- Bio Paragraph (Larger, Clear Font) -->
+      <p style="color: #1e293b; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; line-height: 1.75; margin-top: 0; margin-bottom: 18px;">
+        I am a <b style="color: #0284c7;">BSc (Hons) Software Engineering Undergraduate @ University of Kelaniya</b> and an <b style="color: #0f172a;">AI-Integrated Full-Stack &amp; UI/UX Developer</b> working with <b style="color: #0369a1;">React</b>, <b style="color: #15803d;">Node</b> and <b style="color: #b45309;">Python</b> across <b style="color: #0f172a;">AI/ML</b>. I build end-to-end <b style="color: #0f172a;">AI-Integrated Full-Stack Web &amp; UI/UX Platforms</b>, <b style="color: #0f172a;">Mobile Apps</b> (native Android with <b style="color: #7c3aed;">Kotlin</b> &amp; <b style="color: #7c3aed;">Jetpack Compose</b> alongside cross-platform companions like <i><b style="color: #0284c7;">HealthPulse AI</b></i>) and <b style="color: #0f172a;">AI/ML &amp; Cloud-Native Systems</b>.
+      </p>
+
+      <!-- Social Badges -->
+      <p style="margin-top: 0; margin-bottom: 18px; line-height: 2;">
+        <a href="https://www.linkedin.com/in/dulana-chathurma-97748331a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+        <a href="mailto:dulanachathurma99@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+        <a href="https://medium.com/@dulanachathurma99"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
+        <a href="https://dulanaportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-252F3F?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+        <a href="https://wa.me/94767574844"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
+        <a href="Dulana_Chathurma_Resume.pdf" target="_blank"><img src="https://img.shields.io/badge/📄_Executive_CV-0E75B6?style=for-the-badge&logo=googledrive&logoColor=white" alt="Review CV"/></a>
+      </p>
+
+      <!-- Neofetch Color Palette Blocks -->
+      <div style="margin-bottom: 12px;">
+        <span style="display: inline-block; width: 22px; height: 11px; background: #0f172a; border-radius: 3px; margin-right: 4px;"></span>
+        <span style="display: inline-block; width: 22px; height: 11px; background: #ef4444; border-radius: 3px; margin-right: 4px;"></span>
+        <span style="display: inline-block; width: 22px; height: 11px; background: #10b981; border-radius: 3px; margin-right: 4px;"></span>
+        <span style="display: inline-block; width: 22px; height: 11px; background: #f59e0b; border-radius: 3px; margin-right: 4px;"></span>
+        <span style="display: inline-block; width: 22px; height: 11px; background: #3b82f6; border-radius: 3px; margin-right: 4px;"></span>
+        <span style="display: inline-block; width: 22px; height: 11px; background: #8b5cf6; border-radius: 3px; margin-right: 4px;"></span>
+        <span style="display: inline-block; width: 22px; height: 11px; background: #06b6d4; border-radius: 3px; margin-right: 4px;"></span>
+        <span style="display: inline-block; width: 22px; height: 11px; background: #e2e8f0; border: 1px solid #cbd5e1; border-radius: 3px;"></span>
+      </div>
+
+      <!-- Terminal Status Prompt Footer -->
+      <div style="font-family: 'Courier New', Consolas, monospace; font-size: 14px; font-weight: 700; color: #334155; border-top: 1px dashed #e2e8f0; padding-top: 10px;">
+        <span style="color: #16a34a;">&gt; status</span> --open-to <span style="color: #b45309;">"2027 Software Engineering &amp; AI-ML Internships"</span>
+      </div>
+
+    </div>
+  </div>
+
 </td>
 </tr>
 </table>
 </div>
-
+<p align="right"><a href="#top">⬆️ Back to Top</a></p>
+<hr>
+<br>
 <!-- 🏛️ OPEN-SOURCE ARCHITECTURE -->
 <div id="open-source"></div>
 <h2 align="center">🏛️ Open-Source Engineering &amp; Upstream Contributions</h2>
