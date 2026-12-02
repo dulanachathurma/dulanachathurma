@@ -2,7 +2,7 @@
 """
 Live GitHub Analytics & Grade Generator
 Fetches real-time GitHub activity for dulanachathurma via GraphQL (with REST fallback),
-computes deterministic engineering grades, and regenerates:
+computes deterministic engineering grades and regenerates:
   - assets/stats-grade-card.svg
   - assets/commit-grade-chart.svg
 """

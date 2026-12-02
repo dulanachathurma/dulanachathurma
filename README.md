@@ -49,7 +49,7 @@
 <p>
 <a href="https://committers.top/sri_lanka" target="_blank"><img src="https://img.shields.io/badge/🏆_Ranked_%2334_Sri_Lanka-Top_Active_GitHub_Contributor_(2K%2B_Commits)-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="Ranked #34 GitHub Contributor in Sri Lanka"/></a>
 </p>
-<p>I build end-to-end <b>Full-Stack Web Platforms</b>, <b>Native Android &amp; Mobile Apps</b> (<b>Kotlin</b>, <b>Jetpack Compose</b>, &amp; cross-platform companions like <i>HealthPulse AI</i>), and <b>AI/ML &amp; Cloud-Native Systems</b>.</p>
+<p>I build end-to-end <b>Full-Stack Web Platforms</b>, <b>Native Android &amp; Mobile Apps</b> (<b>Kotlin</b>, <b>Jetpack Compose</b> &amp; cross-platform companions like <i>HealthPulse AI</i>) and <b>AI/ML &amp; Cloud-Native Systems</b>.</p>
 <p>
 <a href="https://www.linkedin.com/in/dulana-chathurma-97748331a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:dulanachathurma99@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -216,7 +216,7 @@
 <tr>
 <td width="33.3%" valign="top" align="center">
 <h3>💻 Languages</h3>
-<p><sub>Systems, object-oriented, web, and cloud-native integration languages.</sub></p>
+<p><sub>Systems, object-oriented, web and cloud-native integration languages.</sub></p>
 <p>
 <a href="https://skillicons.dev">
 <img src="https://skillicons.dev/icons?i=c,python,java,kotlin,js,ts,php,html,css&perline=5" alt="Languages" />
@@ -234,11 +234,11 @@
 <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,java" alt="Mobile Development" />
 </a>
 </p>
-<p><sub>Built native Android apps with <b>Kotlin</b>, <b>Jetpack Compose</b>, and <b>Java</b>.</sub></p>
+<p><sub>Built native Android apps with <b>Kotlin</b>, <b>Jetpack Compose</b> and <b>Java</b>.</sub></p>
 </td>
 <td width="33.3%" valign="top" align="center">
 <h3>🌐 Web Development</h3>
-<p><sub>Modern responsive interfaces, accessible design systems, and SPAs.</sub></p>
+<p><sub>Modern responsive interfaces, accessible design systems and SPAs.</sub></p>
 <p>
 <a href="https://skillicons.dev">
 <img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,js,ts,react,nextjs,nodejs,express,php&perline=6" alt="Web Development" />
@@ -249,7 +249,7 @@
 <tr>
 <td width="33.3%" valign="top" align="center">
 <h3>🗄️ Databases &amp; Backend</h3>
-<p><sub>Relational &amp; NoSQL schemas, RESTful APIs, and JVM/Node services.</sub></p>
+<p><sub>Relational &amp; NoSQL schemas, RESTful APIs and JVM/Node services.</sub></p>
 <p>
 <a href="https://skillicons.dev">
 <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,ktor,nodejs,express,php&perline=4" alt="Databases & Backend" />
@@ -258,7 +258,7 @@
 </td>
 <td width="33.3%" valign="top" align="center">
 <h3>🤖 AI &amp; Computer Vision</h3>
-<p><sub>Real-time vision pipelines, gesture tracking, and LLM orchestration.</sub></p>
+<p><sub>Real-time vision pipelines, gesture tracking and LLM orchestration.</sub></p>
 <p>
 <img src="https://img.shields.io/badge/OPENCV-COMPUTER%20VISION-592E00?style=for-the-badge&logo=opencv&logoColor=white&labelColor=592E00&color=F78104" alt="OpenCV" /><br>
 <img src="https://img.shields.io/badge/MEDIAPIPE-HAND%20%26%20GESTURE%20TRACKING-592E00?style=for-the-badge&logo=google&logoColor=white&labelColor=592E00&color=F78104" alt="MediaPipe" /><br>
@@ -268,7 +268,7 @@
 </td>
 <td width="33.3%" valign="top" align="center">
 <h3>🧰 Tools &amp; IDEs</h3>
-<p><sub>Source control, API testing, UI design, cloud hosting, and OS environments.</sub></p>
+<p><sub>Source control, API testing, UI design, cloud hosting and OS environments.</sub></p>
 <p>
 <a href="https://skillicons.dev">
 <img src="https://skillicons.dev/icons?i=vscode,androidstudio,git,github,postman,figma,apple,linux,aws,vercel&perline=5" alt="Tools & IDEs" />
@@ -306,7 +306,7 @@
 </td>
 <td width="50%" valign="top">
 <h3><b>🏥 HealthPulse AI — Mobile &amp; Web Companion</b></h3>
-<p>A full-stack trilingual (English, Sinhala, and Tamil) health platform featuring real-time BMI analytics, symptom-based doctor recommendations, health vitals tracking, and persistent user profile management.</p>
+<p>A full-stack trilingual (English, Sinhala and Tamil) health platform featuring real-time BMI analytics, symptom-based doctor recommendations, health vitals tracking and persistent user profile management.</p>
 <p>
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
 <img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
@@ -336,7 +336,7 @@
 </td>
 <td width="50%" valign="top">
 <h3><b>💻 Bare-Metal x86 Operating System</b></h3>
-<p>A custom-built bare-metal x86 operating system featuring a bootloader, round-robin process scheduler, multithreading, physical memory management (PMM and heap), and a RAM disk file system.</p>
+<p>A custom-built bare-metal x86 operating system featuring a bootloader, round-robin process scheduler, multithreading, physical memory management (PMM and heap) and a RAM disk file system.</p>
 <p>
 <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
 <img src="https://img.shields.io/badge/Assembly-525252?style=flat-square" alt="Assembly" />
@@ -364,7 +364,7 @@
 </td>
 <td width="50%" valign="top">
 <h3><b>✨ SriSeta Astrology Platform</b></h3>
-<p>A full-stack, AI-powered digital astrology platform featuring real-time Sinhala horoscope generation via Google Gemini, automated web scraping, JWT authentication, and seamless consultation booking.</p>
+<p>A full-stack, AI-powered digital astrology platform featuring real-time Sinhala horoscope generation via Google Gemini, automated web scraping, JWT authentication and seamless consultation booking.</p>
 <p>
 <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
@@ -381,7 +381,7 @@
 <tr>
 <td colspan="2" align="center" valign="top">
 <h3><b>👨‍💻 Personal Portfolio</b></h3>
-<p>My personal portfolio website showcasing my software engineering projects, technical skills, and development experience through a clean, responsive interface.</p>
+<p>My personal portfolio website showcasing my software engineering projects, technical skills and development experience through a clean, responsive interface.</p>
 <p>
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
@@ -414,7 +414,7 @@
 </td>
 <td width="50%" valign="top">
 <h3><b>⚡ My-CRUD-App (CS50x Capstone)</b></h3>
-<p>A full-stack dynamic CRUD web application built to fulfill the CS50x Final Project requirement, featuring complete RESTful resource routing, state synchronization, and clean database logic.</p>
+<p>A full-stack dynamic CRUD web application built to fulfill the CS50x Final Project requirement, featuring complete RESTful resource routing, state synchronization and clean database logic.</p>
 <p>
 <img src="https://img.shields.io/badge/CS50x-Final_Project-A51C30?style=flat-square&logo=harvard&logoColor=white" alt="CS50x" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
@@ -430,7 +430,7 @@
 <tr>
 <td width="50%" valign="top">
 <h3><b>🚗 AutoPartsLanka — Spare Parts System</b></h3>
-<p>A full-stack vehicle spare parts e-commerce and management system designed to streamline inventory, product catalog, and order processes.</p>
+<p>A full-stack vehicle spare parts e-commerce and management system designed to streamline inventory, product catalog and order processes.</p>
 <p>
 <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
@@ -458,7 +458,7 @@
 <tr>
 <td width="50%" valign="top">
 <h3><b>🐾 Pet Care Management System</b></h3>
-<p>A full-stack web application for booking and managing pet care services, including grooming, bathing, and veterinary care.</p>
+<p>A full-stack web application for booking and managing pet care services, including grooming, bathing and veterinary care.</p>
 <p>
 <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
@@ -470,7 +470,7 @@
 </td>
 <td width="50%" valign="top">
 <h3><b>🎓 CS50x Harvard Final Project</b></h3>
-<p>Official Harvard CS50x 2026 final project submission repository demonstrating full-stack architecture, database integration, and clean engineering documentation.</p>
+<p>Official Harvard CS50x 2026 final project submission repository demonstrating full-stack architecture, database integration and clean engineering documentation.</p>
 <p>
 <img src="https://img.shields.io/badge/Harvard-CS50x_2026-A51C30?style=flat-square&logo=harvard&logoColor=white" alt="Harvard CS50x" />
 <img src="https://img.shields.io/badge/Grade-100%25-brightgreen?style=flat-square" alt="Grade 100%" />
@@ -496,7 +496,7 @@
 <tr>
 <td align="center" width="100%">
 <h3><b>🎓 CS50x: Introduction to Computer Science</b> — Harvard University</h3>
-<p>Demonstrated mastery over core Computer Science fundamentals, algorithms, memory management, data structures, SQL databases, and full-stack web applications.</p>
+<p>Demonstrated mastery over core Computer Science fundamentals, algorithms, memory management, data structures, SQL databases and full-stack web applications.</p>
 <p>
 <a href="https://cs50.harvard.edu/certificates/87a1555a-8309-4d27-b21c-8bb26f881e10" target="_blank">
 <img src="https://img.shields.io/badge/CS50x-Harvard_Verified_Certificate-A51C30?style=for-the-badge&logo=harvard&logoColor=white" alt="CS50x Certificate"/>
@@ -550,7 +550,7 @@
 <h2 align="center">✉️ Connect &amp; Explore Portfolio</h2>
 
 <p align="center">
-Open to <b>2027 Software Engineering &amp; AI/ML Internships</b>, cloud-native open-source collaboration, and full-stack product engineering.
+Open to <b>2027 Software Engineering &amp; AI/ML Internships</b>, cloud-native open-source collaboration and full-stack product engineering.
 </p>
 
 <p align="center">
