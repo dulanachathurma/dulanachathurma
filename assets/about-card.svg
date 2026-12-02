@@ -34,7 +34,7 @@
 
   <!-- Rank Banner -->
   <rect x="48" y="108" width="744" height="50" rx="10" fill="#fef3c7" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="1.2"/>
-  <text x="68" y="140" fill="#92400e" class="sans" font-size="19.5" font-weight="700">🏆 Ranked #34 Sri Lanka • Top Active GitHub Contributor (2K+ Commits)</text>
+  <text x="68" y="140" fill="#92400e" class="sans" font-size="19.5" font-weight="700">🏆 Ranked #27 Sri Lanka • Top Active GitHub Contributor (2K+ Commits)</text>
 
   <!-- Heading -->
   <text x="48" y="210" class="mono" font-size="29" font-weight="700">
