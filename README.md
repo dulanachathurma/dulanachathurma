@@ -48,7 +48,7 @@
 <div align="center">
 <table width="100%" cellpadding="8" cellspacing="8" border="0">
   <tr>
-    <td width="26%" align="center" valign="middle" bgcolor="#f7f4e1">
+    <td width="28%" align="center" valign="middle" bgcolor="#f7f4e1">
       <table width="100%" cellpadding="12" cellspacing="0" border="1" bordercolor="#7dd3fc" bgcolor="#ffffff">
         <tr>
           <td bgcolor="#f1f5f9" align="left">
@@ -70,7 +70,7 @@
         </tr>
       </table>
     </td>
-    <td width="74%" align="center" valign="middle">
+    <td width="72%" align="center" valign="middle">
       <a href="https://committers.top/sri_lanka" target="_blank">
         <img src="./assets/about-card.svg" width="100%" alt="Dulana Chathurma Terminal Profile Card" />
       </a>
