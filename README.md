@@ -36,31 +36,19 @@
 <div align="center">
 <table>
 <tr>
-<td align="center" width="30%">
-<img src="https://github.com/user-attachments/assets/255391c9-5e74-4ce2-a7d9-969c3746686e" width="180px" style="border-radius: 50%; box-shadow: 0 8px 24px rgba(15,23,42,0.18);" alt="Dulana Profile"/>
+<td align="center" width="38%">
+<img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="240px" alt="Auto-Typing Developer Animation"/>
 </td>
-<td align="left" width="40%">
+<td align="left" width="62%">
 <h3>Hi there! 👋 I'm Dulana</h3>
 <p>I blend <b>logical problem-solving</b> with <b>aesthetic UI/UX</b> to build robust software systems. Currently mastering Full-Stack Development while diving deep into the world of AI/ML.</p>
 <p>🎓 <b>Undergrad:</b> University of Kelaniya — BSc (Hons) Software Engineering '29<br>
 🎯 <b>Goal:</b> 2027 SE / AI-ML Internship<br>
 💡 <b>Philosophy:</b> <i>"Code is poetry, logic is art."</i></p>
 </td>
-<td align="center" width="30%">
-<img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="220px" alt="Coding GIF"/>
-</td>
 </tr>
 </table>
 </div>
-
-<!-- 🌐 SOCIAL CONNECT & RESUME -->
-<p align="center">
-<a href="https://www.linkedin.com/in/dulana-chathurma-97748331a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:dulanachathurma99@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://medium.com/@dulanachathurma99"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
-<a href="https://dulanaportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-252F3F?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://wa.me/94767574844"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
-</p>
 
 <p align="center">
 <a href="Dulana_Chathurma_Resume.pdf" target="_blank"><img src="https://img.shields.io/badge/📄_Review_Executive_CV-0E75B6?style=for-the-badge&logo=googledrive&logoColor=white" alt="Review CV"/></a>
@@ -518,24 +506,30 @@
 <hr>
 <br>
 
-<!-- 📊 ANALYTICS & LIVE COMMIT / GRADE BAR CHART -->
+<!-- 📊 ANALYTICS: STATS & GRADE CARD (TOP) + STREAK CARD (BELOW) -->
 <div id="analytics"></div>
 <h2 align="center">📊 Engineering Analytics &amp; Grade Matrix</h2>
 
 <div align="center">
-<img src="assets/stats-grade-card.svg" width="540" alt="Dulana Chathurma's Live GitHub Stats and Engineering Grade"/>
+  <img src="assets/stats-grade-card.svg" width="520" alt="Dulana GitHub Stats & Grade Card"/>
 </div>
 
 <br>
 
 <div align="center">
-<img src="assets/commit-grade-chart.svg" width="100%" alt="Live Commit Activity and Engineering Grade Bar Chart"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dulanachathurma&theme=dark&background=151515&border=30363d&ring=ff9800&fire=ff9800&currStreakLabel=ff9800" height="190" alt="Dulana GitHub Streak Stats"/>
 </div>
 
 <br>
 
 <div align="center">
-<a href="https://wakatime.com/@f3e20f11-b2d0-4443-8ac3-f774b2d759a8"><img src="assets/wakatime-btn.svg" width="400" alt="WakaTime Stats Button"/></a>
+  <img src="assets/commit-grade-chart.svg" width="100%" alt="Live Commit Activity and Engineering Grade Bar Chart"/>
+</div>
+
+<br>
+
+<div align="center">
+  <a href="https://wakatime.com/@f3e20f11-b2d0-4443-8ac3-f774b2d759a8"><img src="assets/wakatime-btn.svg" width="400" alt="WakaTime Stats Button"/></a>
 </div>
 
 <p align="right"><a href="#top">⬆️ Back to Top</a></p>
