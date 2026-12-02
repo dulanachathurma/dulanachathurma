@@ -120,84 +120,50 @@
 <br>
 <hr>
 <br>
-
 <!-- 🌐 OPEN SOURCE CONTRIBUTIONS -->
 <h2 align="center">🚀 Open-Source Engineering & Upstream Contributions</h2>
 
-<p align="center">
-  <b>Focused on Cloud-Native Tooling (CNCF), Enterprise UI Systems, API Management &amp; Algorithms</b><br/>
-  <sub>Verified upstream pull requests across production codebases, test suites, and technical documentation</sub>
-</p>
-
 <div align="center">
-<table>
-  <thead>
-    <tr>
-      <th align="left">Organization / Project</th>
-      <th align="left">Key Contributions &amp; Technical Impact</th>
-      <th align="left">Stack &amp; Standards</th>
-      <th align="center">Pull Requests</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>
-        <b>CNCF OpenChoreo</b><br/>
-        <sub>Cloud-Native Platform</sub>
-      </td>
-      <td>
-        • Enforced duplicate release binding checks during environment promotion in the <code>occ</code> CLI (Issue <a href="https://github.com/openchoreo/openchoreo/issues/5640">#5640</a>).<br/>
-        • Added <code>stdin</code> (<code>-f -</code>) streaming and <code>--dry-run</code> validation support to <code>occ apply</code>.<br/>
-        • Added <code>resource.name</code> condition evaluation for fine-grained secret authorization policies.
-      </td>
-      <td>
-        <code>Go</code> <code>CLI</code> <code>AuthZ</code> <code>CNCF</code>
-      </td>
-      <td align="center">
-        <a href="https://github.com/openchoreo/openchoreo/pull/5510"><b>#5510</b></a> <sub>(Merged)</sub><br/>
-        <a href="https://github.com/openchoreo/openchoreo/pull/5430"><b>#5430</b></a><br/>
-        <a href="https://github.com/openchoreo/openchoreo/pull/5509"><b>#5509</b></a>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <b>WSO2</b><br/>
-        <sub>Enterprise Identity, API &amp; UI</sub>
-      </td>
-      <td>
-        • Architected enterprise <code>AIAssistant</code> &amp; Copilot UI components in <code>oxygen-ui</code> with Storybook stories and unit tests.<br/>
-        • Refactored dynamic scope pagination and improved null-safety utilities in <code>apim-apps</code> with Jest test coverage.<br/>
-        • Standardized Identity Server docs headings across <code>master</code> and release branches (<code>6.1.0</code>–<code>5.11.0</code>) and updated Ballerina guides.
-      </td>
-      <td>
-        <code>React</code> <code>TypeScript</code> <code>WCAG 2.1 AA</code><br/>
-        <code>Vitest</code> <code>Jest</code> <code>Storybook</code>
-      </td>
-      <td align="center">
-        <a href="https://github.com/wso2/oxygen-ui/pull/704"><b>#704</b></a> (UI)<br/>
-        <a href="https://github.com/wso2/apim-apps/pull/1437"><b>#1437</b></a> (APIM)<br/>
-        <a href="https://github.com/wso2/docs-is/pull/6442">#6442</a>–<a href="https://github.com/wso2/docs-is/pull/6446">#6446</a> (Docs)<br/>
-        <a href="https://github.com/ballerina-platform/ballerina-dev-website/pull/10487">#10487</a> (Ballerina)
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <b>Doocs LeetCode</b><br/>
-        <sub>36k+ ⭐ Community Repo</sub>
-      </td>
-      <td>
-        • Contributed an optimal <code>O(n)</code> Dynamic Programming solution for the <i>Trapping Rain Water</i> problem.
-      </td>
-      <td>
-        <code>Algorithms</code> <code>Dynamic Programming</code> <code>O(n)</code>
-      </td>
-      <td align="center">
-        <a href="https://github.com/doocs/leetcode/pull/6231"><b>#6231</b></a> <sub>(Merged)</sub>
-      </td>
-    </tr>
-  </tbody>
-</table>
+<code>root@fedora:~# journalctl -u oss-contributions.service --no-pager</code>
+<br /><br />
+<img src="https://github.com/dulanachathurma/dulanachathurma/blob/main/assets/oss-dashboard.svg?raw=true" alt="Open Source Telemetry Dashboard" width="100%" />
 </div>
+
+<br>
+
+<pre>
+FOCUS_AREAS : Cloud-Native (CNCF) | Enterprise Design Systems | API Management
+STANDARDS : WCAG 2.1 AA · Unit & Regression Testing (Go/Vitest/Jest) · CLA/DCO
+</pre>
+
+<ul>
+<li><b>[MERGED]</b> $\color{#00ADD8}{\textsf{\textbf{CNCF OpenChoreo}}}$ — Merged <b>PR #5510</b> (<code>02b2ca3</code>) &amp; upstream Go contributions across <code>occ</code> CLI, API &amp; AuthZ
+<ul>
+<li>├─ <a href="https://github.com/openchoreo/openchoreo/pull/5510"><b>[PR #5510 · MERGED]</b></a> Enforced duplicate release binding detection during environment promotion in <code>occ</code> CLI (Issue <a href="https://github.com/openchoreo/openchoreo/issues/5640">#5640</a>) → <code>openchoreo#5510</code></li>
+<li>├─ <a href="https://github.com/openchoreo/openchoreo/pull/5430"><b>[PR #5430]</b></a> Implemented <code>stdin</code> (<code>-f -</code>) streaming &amp; <code>--dry-run</code> validation for <code>occ apply</code> in Go → <code>openchoreo#5430</code></li>
+<li>└─ <a href="https://github.com/openchoreo/openchoreo/pull/5509"><b>[PR #5509]</b></a> Added <code>resource.name</code> condition evaluation for fine-grained secret authorization policies → <code>openchoreo#5509</code></li>
+</ul>
+</li>
+<br>
+<li><b>[MERGED]</b> $\color{#FFA116}{\textsf{\textbf{Doocs LeetCode}}}$ <b>(36k+ ⭐)</b> — Ranked <b>#22 Global Contributor</b>
+<ul>
+<li>└─ <a href="https://github.com/doocs/leetcode/pull/6231"><b>[PR #6231 · MERGED]</b></a> Optimal O(n) Dynamic Programming solution for Trapping Rain Water → <code>doocs/leetcode#6231</code></li>
+</ul>
+</li>
+<br>
+<li><b>[UPSTREAM]</b> $\color{#FF7300}{\textsf{\textbf{WSO2}}}$ — 8 upstream contributions across <code>wso2/oxygen-ui</code>, <code>wso2/apim-apps</code>, <code>wso2/docs-is</code> &amp; <code>ballerina-platform</code>
+<ul>
+<li>├─ <a href="https://github.com/wso2/oxygen-ui/pull/704"><b>[PR #704]</b></a> Architected enterprise <code>AIAssistant</code> &amp; Copilot component suite (WCAG 2.1 AA, Vitest, Storybook) → <code>wso2/oxygen-ui#704</code></li>
+<li>├─ <a href="https://github.com/wso2/apim-apps/pull/1437"><b>[PR #1437]</b></a> Refactored dynamic scope pagination &amp; hardened utility null-safety with Jest suites → <code>wso2/apim-apps#1437</code></li>
+<li>├─ <b>[PRs <a href="https://github.com/wso2/docs-is/pull/6442">#6442</a>, <a href="https://github.com/wso2/docs-is/pull/6443">#6443</a>, <a href="https://github.com/wso2/docs-is/pull/6444">#6444</a>, <a href="https://github.com/wso2/docs-is/pull/6445">#6445</a>, <a href="https://github.com/wso2/docs-is/pull/6446">#6446</a>]</b> Standardized Identity Server documentation headings to sentence case across <code>master</code> &amp; release branches (<code>6.1.0</code>–<code>5.11.0</code>) → <code>wso2/docs-is</code></li>
+<li>└─ <a href="https://github.com/ballerina-platform/ballerina-dev-website/pull/10487"><b>[PR #10487]</b></a> Improved official platform guides, resource references &amp; contributor templates → <code>ballerina-dev-website#10487</code></li>
+</ul>
+</li>
+</ul>
+
+<br>
+<hr>
+<br>
 
 <!-- 🏗️ FEATURED PROJECTS (BENTO BOX GRID UI) -->
 <h2 align="center">🔥 Featured Engineering Projects</h2>
@@ -412,4 +378,3 @@
 <div align="center">
 <img src="assets/footer.svg" width="100%" alt="Dulana Chathurma Footer"/>
 </div>
-
