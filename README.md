@@ -127,7 +127,7 @@
 
 <p align="center">
 <b>Focus:</b> Cloud-Native (CNCF) · Enterprise Design Systems · API Management<br>
-<b>Quality & Compliance:</b> WCAG 2.1 AA · Unit &amp; Regression Testing (Go / Vitest / Jest) · CLA &amp; DCO
+<b>Quality &amp; Compliance:</b> WCAG 2.1 AA · Unit &amp; Regression Testing (Go / Vitest / Jest) · CLA &amp; DCO
 </p>
 
 <div align="center">
@@ -342,7 +342,6 @@
 
 <div align="center">
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dulanachathurma&theme=default" alt="Profile Details" width="700px"/><br><br>
-<img src="https://github-readme-stats.vercel.app/api?username=dulanachathurma&show_icons=true&theme=default&include_all_commits=true&count_private=true" alt="Dulana's GitHub Stats" width="450px"/><br><br>
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=dulanachathurma&theme=default" alt="GitHub Streak" width="500px"/>
 </div>
 
