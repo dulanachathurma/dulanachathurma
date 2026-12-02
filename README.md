@@ -48,28 +48,11 @@
 <div align="center">
 <table width="100%">
 <tr>
-<td width="32%" valign="middle" align="center" bgcolor="#f7f4e1">
-<table width="100%" border="2" bordercolor="#7dd3fc" bgcolor="#ffffff">
-<tr>
-<td align="left" bgcolor="#f1f5f9">
-<sub><b>🔴 🟡 🟢 &nbsp;&nbsp; ~/cv — runner</b></sub>
+<td width="33%" valign="middle" align="center">
+<a href="Dulana_Chathurma_Resume.pdf" target="_blank"><img src="./assets/cv-terminal-card.svg?v=4" width="100%" alt="Dulana Chathurma — Executive CV Terminal Card"/></a>
 </td>
-</tr>
-<tr>
-<td align="center" bgcolor="#ffffff">
-<br>
-<img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="215" alt="Auto-Typing Developer Animation"/>
-<br><br>
-<a href="Dulana_Chathurma_Resume.pdf" target="_blank"><img src="https://img.shields.io/badge/📄_EXECUTIVE_CV-0E75B6?style=for-the-badge&logo=googledrive&logoColor=white" alt="Executive CV"/></a>
-<br><br>
-<code>&gt; ready --resume.pdf</code>
-<br><br>
-</td>
-</tr>
-</table>
-</td>
-<td width="68%" valign="middle" align="center">
-<a href="https://committers.top/sri_lanka" target="_blank"><img src="./assets/about-card.svg?v=3" width="100%" alt="Dulana Chathurma — Ranked #34 Sri Lanka Developer Profile Card"/></a>
+<td width="67%" valign="middle" align="center">
+<a href="https://committers.top/sri_lanka" target="_blank"><img src="./assets/about-card.svg?v=4" width="100%" alt="Dulana Chathurma — Ranked #34 Sri Lanka Developer Profile Card"/></a>
 </td>
 </tr>
 </table>
