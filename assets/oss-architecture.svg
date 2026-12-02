@@ -2,22 +2,51 @@
   <defs>
     <linearGradient id="canvasBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#f8fafc" />
-      <stop offset="55%" stop-color="#f1f5f9" />
+      <stop offset="32%" stop-color="#e0f2fe" />
+      <stop offset="68%" stop-color="#e2e8f0" />
+      <stop offset="100%" stop-color="#cbd5e1" />
+    </linearGradient>
+
+    <linearGradient id="mergedContainerGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dcfce7" stop-opacity="0.92" />
+      <stop offset="55%" stop-color="#d1fae5" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#bbf7d0" stop-opacity="0.92" />
+    </linearGradient>
+
+    <linearGradient id="brightGreenPill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+
+    <linearGradient id="brightBluePill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+
+    <linearGradient id="yellowGrayMergedCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef9c3" />
+      <stop offset="52%" stop-color="#f1f5f9" />
       <stop offset="100%" stop-color="#e2e8f0" />
     </linearGradient>
 
+    <linearGradient id="yellowGrayActiveCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fefce8" />
+      <stop offset="55%" stop-color="#f1f5f9" />
+      <stop offset="100%" stop-color="#cbd5e1" />
+    </linearGradient>
+
     <linearGradient id="mergeFlow" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#10b981" stop-opacity="0" />
+      <stop offset="0%" stop-color="#059669" stop-opacity="0" />
       <stop offset="50%" stop-color="#10b981" stop-opacity="0.95" />
-      <stop offset="100%" stop-color="#34d399" stop-opacity="0" />
+      <stop offset="100%" stop-color="#059669" stop-opacity="0" />
     </linearGradient>
 
     <pattern id="dotMatrix" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="14" cy="14" r="1" fill="#94a3b8" fill-opacity="0.28" />
+      <circle cx="14" cy="14" r="1" fill="#64748b" fill-opacity="0.24" />
     </pattern>
 
     <filter id="softCard" x="-5%" y="-8%" width="110%" height="120%">
-      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06" />
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.08" />
     </filter>
 
     <filter id="pulseGlow" x="-30%" y="-30%" width="160%" height="160%">
@@ -35,31 +64,31 @@
   </defs>
 
   
-  <rect x="4" y="4" width="1052" height="632" rx="24" fill="url(#canvasBg)" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="4" y="4" width="1052" height="632" rx="24" fill="url(#canvasBg)" stroke="#94a3b8" stroke-width="1.5" />
   <rect x="4" y="4" width="1052" height="632" rx="24" fill="url(#dotMatrix)" />
 
   
-  <g transform="translate(392, 20)">
-    <rect x="0" y="0" width="276" height="22" rx="11" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1" />
-    <text x="138" y="14.5" text-anchor="middle" fill="#1d4ed8" class="mono" font-size="10" font-weight="700" letter-spacing="0.7">UPSTREAM ENGINEERING ARCHITECTURE</text>
+  <g transform="translate(366, 18)">
+    <rect x="0" y="0" width="328" height="24" rx="12" fill="#f0f9ff" stroke="#93c5fd" stroke-width="1" />
+    <text x="164" y="16" text-anchor="middle" fill="#1d4ed8" class="mono" font-size="11.5" font-weight="700" letter-spacing="0.6">UPSTREAM ENGINEERING ARCHITECTURE</text>
   </g>
-  <text x="530" y="68" text-anchor="middle" fill="#0f172a" class="sans" font-size="24" font-weight="800" letter-spacing="-0.4">
+  <text x="530" y="67" text-anchor="middle" fill="#0f172a" class="sans" font-size="26" font-weight="800" letter-spacing="-0.4">
     Open-Source Engineering &amp; Upstream Contributions
   </text>
-  <text x="530" y="90" text-anchor="middle" fill="#475569" class="sans" font-size="13" font-weight="500">
+  <text x="530" y="90" text-anchor="middle" fill="#475569" class="sans" font-size="14.5" font-weight="500">
     Production Go CLIs  •  Enterprise React Design Systems  •  API Portals  •  Multi-Release Docs
   </text>
 
   
-  <g transform="translate(240, 108)" filter="url(#softCard)">
-    <rect x="0" y="0" width="580" height="50" rx="14" fill="#0f172a" />
-    <circle cx="26" cy="25" r="5" fill="#10b981">
+  <g transform="translate(220, 106)" filter="url(#softCard)">
+    <rect x="0" y="0" width="620" height="52" rx="14" fill="#0f172a" />
+    <circle cx="26" cy="26" r="5.5" fill="#10b981">
       <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite" />
     </circle>
-    <text x="42" y="22" fill="#f8fafc" class="sans" font-size="13.5" font-weight="700">
+    <text x="44" y="22.5" fill="#f8fafc" class="sans" font-size="15.5" font-weight="700">
       dulanachathurma — Upstream Engineering Core
     </text>
-    <text x="42" y="39" fill="#94a3b8" class="mono" font-size="10.2">
+    <text x="44" y="41" fill="#94a3b8" class="mono" font-size="11.5">
       CLA &amp; DCO Signed  •  Go  •  TypeScript  •  WCAG 2.1 AA  •  Vitest &amp; Jest
     </text>
   </g>
@@ -73,151 +102,146 @@
   </g>
 
   
-  <rect x="32" y="184" width="996" height="174" rx="18" fill="#ecfdf5" fill-opacity="0.75" stroke="#6ee7b7" stroke-width="1.5" />
+  <rect x="32" y="184" width="996" height="174" rx="18" fill="url(#mergedContainerGreen)" stroke="#10b981" stroke-width="1.6" />
 
   
-  <g transform="translate(52, 198)">
-    <rect x="0" y="0" width="248" height="24" rx="12" fill="#d1fae5" stroke="#10b981" stroke-width="1.1" />
-    <circle cx="15" cy="12" r="4" fill="#059669" />
-    <text x="134" y="15.8" text-anchor="middle" fill="#065f46" class="mono" font-size="10.5" font-weight="800">✓ MERGED IN UPSTREAM (2 PRs)</text>
+  <g transform="translate(52, 197)" filter="url(#softCard)">
+    <rect x="0" y="0" width="278" height="26" rx="13" fill="url(#brightGreenPill)" stroke="#047857" stroke-width="1.2" />
+    <circle cx="16" cy="13" r="4.2" fill="#a7f3d0" />
+    <text x="148" y="17" text-anchor="middle" fill="#ffffff" class="mono" font-size="11.5" font-weight="800">✓ MERGED IN UPSTREAM (2 PRs)</text>
   </g>
 
   
-  <rect x="320" y="208" width="140" height="4" rx="2" fill="url(#mergeFlow)">
-    <animate attributeName="x" values="320;860;320" dur="3.4s" repeatCount="indefinite" />
+  <rect x="345" y="208" width="140" height="4" rx="2" fill="url(#mergeFlow)">
+    <animate attributeName="x" values="345;860;345" dur="3.4s" repeatCount="indefinite" />
   </rect>
 
   
   <g transform="translate(52, 232)" filter="url(#softCard)">
-    <rect x="0" y="0" width="466" height="110" rx="14" fill="#ffffff" stroke="#10b981" stroke-width="1.5" />
-    <rect x="0" y="14" width="5" height="82" rx="2.5" fill="#10b981" />
-    
+    <rect x="0" y="0" width="466" height="110" rx="14" fill="url(#yellowGrayMergedCard)" stroke="#eab308" stroke-width="1.5" />
+    <rect x="0" y="14" width="5" height="82" rx="2.5" fill="#eab308" />
     <g transform="translate(18, 16) scale(0.125)">
       <path d="M128 8 C123.6 8 120 11.6 120 16 L120 100 L102 100 C97.6 100 94 103.6 94 108 C94 112.4 97.6 116 102 116 L120 116 L120 220 L136 220 L136 164 L179 112.5 C182.8 108 179.6 100 173.5 100 L136 100 L136 16 C136 11.6 132.4 8 128 8 Z M136 116 L158.5 116 L136 143 Z" fill="#002b6b" />
       <path d="M14 196 L38 186 C58 178 78 192 98 192 C104 192 108 191 112 189.5 L112 206.5 C107.5 208 102.5 208.5 97.5 208.5 C77.5 208.5 57.5 194.5 37.5 202.5 L21 209.5 Z" fill="#0088ff" />
       <path d="M242 196 L218 186 C198 178 178 192 158 192 C152 192 148 191 144 189.5 L144 206.5 C148.5 208 153.5 208.5 158.5 208.5 C178.5 208.5 198.5 194.5 218.5 202.5 L235 209.5 Z" fill="#0088ff" />
       <path d="M56 232 C60 228 66 228 70 231 C90 245 110 245 128 242 C146 245 166 245 186 231 C190 228 196 228 200 232 C203 236 202 242 197 245 C173 261 149 261 128 258 C107 261 83 261 59 245 C54 242 53 236 56 232 Z" fill="#0088ff" />
     </g>
-    <text x="60" y="34" fill="#0f172a" class="sans" font-size="15.5" font-weight="800">CNCF OpenChoreo</text>
-    <text x="60" y="51" fill="#475569" class="mono" font-size="10.5">occ CLI · Go · Commit 02b2ca3</text>
-    <rect x="352" y="16" width="96" height="22" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1" />
-    <text x="400" y="30.5" text-anchor="middle" fill="#065f46" class="mono" font-size="10.5" font-weight="800">PR #5510 ✓</text>
-    <line x1="18" y1="64" x2="448" y2="64" stroke="#f1f5f9" stroke-width="1" />
-    <text x="18" y="82" fill="#1e293b" class="sans" font-size="11.8" font-weight="600">Enforced duplicate release binding guard</text>
-    <text x="18" y="99" fill="#64748b" class="sans" font-size="11.2">during environment promotion (Issue #5640)</text>
+    <text x="60" y="34" fill="#0f172a" class="sans" font-size="17" font-weight="800">CNCF OpenChoreo</text>
+    <text x="60" y="52" fill="#475569" class="mono" font-size="11.5">occ CLI · Go · Commit 02b2ca3</text>
+    <rect x="342" y="15" width="106" height="24" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1" />
+    <text x="395" y="31" text-anchor="middle" fill="#065f46" class="mono" font-size="11.5" font-weight="800">PR #5510 ✓</text>
+    <line x1="18" y1="64" x2="448" y2="64" stroke="#cbd5e1" stroke-width="1" />
+    <text x="18" y="82.5" fill="#1e293b" class="sans" font-size="12.8" font-weight="600">Enforced duplicate release binding guard</text>
+    <text x="18" y="100" fill="#475569" class="sans" font-size="12">during environment promotion (Issue #5640)</text>
   </g>
 
   
   <g transform="translate(542, 232)" filter="url(#softCard)">
-    <rect x="0" y="0" width="466" height="110" rx="14" fill="#ffffff" stroke="#10b981" stroke-width="1.5" />
-    <rect x="0" y="14" width="5" height="82" rx="2.5" fill="#10b981" />
+    <rect x="0" y="0" width="466" height="110" rx="14" fill="url(#yellowGrayMergedCard)" stroke="#eab308" stroke-width="1.5" />
+    <rect x="0" y="14" width="5" height="82" rx="2.5" fill="#eab308" />
     <g transform="translate(18, 16) scale(1.3)">
       <path fill="#FFA116" d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .666-1.607c.014-.015.03-.03.045-.045l3.855-4.126 5.404-5.787c.541-.541.54-1.416-.002-1.957A1.373 1.373 0 0 0 13.483 0z" />
       <path fill="#262626" d="M16.02 11.458a1.38 1.38 0 0 1 .96.44l4.912 4.913c.541.541.541 1.417 0 1.958a1.38 1.38 0 0 1-1.958 0L14.022 13.86a1.38 1.38 0 0 1 .998-2.402z" />
-      <path fill="#858585" d="M22.9 8.2a1.38 1.38 0 0 0-1.38-1.38H11.52a1.38 1.38 0 1 0 0 2.76h10a1.38 1.38 0 0 0 1.38-1.38z" />
+      <path fill="#64748b" d="M22.9 8.2a1.38 1.38 0 0 0-1.38-1.38H11.52a1.38 1.38 0 1 0 0 2.76h10a1.38 1.38 0 0 0 1.38-1.38z" />
     </g>
-    <text x="60" y="34" fill="#0f172a" class="sans" font-size="15.5" font-weight="800">Doocs LeetCode (36k+ ★)</text>
-    <text x="60" y="51" fill="#475569" class="mono" font-size="10.5">Ranked #22 Global Contributor</text>
-    <rect x="352" y="16" width="96" height="22" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1" />
-    <text x="400" y="30.5" text-anchor="middle" fill="#065f46" class="mono" font-size="10.5" font-weight="800">PR #6231 ✓</text>
-    <line x1="18" y1="64" x2="448" y2="64" stroke="#f1f5f9" stroke-width="1" />
-    <text x="18" y="82" fill="#1e293b" class="sans" font-size="11.8" font-weight="600">Optimal O(n) Dynamic Programming solution</text>
-    <text x="18" y="99" fill="#64748b" class="sans" font-size="11.2">for Trapping Rain Water (Algorithms &amp; DS)</text>
+    <text x="60" y="34" fill="#0f172a" class="sans" font-size="17" font-weight="800">Doocs LeetCode (36k+ ★)</text>
+    <text x="60" y="52" fill="#475569" class="mono" font-size="11.5">Ranked #22 Global Contributor</text>
+    <rect x="342" y="15" width="106" height="24" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1" />
+    <text x="395" y="31" text-anchor="middle" fill="#065f46" class="mono" font-size="11.5" font-weight="800">PR #6231 ✓</text>
+    <line x1="18" y1="64" x2="448" y2="64" stroke="#cbd5e1" stroke-width="1" />
+    <text x="18" y="82.5" fill="#1e293b" class="sans" font-size="12.8" font-weight="600">Optimal O(n) Dynamic Programming solution</text>
+    <text x="18" y="100" fill="#475569" class="sans" font-size="12">for Trapping Rain Water (Algorithms &amp; DS)</text>
   </g>
 
   
   <path d="M 530,358 L 530,382" stroke="#94a3b8" stroke-width="2" fill="none" />
 
   
-  <rect x="32" y="382" width="996" height="232" rx="18" fill="#ffffff" fill-opacity="0.72" stroke="#cbd5e1" stroke-width="1.4" />
+  <rect x="32" y="382" width="996" height="232" rx="18" fill="#f8fafc" fill-opacity="0.78" stroke="#cbd5e1" stroke-width="1.4" />
 
-  <g transform="translate(52, 396)">
-    <rect x="0" y="0" width="290" height="24" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.1" />
-    <circle cx="15" cy="12" r="4" fill="#2563eb" />
-    <text x="152" y="15.8" text-anchor="middle" fill="#1d4ed8" class="mono" font-size="10.5" font-weight="800">ACTIVE ENTERPRISE UPSTREAM (9 PRs)</text>
+  <g transform="translate(52, 395)" filter="url(#softCard)">
+    <rect x="0" y="0" width="322" height="26" rx="13" fill="url(#brightBluePill)" stroke="#1e40af" stroke-width="1.2" />
+    <circle cx="16" cy="13" r="4.2" fill="#bfdbfe" />
+    <text x="170" y="17" text-anchor="middle" fill="#ffffff" class="mono" font-size="11.5" font-weight="800">ACTIVE ENTERPRISE UPSTREAM (9 PRs)</text>
   </g>
 
   
   
   <g transform="translate(52, 430)" filter="url(#softCard)">
-    <rect x="0" y="0" width="308" height="80" rx="13" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.3" />
-    <rect x="0" y="12" width="4.5" height="56" rx="2.2" fill="#2563eb" />
-    
+    <rect x="0" y="0" width="308" height="80" rx="13" fill="url(#yellowGrayActiveCard)" stroke="#eab308" stroke-width="1.3" />
+    <rect x="0" y="12" width="4.5" height="56" rx="2.2" fill="#ca8a04" />
     <g transform="translate(16, 12) scale(0.088)">
       <circle cx="128" cy="128" r="110" fill="none" stroke="#eb4e27" stroke-width="24" />
       <path d="M 48 134 L 94 134 L 116 66 L 146 186 L 168 134 L 210 134" fill="none" stroke="#eb4e27" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" />
     </g>
-    <text x="46" y="28" fill="#0f172a" class="sans" font-size="13.5" font-weight="700">WSO2 Oxygen UI</text>
-    <rect x="228" y="13" width="66" height="19" rx="5" fill="#eff6ff" stroke="#3b82f6" stroke-width="0.9" />
-    <text x="261" y="26.5" text-anchor="middle" fill="#1d4ed8" class="mono" font-size="10" font-weight="700">PR #704</text>
-    <text x="16" y="53" fill="#334155" class="sans" font-size="11.2" font-weight="600">AIAssistant &amp; Copilot Suite</text>
-    <text x="16" y="69" fill="#64748b" class="sans" font-size="10.4">WCAG 2.1 AA · Vitest · Storybook</text>
+    <text x="46" y="28.5" fill="#0f172a" class="sans" font-size="14.8" font-weight="700">WSO2 Oxygen UI</text>
+    <rect x="224" y="12.5" width="70" height="20" rx="5" fill="#fef9c3" stroke="#ca8a04" stroke-width="0.9" />
+    <text x="259" y="26.5" text-anchor="middle" fill="#422006" class="mono" font-size="10.8" font-weight="700">PR #704</text>
+    <text x="16" y="53" fill="#1e293b" class="sans" font-size="12.2" font-weight="600">AIAssistant &amp; Copilot Suite</text>
+    <text x="16" y="69.5" fill="#475569" class="sans" font-size="11.2">WCAG 2.1 AA · Vitest · Storybook</text>
   </g>
 
   
   <g transform="translate(376, 430)" filter="url(#softCard)">
-    <rect x="0" y="0" width="308" height="80" rx="13" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.3" />
-    <rect x="0" y="12" width="4.5" height="56" rx="2.2" fill="#2563eb" />
-    
+    <rect x="0" y="0" width="308" height="80" rx="13" fill="url(#yellowGrayActiveCard)" stroke="#eab308" stroke-width="1.3" />
+    <rect x="0" y="12" width="4.5" height="56" rx="2.2" fill="#ca8a04" />
     <g transform="translate(16, 12) scale(0.088)">
       <circle cx="128" cy="128" r="110" fill="none" stroke="#eb4e27" stroke-width="24" />
       <path d="M 48 134 L 94 134 L 116 66 L 146 186 L 168 134 L 210 134" fill="none" stroke="#eb4e27" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" />
     </g>
-    <text x="46" y="28" fill="#0f172a" class="sans" font-size="13.5" font-weight="700">WSO2 APIM Apps</text>
-    <rect x="224" y="13" width="70" height="19" rx="5" fill="#eff6ff" stroke="#3b82f6" stroke-width="0.9" />
-    <text x="259" y="26.5" text-anchor="middle" fill="#1d4ed8" class="mono" font-size="10" font-weight="700">PR #1437</text>
-    <text x="16" y="53" fill="#334155" class="sans" font-size="11.2" font-weight="600">Dynamic Scope Pagination</text>
-    <text x="16" y="69" fill="#64748b" class="sans" font-size="10.4">Null-Safety &amp; Jest Test Suites</text>
+    <text x="46" y="28.5" fill="#0f172a" class="sans" font-size="14.8" font-weight="700">WSO2 APIM Apps</text>
+    <rect x="218" y="12.5" width="76" height="20" rx="5" fill="#fef9c3" stroke="#ca8a04" stroke-width="0.9" />
+    <text x="256" y="26.5" text-anchor="middle" fill="#422006" class="mono" font-size="10.8" font-weight="700">PR #1437</text>
+    <text x="16" y="53" fill="#1e293b" class="sans" font-size="12.2" font-weight="600">Dynamic Scope Pagination</text>
+    <text x="16" y="69.5" fill="#475569" class="sans" font-size="11.2">Null-Safety &amp; Jest Test Suites</text>
   </g>
 
   
   <g transform="translate(700, 430)" filter="url(#softCard)">
-    <rect x="0" y="0" width="308" height="80" rx="13" fill="#ffffff" stroke="#99f6e4" stroke-width="1.3" />
-    <rect x="0" y="12" width="4.5" height="56" rx="2.2" fill="#0d9488" />
+    <rect x="0" y="0" width="308" height="80" rx="13" fill="url(#yellowGrayActiveCard)" stroke="#eab308" stroke-width="1.3" />
+    <rect x="0" y="12" width="4.5" height="56" rx="2.2" fill="#ca8a04" />
     <g transform="translate(16, 12) scale(0.35)">
       <rect x="2" y="2" width="60" height="60" rx="14" fill="#20B2AA" />
       <path d="M22 14 L22 50 M22 22 L42 14 L32 30 L44 42 L22 50" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
       <circle cx="43" cy="14" r="3.2" fill="#FFFFFF" />
     </g>
-    <text x="46" y="28" fill="#0f172a" class="sans" font-size="13.5" font-weight="700">Ballerina Docs</text>
-    <rect x="218" y="13" width="76" height="19" rx="5" fill="#f0fdfa" stroke="#14b8a6" stroke-width="0.9" />
-    <text x="256" y="26.5" text-anchor="middle" fill="#0f766e" class="mono" font-size="10" font-weight="700">PR #10487</text>
-    <text x="16" y="53" fill="#334155" class="sans" font-size="11.2" font-weight="600">Official Platform Guides</text>
-    <text x="16" y="69" fill="#64748b" class="sans" font-size="10.4">Resources &amp; Contributor Templates</text>
+    <text x="46" y="28.5" fill="#0f172a" class="sans" font-size="14.8" font-weight="700">Ballerina Docs</text>
+    <rect x="212" y="12.5" width="82" height="20" rx="5" fill="#fef9c3" stroke="#ca8a04" stroke-width="0.9" />
+    <text x="253" y="26.5" text-anchor="middle" fill="#422006" class="mono" font-size="10.8" font-weight="700">PR #10487</text>
+    <text x="16" y="53" fill="#1e293b" class="sans" font-size="12.2" font-weight="600">Official Platform Guides</text>
+    <text x="16" y="69.5" fill="#475569" class="sans" font-size="11.2">Resources &amp; Contributor Templates</text>
   </g>
 
   
   
   <g transform="translate(52, 522)" filter="url(#softCard)">
-    <rect x="0" y="0" width="466" height="76" rx="13" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.3" />
-    <rect x="0" y="12" width="4.5" height="52" rx="2.2" fill="#2563eb" />
-    
+    <rect x="0" y="0" width="466" height="76" rx="13" fill="url(#yellowGrayActiveCard)" stroke="#eab308" stroke-width="1.3" />
+    <rect x="0" y="12" width="4.5" height="52" rx="2.2" fill="#ca8a04" />
     <g transform="translate(16, 12) scale(0.088)">
       <circle cx="128" cy="128" r="110" fill="none" stroke="#eb4e27" stroke-width="24" />
       <path d="M 48 134 L 94 134 L 116 66 L 146 186 L 168 134 L 210 134" fill="none" stroke="#eb4e27" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" />
     </g>
-    <text x="46" y="27" fill="#0f172a" class="sans" font-size="13.5" font-weight="700">WSO2 Docs-IS</text>
-    <rect x="366" y="13" width="84" height="19" rx="5" fill="#eff6ff" stroke="#3b82f6" stroke-width="0.9" />
-    <text x="408" y="26.5" text-anchor="middle" fill="#1d4ed8" class="mono" font-size="9.5" font-weight="700">#6442–#6446</text>
-    <text x="16" y="51" fill="#334155" class="sans" font-size="11.2" font-weight="600">5 Multi-Release PRs</text>
-    <text x="16" y="67" fill="#64748b" class="sans" font-size="10.4">Sentence-Case · master &amp; 6.1–5.11</text>
+    <text x="46" y="27.5" fill="#0f172a" class="sans" font-size="14.8" font-weight="700">WSO2 Docs-IS</text>
+    <rect x="356" y="12.5" width="94" height="20" rx="5" fill="#fef9c3" stroke="#ca8a04" stroke-width="0.9" />
+    <text x="403" y="26.5" text-anchor="middle" fill="#422006" class="mono" font-size="10.5" font-weight="700">#6442–#6446</text>
+    <text x="16" y="51" fill="#1e293b" class="sans" font-size="12.2" font-weight="600">5 Multi-Release PRs</text>
+    <text x="16" y="67.5" fill="#475569" class="sans" font-size="11.2">Sentence-Case · master &amp; 6.1–5.11</text>
   </g>
 
   
   <g transform="translate(542, 522)" filter="url(#softCard)">
-    <rect x="0" y="0" width="466" height="76" rx="13" fill="#ffffff" stroke="#bae6fd" stroke-width="1.3" />
-    <rect x="0" y="12" width="4.5" height="52" rx="2.2" fill="#0284c7" />
-    
+    <rect x="0" y="0" width="466" height="76" rx="13" fill="url(#yellowGrayActiveCard)" stroke="#eab308" stroke-width="1.3" />
+    <rect x="0" y="12" width="4.5" height="52" rx="2.2" fill="#ca8a04" />
     <g transform="translate(16, 12) scale(0.086)">
       <path d="M128 8 C123.6 8 120 11.6 120 16 L120 100 L102 100 C97.6 100 94 103.6 94 108 C94 112.4 97.6 116 102 116 L120 116 L120 220 L136 220 L136 164 L179 112.5 C182.8 108 179.6 100 173.5 100 L136 100 L136 16 C136 11.6 132.4 8 128 8 Z M136 116 L158.5 116 L136 143 Z" fill="#002b6b" />
       <path d="M14 196 L38 186 C58 178 78 192 98 192 C104 192 108 191 112 189.5 L112 206.5 C107.5 208 102.5 208.5 97.5 208.5 C77.5 208.5 57.5 194.5 37.5 202.5 L21 209.5 Z" fill="#0088ff" />
       <path d="M242 196 L218 186 C198 178 178 192 158 192 C152 192 148 191 144 189.5 L144 206.5 C148.5 208 153.5 208.5 158.5 208.5 C178.5 208.5 198.5 194.5 218.5 202.5 L235 209.5 Z" fill="#0088ff" />
       <path d="M56 232 C60 228 66 228 70 231 C90 245 110 245 128 242 C146 245 166 245 186 231 C190 228 196 228 200 232 C203 236 202 242 197 245 C173 261 149 261 128 258 C107 261 83 261 59 245 C54 242 53 236 56 232 Z" fill="#0088ff" />
     </g>
-    <text x="46" y="27" fill="#0f172a" class="sans" font-size="13.5" font-weight="700">CNCF OpenChoreo (Go CLI &amp; AuthZ)</text>
-    <rect x="336" y="13" width="114" height="19" rx="5" fill="#f0f9ff" stroke="#0284c7" stroke-width="0.9" />
-    <text x="393" y="26.5" text-anchor="middle" fill="#0369a1" class="mono" font-size="9.5" font-weight="700">PRs #5430 &amp; #5509</text>
-    <text x="16" y="51" fill="#334155" class="sans" font-size="11.2" font-weight="600">occ apply stdin (-f -) / --dry-run</text>
-    <text x="16" y="67" fill="#64748b" class="sans" font-size="10.4">Secret resource.name AuthZ policy support</text>
+    <text x="46" y="27.5" fill="#0f172a" class="sans" font-size="14.8" font-weight="700">CNCF OpenChoreo (Go CLI &amp; AuthZ)</text>
+    <rect x="326" y="12.5" width="124" height="20" rx="5" fill="#fef9c3" stroke="#ca8a04" stroke-width="0.9" />
+    <text x="388" y="26.5" text-anchor="middle" fill="#422006" class="mono" font-size="10.5" font-weight="700">PRs #5430 &amp; #5509</text>
+    <text x="16" y="51" fill="#1e293b" class="sans" font-size="12.2" font-weight="600">occ apply stdin (-f -) / --dry-run</text>
+    <text x="16" y="67.5" fill="#475569" class="sans" font-size="11.2">Secret resource.name AuthZ policy support</text>
   </g>
 </svg>
