@@ -92,6 +92,12 @@
     <rect x="0" y="0" width="466" height="110" rx="14" fill="#ffffff" stroke="#10b981" stroke-width="1.5" />
     <rect x="0" y="14" width="5" height="82" rx="2.5" fill="#10b981" />
     
+    <g transform="translate(18, 16) scale(0.125)">
+      <path d="M128 8 C123.6 8 120 11.6 120 16 L120 100 L102 100 C97.6 100 94 103.6 94 108 C94 112.4 97.6 116 102 116 L120 116 L120 220 L136 220 L136 164 L179 112.5 C182.8 108 179.6 100 173.5 100 L136 100 L136 16 C136 11.6 132.4 8 128 8 Z M136 116 L158.5 116 L136 143 Z" fill="#002b6b" />
+      <path d="M14 196 L38 186 C58 178 78 192 98 192 C104 192 108 191 112 189.5 L112 206.5 C107.5 208 102.5 208.5 97.5 208.5 C77.5 208.5 57.5 194.5 37.5 202.5 L21 209.5 Z" fill="#0088ff" />
+      <path d="M242 196 L218 186 C198 178 178 192 158 192 C152 192 148 191 144 189.5 L144 206.5 C148.5 208 153.5 208.5 158.5 208.5 C178.5 208.5 198.5 194.5 218.5 202.5 L235 209.5 Z" fill="#0088ff" />
+      <path d="M56 232 C60 228 66 228 70 231 C90 245 110 245 128 242 C146 245 166 245 186 231 C190 228 196 228 200 232 C203 236 202 242 197 245 C173 261 149 261 128 258 C107 261 83 261 59 245 C54 242 53 236 56 232 Z" fill="#0088ff" />
+    </g>
     <text x="60" y="34" fill="#0f172a" class="sans" font-size="15.5" font-weight="800">CNCF OpenChoreo</text>
     <text x="60" y="51" fill="#475569" class="mono" font-size="10.5">occ CLI · Go · Commit 02b2ca3</text>
     <rect x="352" y="16" width="96" height="22" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1" />
@@ -137,6 +143,10 @@
     <rect x="0" y="0" width="308" height="80" rx="13" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.3" />
     <rect x="0" y="12" width="4.5" height="56" rx="2.2" fill="#2563eb" />
     
+    <g transform="translate(16, 12) scale(0.088)">
+      <circle cx="128" cy="128" r="110" fill="none" stroke="#eb4e27" stroke-width="24" />
+      <path d="M 48 134 L 94 134 L 116 66 L 146 186 L 168 134 L 210 134" fill="none" stroke="#eb4e27" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
     <text x="46" y="28" fill="#0f172a" class="sans" font-size="13.5" font-weight="700">WSO2 Oxygen UI</text>
     <rect x="228" y="13" width="66" height="19" rx="5" fill="#eff6ff" stroke="#3b82f6" stroke-width="0.9" />
     <text x="261" y="26.5" text-anchor="middle" fill="#1d4ed8" class="mono" font-size="10" font-weight="700">PR #704</text>
@@ -149,6 +159,10 @@
     <rect x="0" y="0" width="308" height="80" rx="13" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.3" />
     <rect x="0" y="12" width="4.5" height="56" rx="2.2" fill="#2563eb" />
     
+    <g transform="translate(16, 12) scale(0.088)">
+      <circle cx="128" cy="128" r="110" fill="none" stroke="#eb4e27" stroke-width="24" />
+      <path d="M 48 134 L 94 134 L 116 66 L 146 186 L 168 134 L 210 134" fill="none" stroke="#eb4e27" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
     <text x="46" y="28" fill="#0f172a" class="sans" font-size="13.5" font-weight="700">WSO2 APIM Apps</text>
     <rect x="224" y="13" width="70" height="19" rx="5" fill="#eff6ff" stroke="#3b82f6" stroke-width="0.9" />
     <text x="259" y="26.5" text-anchor="middle" fill="#1d4ed8" class="mono" font-size="10" font-weight="700">PR #1437</text>
@@ -178,6 +192,10 @@
     <rect x="0" y="0" width="466" height="76" rx="13" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.3" />
     <rect x="0" y="12" width="4.5" height="52" rx="2.2" fill="#2563eb" />
     
+    <g transform="translate(16, 12) scale(0.088)">
+      <circle cx="128" cy="128" r="110" fill="none" stroke="#eb4e27" stroke-width="24" />
+      <path d="M 48 134 L 94 134 L 116 66 L 146 186 L 168 134 L 210 134" fill="none" stroke="#eb4e27" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
     <text x="46" y="27" fill="#0f172a" class="sans" font-size="13.5" font-weight="700">WSO2 Docs-IS</text>
     <rect x="366" y="13" width="84" height="19" rx="5" fill="#eff6ff" stroke="#3b82f6" stroke-width="0.9" />
     <text x="408" y="26.5" text-anchor="middle" fill="#1d4ed8" class="mono" font-size="9.5" font-weight="700">#6442–#6446</text>
@@ -190,6 +208,12 @@
     <rect x="0" y="0" width="466" height="76" rx="13" fill="#ffffff" stroke="#bae6fd" stroke-width="1.3" />
     <rect x="0" y="12" width="4.5" height="52" rx="2.2" fill="#0284c7" />
     
+    <g transform="translate(16, 12) scale(0.086)">
+      <path d="M128 8 C123.6 8 120 11.6 120 16 L120 100 L102 100 C97.6 100 94 103.6 94 108 C94 112.4 97.6 116 102 116 L120 116 L120 220 L136 220 L136 164 L179 112.5 C182.8 108 179.6 100 173.5 100 L136 100 L136 16 C136 11.6 132.4 8 128 8 Z M136 116 L158.5 116 L136 143 Z" fill="#002b6b" />
+      <path d="M14 196 L38 186 C58 178 78 192 98 192 C104 192 108 191 112 189.5 L112 206.5 C107.5 208 102.5 208.5 97.5 208.5 C77.5 208.5 57.5 194.5 37.5 202.5 L21 209.5 Z" fill="#0088ff" />
+      <path d="M242 196 L218 186 C198 178 178 192 158 192 C152 192 148 191 144 189.5 L144 206.5 C148.5 208 153.5 208.5 158.5 208.5 C178.5 208.5 198.5 194.5 218.5 202.5 L235 209.5 Z" fill="#0088ff" />
+      <path d="M56 232 C60 228 66 228 70 231 C90 245 110 245 128 242 C146 245 166 245 186 231 C190 228 196 228 200 232 C203 236 202 242 197 245 C173 261 149 261 128 258 C107 261 83 261 59 245 C54 242 53 236 56 232 Z" fill="#0088ff" />
+    </g>
     <text x="46" y="27" fill="#0f172a" class="sans" font-size="13.5" font-weight="700">CNCF OpenChoreo (Go CLI &amp; AuthZ)</text>
     <rect x="336" y="13" width="114" height="19" rx="5" fill="#f0f9ff" stroke="#0284c7" stroke-width="0.9" />
     <text x="393" y="26.5" text-anchor="middle" fill="#0369a1" class="mono" font-size="9.5" font-weight="700">PRs #5430 &amp; #5509</text>
