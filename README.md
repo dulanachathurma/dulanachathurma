@@ -46,19 +46,20 @@
 <br>
 
 <div align="center">
-<table>
+<table style="border-collapse: separate; border-spacing: 0; width: 100%; background: linear-gradient(135deg, #fffdf0 0%, #f4f8e6 52%, #dceefa 100%); border: 1.5px solid #93c5fd; border-radius: 16px; overflow: hidden;">
 <tr>
-<td align="center" width="46%">
-<img src="./assets/about-me-neofetch.svg" width="100%" alt="Dulana Chathurma ASCII Portrait and Terminal Profile"/>
+<td align="center" width="30%" style="padding: 18px; vertical-align: middle;">
+<img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="210px" alt="Auto-Typing Developer Animation"/>
 </td>
-<td align="left" width="54%">
-<p>
+<td align="left" width="70%" style="padding: 14px; vertical-align: middle;">
+<div style="background: rgba(255, 255, 255, 0.94); border: 1px solid #bfdbfe; border-radius: 12px; padding: 18px 20px;">
+<p style="margin-top: 0;">
 <a href="https://committers.top/sri_lanka" target="_blank"><img src="https://img.shields.io/badge/🏆_Ranked_%2334_Sri_Lanka-Top_Active_GitHub_Contributor_(2K%2B_Commits)-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="Ranked #34 GitHub Contributor in Sri Lanka"/></a>
 </p>
-<p>
+<p style="color: #0f172a; line-height: 1.6;">
 I am a <b>BSc (Hons) Software Engineering Undergraduate @ University of Kelaniya</b> and an <b>AI-Integrated Full-Stack &amp; UI/UX Developer</b> working with <b>React</b>, <b>Node</b> and <b>Python</b> across <b>AI/ML</b>. I build end-to-end <b>AI-Integrated Full-Stack Web &amp; UI/UX Platforms</b>, <b>Mobile Apps</b> (native Android with <b>Kotlin</b> &amp; <b>Jetpack Compose</b> alongside cross-platform companions like <i><b>HealthPulse AI</b></i>) and <b>AI/ML &amp; Cloud-Native Systems</b>.
 </p>
-<p>
+<p style="margin-bottom: 0;">
 <a href="https://www.linkedin.com/in/dulana-chathurma-97748331a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:dulanachathurma99@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://medium.com/@dulanachathurma99"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
@@ -66,14 +67,11 @@ I am a <b>BSc (Hons) Software Engineering Undergraduate @ University of Kelaniya
 <a href="https://wa.me/94767574844"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
 <a href="Dulana_Chathurma_Resume.pdf" target="_blank"><img src="https://img.shields.io/badge/📄_Executive_CV-0E75B6?style=for-the-badge&logo=googledrive&logoColor=white" alt="Review CV"/></a>
 </p>
+</div>
 </td>
 </tr>
 </table>
 </div>
-
-<p align="right"><a href="#top">⬆️ Back to Top</a></p>
-<hr>
-<br>
 
 <!-- 🏛️ OPEN-SOURCE ARCHITECTURE -->
 <div id="open-source"></div>
