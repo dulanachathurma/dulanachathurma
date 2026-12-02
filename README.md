@@ -38,37 +38,9 @@
 <img src="https://img.shields.io/badge/BSc_(Hons)_SE_%40_University_of_Kelaniya-0F766E?style=for-the-badge&logo=graduationcap&logoColor=white" alt="University of Kelaniya"/>
 </p>
 
-<!-- 🎨 COLOURFUL LIVE ABOUT SUMMARY CARD -->
+<!-- 🖥️ ASCII PORTRAIT & NEOFETCH DEVELOPER TERMINAL -->
 <div align="center">
-<table>
-<tr>
-<td width="34%" valign="top">
-<p align="center">
-<img src="https://img.shields.io/badge/SRI_LANKA_TOP_CONTRIBUTOR-F59E0B?style=for-the-badge&logo=trophy&logoColor=white" alt="Sri Lanka Top Contributor"/>
-</p>
-<h3 align="center">#34 Ranked in Sri Lanka</h3>
-<p align="center"><sub><code>committers.top</code> • <b>2,000+ Commits</b> &amp; Active OSS</sub></p>
-<hr>
-<p>🎓 <b>University of Kelaniya</b><br><sub><b>BSc (Hons) Software Engineering</b> Undergraduate</sub></p>
-<p>🚀 <b>2027 Internship Focus</b><br><sub><b>Full-Stack</b> • <b>UI/UX</b> • <b>Mobile</b> • <b>AI/ML</b></sub></p>
-</td>
-<td width="66%" valign="top">
-<h3>👋 Hi there! I'm <b>Dulana Chathurma</b></h3>
-<p>
-I am an <b>AI-Integrated Full-Stack &amp; UI/UX Developer</b> (<b>React • Node • Python</b>) and <b>AI/ML</b> enthusiast pursuing a <b>BSc (Hons) in Software Engineering at the University of Kelaniya</b>. I combine intuitive <b>UI/UX</b> design with scalable <b>Mobile Apps</b> (<b>Kotlin</b>, <b>Jetpack Compose</b> &amp; cross-platform companions like <i><b>HealthPulse AI</b></i>), <b>AI/ML</b> pipelines and cloud-native systems.
-</p>
-<p>
-<img src="https://img.shields.io/badge/📱_Mobile_Apps-Kotlin_%7C_Compose_%7C_Companions-16A34A?style=flat-square" alt="Mobile Apps"/>
-<img src="https://img.shields.io/badge/🌐_Full--Stack_%26_UI%2FUX-React_%7C_Node_%7C_Python-2563EB?style=flat-square" alt="Full-Stack & UI/UX"/>
-<img src="https://img.shields.io/badge/🤖_AI%2FML_%26_Systems-Gemini_%7C_CV_%7C_x86_%7C_Go-9333EA?style=flat-square" alt="AI/ML & Systems"/>
-<img src="https://img.shields.io/badge/🎯_2027_Goal-SE_%2F_AI--ML_Intern-E11D48?style=flat-square" alt="2027 Goal"/>
-</p>
-<p>
-💡 <b>Philosophy:</b> <i>"Code is poetry, logic is art."</i> &nbsp;|&nbsp; 🏆 <b>#34 Sri Lanka • 2K+ Commits</b>
-</p>
-</td>
-</tr>
-</table>
+<img src="./assets/about-me-neofetch.svg" width="100%" alt="Dulana Chathurma — ASCII Portrait &amp; Neofetch Developer Profile"/>
 </div>
 
 <br>
