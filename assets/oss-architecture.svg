@@ -137,18 +137,6 @@
     <rect x="0" y="0" width="308" height="80" rx="13" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.3" />
     <rect x="0" y="12" width="4.5" height="56" rx="2.2" fill="#2563eb" />
     
-    <text x="50" y="29" fill="#0f172a" class="sans" font-size="13.5" font-weight="700">WSO2 Oxygen UI</text>
-    <rect x="228" y="14" width="66" height="20" rx="6" fill="#eff6ff" stroke="#3b82f6" stroke-width="0.9" />
-    <text x="261" y="27.5" text-anchor="middle" fill="#1d4ed8" class="mono" font-size="10" font-weight="700">PR #704</text>
-    <text x="16" y="54" fill="#334155" class="sans" font-size="11.2" font-weight="600">AIAssistant &amp; Copilot Suite</text>
-    <text x="16" y="70" fill="#64748b" class="sans" font-size="10.5">WCAG 2.1 AA · Vitest · Storybook</text>
-  </g>
-
-  
-  <g transform="translate(376, 430)" filter="url(#softCard)">
-    <rect x="0" y="0" width="308" height="80" rx="13" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.3" />
-    <rect x="0" y="12" width="4.5" height="56" rx="2.2" fill="#2563eb" />
-    
     <text x="46" y="28" fill="#0f172a" class="sans" font-size="13.5" font-weight="700">WSO2 Oxygen UI</text>
     <rect x="228" y="13" width="66" height="19" rx="5" fill="#eff6ff" stroke="#3b82f6" stroke-width="0.9" />
     <text x="261" y="26.5" text-anchor="middle" fill="#1d4ed8" class="mono" font-size="10" font-weight="700">PR #704</text>
