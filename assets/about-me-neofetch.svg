@@ -6,6 +6,7 @@
       <stop offset="100%" stop-color="#eff6ff"/>
     </linearGradient>
 
+    
     <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0.96"/>
       <stop offset="100%" stop-color="#f8fafc" stop-opacity="0.92"/>
