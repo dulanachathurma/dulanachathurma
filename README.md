@@ -46,20 +46,33 @@
 <br>
 
 <div align="center">
-<table width="100%" cellpadding="12" cellspacing="0" border="0">
+<table width="100%" cellpadding="10" cellspacing="0" border="0">
   <tr>
-    <td width="27%" align="center" valign="middle">
-      <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="195" alt="Auto-Typing Developer Animation" /><br><br>
-      <a href="Dulana_Chathurma_Resume.pdf" target="_blank"><img src="https://img.shields.io/badge/📄_Executive_CV-0E75B6?style=for-the-badge&logo=googledrive&logoColor=white" alt="Review CV"/></a>
+    <td width="30%" align="center" valign="middle" bgcolor="#f7f4e1">
+      <table width="100%" cellpadding="12" cellspacing="0" border="1" bordercolor="#7dd3fc" bgcolor="#ffffff">
+        <tr>
+          <td bgcolor="#f1f5f9" align="left">
+            <font face="monospace" size="2"><b>🔴 🟡 🟢 &nbsp; ~/cv — runner</b></font>
+          </td>
+        </tr>
+        <tr>
+          <td align="center" bgcolor="#ffffff">
+            <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="185" alt="Auto-Typing Developer Animation" /><br><br>
+            <a href="Dulana_Chathurma_Resume.pdf" target="_blank">
+              <img src="https://img.shields.io/badge/%20%20📄_EXECUTIVE_CV%20%20-0E75B6?style=for-the-badge&logo=googledrive&logoColor=white" alt="Review CV"/>
+            </a><br><br>
+            <font face="monospace" size="2"><b><code>&gt; ready</code> --resume.pdf</b></font>
+          </td>
+        </tr>
+      </table>
     </td>
-    <td width="73%" align="center" valign="middle">
+    <td width="70%" align="center" valign="middle">
       <a href="https://committers.top/sri_lanka" target="_blank">
         <img src="./assets/about-card.svg" width="100%" alt="Dulana Chathurma Terminal Profile Card" />
       </a>
     </td>
   </tr>
 </table>
-
 </div>
 
 <p align="right"><a href="#top">⬆️ Back to Top</a></p>
