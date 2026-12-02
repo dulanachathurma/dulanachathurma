@@ -249,20 +249,12 @@ def compute_grade_and_score(m: dict) -> dict:
 
     total_score = round(min(100.0, commit_pts + pr_pts + repo_pts + consistency_pts + community_pts), 1)
 
-    if total_score >= 95:
-        grade = "S"
-    elif total_score >= 88:
+    if total_score >= 88:
         grade = "A+"
-    elif total_score >= 80:
+    elif total_score >= 75:
         grade = "A"
-    elif total_score >= 72:
-        grade = "A-"
-    elif total_score >= 64:
-        grade = "B+"
     elif total_score >= 55:
         grade = "B"
-    elif total_score >= 45:
-        grade = "C+"
     else:
         grade = "C"
 
@@ -295,7 +287,7 @@ def render_stats_grade_card(m: dict, g: dict, updated_utc: str) -> str:
       .title {{ font-family: 'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif; font-size: 17px; font-weight: 700; fill: #ff9800; }}
       .label {{ font-family: 'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13px; font-weight: 600; fill: #e5e7eb; }}
       .val {{ font-family: 'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13.5px; font-weight: 700; fill: #ffffff; }}
-      .grade {{ font-family: 'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif; font-size: 28px; font-weight: 800; fill: #ffffff; }}
+      .grade {{ font-family: 'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif; font-size: 28px; font-weight: 800; fill: #22c55e; }}
       .sub {{ font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; fill: #9ca3af; }}
     </style>
   </defs>
@@ -304,12 +296,12 @@ def render_stats_grade_card(m: dict, g: dict, updated_utc: str) -> str:
 
   <!-- Header -->
   <text x="24" y="34" class="title">Dulana Chathurma's GitHub Stats</text>
-  <g transform="translate(446, 18)">
-    <rect x="0" y="0" width="70" height="20" rx="10" fill="#262626" stroke="#ff9800" stroke-width="0.9"/>
-    <circle cx="13" cy="10" r="3.5" fill="#22c55e">
+  <g transform="translate(446, 17)">
+    <rect x="0" y="0" width="68" height="22" rx="11" fill="#222222" stroke="#22c55e" stroke-width="1"/>
+    <circle cx="14" cy="11" r="3.5" fill="#22c55e">
       <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
     </circle>
-    <text x="42" y="13.5" text-anchor="middle" fill="#ffb74d" font-family="monospace" font-size="10" font-weight="700">LIVE</text>
+    <text x="42" y="14.5" text-anchor="middle" fill="#4ade80" font-family="monospace" font-size="10" font-weight="700">LIVE</text>
   </g>
 
   <!-- Stats Rows (Left Column) -->
