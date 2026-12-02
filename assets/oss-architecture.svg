@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 472" width="100%" role="img" aria-label="Dulana Chathurma Open-Source Software Engineering Upstream Architecture Diagram">
+  <defs>
+    <linearGradient id="archBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+
+    <pattern id="archGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="16" cy="16" r="0.9" fill="#cbd5e1" fill-opacity="0.5"/>
+    </pattern>
+
+    <filter id="cardShadow" x="-8%" y="-12%" width="116%" height="132%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="2" y="2" width="996" height="468" rx="20" fill="url(#archBg)" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="2" y="2" width="996" height="468" rx="20" fill="url(#archGrid)"/>
+
+  <!-- Header -->
+  <g transform="translate(362, 18)">
+    <rect x="0" y="0" width="276" height="22" rx="11" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+    <text x="138" y="14.5" text-anchor="middle" fill="#1d4ed8" class="mono" font-size="9.8" font-weight="700" letter-spacing="0.7">UPSTREAM ARCHITECTURE</text>
+  </g>
+  <text x="500" y="64" text-anchor="middle" fill="#0f172a" class="sans" font-size="21" font-weight="800" letter-spacing="-0.4">
+    Open-Source Engineering &amp; Upstream Topology
+  </text>
+  <text x="500" y="84" text-anchor="middle" fill="#475569" class="sans" font-size="12" font-weight="500">
+    Cloud-Native Go CLIs, Enterprise React Design Systems, API Portals &amp; Multi-Release Documentation
+  </text>
+
+  <!-- Central Contributor Core Node -->
+  <g transform="translate(310, 102)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="380" height="48" rx="12" fill="#0f172a"/>
+    <circle cx="22" cy="24" r="5" fill="#3b82f6"/>
+    <text x="36" y="21" fill="#f8fafc" class="sans" font-size="12.5" font-weight="700">dulanachathurma — Upstream Engineering Core</text>
+    <text x="36" y="37" fill="#94a3b8" class="mono" font-size="9.5">CLA &amp; DCO Verified  •  Go  •  TypeScript  •  WCAG 2.1 AA  •  Vitest / Jest</text>
+  </g>
+
+  <!-- Architectural Bus Connectors -->
+  <g stroke="#94a3b8" stroke-width="1.5" fill="none">
+    <path d="M 500,150 L 500,168"/>
+    <path d="M 240,168 L 728,168"/>
+    <path d="M 240,168 L 240,184"/>
+    <path d="M 728,168 L 728,184"/>
+  </g>
+  <circle cx="500" cy="168" r="3" fill="#2563eb"/>
+  <circle cx="240" cy="168" r="3" fill="#10b981"/>
+  <circle cx="728" cy="168" r="3" fill="#2563eb"/>
+
+  <!-- Lane 1 Header: Merged Upstream PRs -->
+  <g transform="translate(115, 184)">
+    <rect x="0" y="0" width="250" height="26" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-width="1.2"/>
+    <circle cx="16" cy="13" r="4" fill="#10b981"/>
+    <text x="132" y="17" text-anchor="middle" fill="#047857" class="mono" font-size="10.5" font-weight="700">MERGED UPSTREAM PRs (2)</text>
+  </g>
+
+  <!-- Lane 2 Header: Active Enterprise Upstream PRs -->
+  <g transform="translate(583, 184)">
+    <rect x="0" y="0" width="290" height="26" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+    <circle cx="16" cy="13" r="4" fill="#2563eb"/>
+    <text x="152" y="17" text-anchor="middle" fill="#1d4ed8" class="mono" font-size="10.5" font-weight="700">ACTIVE ENTERPRISE UPSTREAM PRs</text>
+  </g>
+
+  <!-- Left Spine Connector -->
+  <g stroke="#cbd5e1" stroke-width="1.5" fill="none">
+    <path d="M 240,210 L 240,222 L 42,222 L 42,374 L 62,374"/>
+    <path d="M 42,268 L 62,268"/>
+  </g>
+  <circle cx="42" cy="268" r="3" fill="#10b981"/>
+  <circle cx="42" cy="374" r="3" fill="#10b981"/>
+
+  <!-- Merged Card 1: CNCF OpenChoreo PR #5510 -->
+  <g transform="translate(62, 226)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="388" height="86" rx="12" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.4"/>
+    <rect x="0" y="14" width="4" height="58" rx="2" fill="#10b981"/>
+    <rect x="16" y="13" width="60" height="18" rx="4" fill="#ecfdf5" stroke="#10b981" stroke-width="0.8"/>
+    <text x="46" y="25.5" text-anchor="middle" fill="#047857" class="mono" font-size="9.5" font-weight="700">MERGED</text>
+    <text x="86" y="25.5" fill="#0f172a" class="mono" font-size="11" font-weight="700">PR #5510</text>
+    <text x="372" y="25.5" text-anchor="end" fill="#059669" class="mono" font-size="9.8">Commit 02b2ca3</text>
+    <text x="16" y="50" fill="#0f172a" class="sans" font-size="14" font-weight="700">CNCF OpenChoreo (Go CLI)</text>
+    <text x="16" y="69" fill="#475569" class="sans" font-size="11">Duplicate release binding guard in environment promotion (#5640)</text>
+  </g>
+
+  <!-- Merged Card 2: Doocs LeetCode PR #6231 -->
+  <g transform="translate(62, 330)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="388" height="86" rx="12" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.4"/>
+    <rect x="0" y="14" width="4" height="58" rx="2" fill="#10b981"/>
+    <rect x="16" y="13" width="60" height="18" rx="4" fill="#ecfdf5" stroke="#10b981" stroke-width="0.8"/>
+    <text x="46" y="25.5" text-anchor="middle" fill="#047857" class="mono" font-size="9.5" font-weight="700">MERGED</text>
+    <text x="86" y="25.5" fill="#0f172a" class="mono" font-size="11" font-weight="700">PR #6231</text>
+    <text x="372" y="25.5" text-anchor="end" fill="#059669" class="mono" font-size="9.8">36k+ Stars • #22 Global</text>
+    <text x="16" y="50" fill="#0f172a" class="sans" font-size="14" font-weight="700">Doocs LeetCode</text>
+    <text x="16" y="69" fill="#475569" class="sans" font-size="11">Optimal O(n) Dynamic Programming solution — Trapping Rain Water</text>
+  </g>
+
+  <!-- Right Bus Connectors -->
+  <g stroke="#cbd5e1" stroke-width="1.5" fill="none">
+    <path d="M 728,210 L 728,220"/>
+    <path d="M 600,220 L 854,220"/>
+    <path d="M 600,220 L 600,226"/>
+    <path d="M 854,220 L 854,226"/>
+    <path d="M 600,302 L 600,312"/>
+    <path d="M 854,302 L 854,312"/>
+    <path d="M 728,388 L 728,398"/>
+  </g>
+
+  <!-- Active Upstream Card 1: WSO2 Oxygen UI PR #704 -->
+  <g transform="translate(480, 226)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="238" height="76" rx="11" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.3"/>
+    <rect x="0" y="12" width="4" height="52" rx="2" fill="#2563eb"/>
+    <rect x="14" y="11" width="64" height="16" rx="4" fill="#eff6ff" stroke="#3b82f6" stroke-width="0.7"/>
+    <text x="46" y="22" text-anchor="middle" fill="#1d4ed8" class="mono" font-size="8.8" font-weight="700">UPSTREAM</text>
+    <text x="224" y="22.5" text-anchor="end" fill="#2563eb" class="mono" font-size="10.2" font-weight="700">PR #704</text>
+    <text x="14" y="44" fill="#0f172a" class="sans" font-size="12.5" font-weight="700">WSO2 Oxygen UI</text>
+    <text x="14" y="61" fill="#475569" class="sans" font-size="10">AIAssistant &amp; Copilot · WCAG 2.1 AA</text>
+  </g>
+
+  <!-- Active Upstream Card 2: WSO2 APIM Apps PR #1437 -->
+  <g transform="translate(734, 226)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="238" height="76" rx="11" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.3"/>
+    <rect x="0" y="12" width="4" height="52" rx="2" fill="#2563eb"/>
+    <rect x="14" y="11" width="64" height="16" rx="4" fill="#eff6ff" stroke="#3b82f6" stroke-width="0.7"/>
+    <text x="46" y="22" text-anchor="middle" fill="#1d4ed8" class="mono" font-size="8.8" font-weight="700">UPSTREAM</text>
+    <text x="224" y="22.5" text-anchor="end" fill="#2563eb" class="mono" font-size="10.2" font-weight="700">PR #1437</text>
+    <text x="14" y="44" fill="#0f172a" class="sans" font-size="12.5" font-weight="700">WSO2 APIM Apps</text>
+    <text x="14" y="61" fill="#475569" class="sans" font-size="10">Scope Pagination &amp; Null-Safety · Jest</text>
+  </g>
+
+  <!-- Active Upstream Card 3: WSO2 Docs-IS PRs #6442–#6446 -->
+  <g transform="translate(480, 312)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="238" height="76" rx="11" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.3"/>
+    <rect x="0" y="12" width="4" height="52" rx="2" fill="#2563eb"/>
+    <rect x="14" y="11" width="64" height="16" rx="4" fill="#eff6ff" stroke="#3b82f6" stroke-width="0.7"/>
+    <text x="46" y="22" text-anchor="middle" fill="#1d4ed8" class="mono" font-size="8.8" font-weight="700">UPSTREAM</text>
+    <text x="224" y="22.5" text-anchor="end" fill="#2563eb" class="mono" font-size="9.5" font-weight="700">#6442–#6446</text>
+    <text x="14" y="44" fill="#0f172a" class="sans" font-size="12.5" font-weight="700">WSO2 Docs-IS (5 PRs)</text>
+    <text x="14" y="61" fill="#475569" class="sans" font-size="10">Sentence-Case · master &amp; 6.1.0–5.11.0</text>
+  </g>
+
+  <!-- Active Upstream Card 4: Ballerina Dev Website PR #10487 -->
+  <g transform="translate(734, 312)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="238" height="76" rx="11" fill="#ffffff" stroke="#99f6e4" stroke-width="1.3"/>
+    <rect x="0" y="12" width="4" height="52" rx="2" fill="#0d9488"/>
+    <rect x="14" y="11" width="64" height="16" rx="4" fill="#f0fdfa" stroke="#14b8a6" stroke-width="0.7"/>
+    <text x="46" y="22" text-anchor="middle" fill="#0f766e" class="mono" font-size="8.8" font-weight="700">UPSTREAM</text>
+    <text x="224" y="22.5" text-anchor="end" fill="#0d9488" class="mono" font-size="10.2" font-weight="700">PR #10487</text>
+    <text x="14" y="44" fill="#0f172a" class="sans" font-size="12.5" font-weight="700">Ballerina Dev Website</text>
+    <text x="14" y="61" fill="#475569" class="sans" font-size="10">Guides, Resources &amp; Templates</text>
+  </g>
+
+  <!-- Active Upstream Card 5: CNCF OpenChoreo PRs #5430 & #5509 -->
+  <g transform="translate(480, 398)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="492" height="50" rx="11" fill="#ffffff" stroke="#bae6fd" stroke-width="1.3"/>
+    <rect x="0" y="9" width="4" height="32" rx="2" fill="#0284c7"/>
+    <rect x="14" y="16" width="64" height="18" rx="4" fill="#f0f9ff" stroke="#0284c7" stroke-width="0.7"/>
+    <text x="46" y="28.5" text-anchor="middle" fill="#0369a1" class="mono" font-size="8.8" font-weight="700">UPSTREAM</text>
+    <text x="90" y="22" fill="#0f172a" class="sans" font-size="12" font-weight="700">CNCF OpenChoreo (Go CLI &amp; AuthZ)</text>
+    <text x="90" y="38" fill="#475569" class="sans" font-size="10.2">occ apply stdin (-f -) / --dry-run &amp; secret resource.name AuthZ</text>
+    <text x="476" y="28.5" text-anchor="end" fill="#0284c7" class="mono" font-size="10.2" font-weight="700">PRs #5430 &amp; #5509</text>
+  </g>
+</svg>

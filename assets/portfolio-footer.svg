@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 128" width="100%" role="img" aria-label="Dulana Chathurma Minimalist Portfolio Footer">
+  <defs>
+    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="accentRule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e2e8f0" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#bfdbfe"/>
+      <stop offset="50%" stop-color="#2563eb"/>
+      <stop offset="70%" stop-color="#bfdbfe"/>
+      <stop offset="100%" stop-color="#e2e8f0" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="996" height="124" rx="18" fill="url(#footerBg)" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="140" y="18" width="720" height="2" rx="1" fill="url(#accentRule)"/>
+
+  <!-- Subtle Geometric Edge Nodes -->
+  <g stroke="#cbd5e1" stroke-width="1" fill="none">
+    <path d="M 38,44 L 74,64 L 46,92"/>
+    <circle cx="38" cy="44" r="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.3"/>
+    <circle cx="74" cy="64" r="3.5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.3"/>
+    <circle cx="46" cy="92" r="2.8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+
+    <path d="M 962,44 L 926,64 L 954,92"/>
+    <circle cx="962" cy="44" r="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.3"/>
+    <circle cx="926" cy="64" r="3.5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.3"/>
+    <circle cx="954" cy="92" r="2.8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+  </g>
+
+  <text x="500" y="52" text-anchor="middle" fill="#0f172a" class="sans" font-size="16" font-weight="700" letter-spacing="-0.2">
+    Dulana Chathurma — Engineering Clarity, Systems Precision &amp; Applied AI
+  </text>
+
+  <text x="500" y="76" text-anchor="middle" fill="#475569" class="sans" font-size="12" font-weight="500">
+    University of Kelaniya '29  ·  2027 Software Engineering &amp; AI/ML Internships  ·  Open-Source Contributor
+  </text>
+
+  <g transform="translate(310, 92)">
+    <rect x="0" y="0" width="380" height="22" rx="11" fill="#0f172a"/>
+    <text x="190" y="14.5" text-anchor="middle" fill="#e2e8f0" class="sans" font-size="10.2" font-weight="600">
+      <tspan fill="#60a5fa">dulanaportfolio.vercel.app</tspan>  •  github.com/dulanachathurma
+    </text>
+  </g>
+</svg>

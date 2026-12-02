@@ -1,61 +1,63 @@
-<!-- 🌟 HEADER SECTION 🌟 -->
+<div id="top"></div>
+
+<!-- 🏛️ APPLE-MINIMALIST PORTFOLIO HERO -->
 <div align="center">
-<img src="assets/header.svg" width="100%" alt="Dulana Chathurma Terminal Header"/>
+<img src="assets/portfolio-hero.svg" width="100%" alt="Dulana Chathurma — Engineering Enterprise Intelligence"/>
 </div>
 
 <br>
 
-<div align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0E75B6&center=true&vcenter=true&width=700&lines=Full-Stack+%26+UI%2FUX+Architect;AI+%26+Machine+Learning+Explorer;Actively+Seeking+2027+Internships;Crafting+Intelligent+Digital+Experiences" alt="Typing Title"/></a>
-</div>
-
-<br>
-
-<!-- 🧭 TOP NAVIGATION BAR & QUICK JUMP DROPDOWN -->
+<!-- 🧭 STICKY-STYLE TOP NAVIGATION BAR -->
 <p align="center">
-  <a href="#overview"><b>Overview</b></a> &nbsp;•&nbsp;
-  <a href="#open-source"><b>Open Source</b></a> &nbsp;•&nbsp;
-  <a href="#projects"><b>Projects</b></a> &nbsp;•&nbsp;
-  <a href="#tech-stack"><b>Tech Stack</b></a> &nbsp;•&nbsp;
-  <a href="#certifications"><b>Certifications</b></a> &nbsp;•&nbsp;
-  <a href="#analytics"><b>Analytics</b></a>
+  <a href="#about"><b>🧭 About</b></a> &nbsp;•&nbsp;
+  <a href="#skills"><b>🧩 Skills</b></a> &nbsp;•&nbsp;
+  <a href="#open-source"><b>🏛️ Open Source</b></a> &nbsp;•&nbsp;
+  <a href="#projects"><b>🚀 Projects</b></a> &nbsp;•&nbsp;
+  <a href="#certificates"><b>📜 Certificates</b></a> &nbsp;•&nbsp;
+  <a href="#analytics"><b>📊 Analytics</b></a> &nbsp;•&nbsp;
+  <a href="#contact"><b>✉️ Contact</b></a>
 </p>
 
+<!-- 📑 INTERACTIVE SECTION DIRECTORY -->
 <div align="center">
 <details>
-<summary>☰ Portfolio Sections (Click to Expand)</summary>
+<summary>☰ Portfolio Section Directory (Click to Expand &amp; Jump)</summary>
 <br>
 <table>
 <thead>
 <tr>
 <th align="left">Section</th>
-<th align="left">Highlights</th>
+<th align="left">Contents &amp; Quick Jump</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><a href="#overview"><b>Overview &amp; Connect</b></a></td>
-<td>Engineering background, University of Kelaniya '29, 2027 SE / AI-ML Internship goal, social links &amp; CV</td>
+<td><a href="#about"><b>🧭 About</b></a></td>
+<td>Profile overview, University of Kelaniya BSc (Hons) Software Engineering '29, 2027 Internship goal &amp; Executive CV</td>
 </tr>
 <tr>
-<td><a href="#open-source"><b>Open-Source Contributions</b></a></td>
-<td>Contribution Mango Tree + upstream PRs across CNCF OpenChoreo, Doocs LeetCode, WSO2 &amp; Ballerina</td>
+<td><a href="#skills"><b>🧩 Skills Bento Grid</b></a></td>
+<td>2×3 matrix covering Languages, Mobile, Web, Databases &amp; Backend, AI &amp; Computer Vision, and Tools &amp; IDEs</td>
 </tr>
 <tr>
-<td><a href="#projects"><b>Engineering Projects</b></a></td>
-<td>6 flagship AI, Cloud-Native, OS &amp; Full-Stack systems + 6 additional projects</td>
+<td><a href="#open-source"><b>🏛️ Open-Source Architecture</b></a></td>
+<td>Upstream engineering topology diagram + Merged &amp; Active PRs across CNCF OpenChoreo, Doocs, WSO2 &amp; Ballerina</td>
 </tr>
 <tr>
-<td><a href="#tech-stack"><b>Tech Stack</b></a></td>
-<td>Languages, Mobile, Web, Databases &amp; Backend, AI &amp; Computer Vision, Tools &amp; IDEs</td>
+<td><a href="#projects"><b>🚀 Featured Projects</b></a></td>
+<td>6 flagship AI, Cloud-Native, OS &amp; Full-Stack systems + <a href="#additional-projects"><b>6 additional engineering projects</b></a></td>
 </tr>
 <tr>
-<td><a href="#certifications"><b>Verified Certifications</b></a></td>
-<td>Harvard University CS50x Certificate &amp; capstone repository</td>
+<td><a href="#certificates"><b>📜 Certificates</b></a></td>
+<td>Harvard University CS50x verified certificate &amp; capstone repository</td>
 </tr>
 <tr>
-<td><a href="#analytics"><b>GitHub Analytics</b></a></td>
-<td>Profile summary, contribution stats, streak metrics &amp; WakaTime live coding activity</td>
+<td><a href="#analytics"><b>📊 Analytics</b></a></td>
+<td>GitHub profile summary, contribution stats, streak metrics &amp; WakaTime coding activity</td>
+</tr>
+<tr>
+<td><a href="#contact"><b>✉️ Contact &amp; Footer</b></a></td>
+<td>Direct channels, engineering quote &amp; portfolio footer (<a href="#top">Return to Top</a>)</td>
 </tr>
 </tbody>
 </table>
@@ -66,49 +68,122 @@
 <hr>
 <br>
 
-<!-- 👨‍💻 OVERVIEW & CONNECT SECTION -->
-<a id="overview"></a>
+<!-- 👨‍💻 ABOUT SECTION -->
+<div id="about"></div>
+<h2 align="center">🧭 About Me</h2>
+
 <div align="center">
 <table>
 <tr>
-<td align="center" width="30%">
-<img src="https://github.com/user-attachments/assets/255391c9-5e74-4ce2-a7d9-969c3746686e" width="180px" style="border-radius: 50%; box-shadow: 0 0 20px rgba(10,31,94,0.8);" alt="Dulana Profile"/>
+<td align="center" width="32%">
+<img src="https://github.com/user-attachments/assets/255391c9-5e74-4ce2-a7d9-969c3746686e" width="185px" style="border-radius: 50%; box-shadow: 0 8px 24px rgba(15,23,42,0.18);" alt="Dulana Chathurma Profile Photo"/>
 </td>
-<td align="left" width="40%">
-<h2>Hi there! 👋 I'm Dulana</h2>
-<p>I blend <b>logical problem-solving</b> with <b>aesthetic UI/UX</b> to build robust software systems. Currently mastering Full-Stack Development while diving deep into the world of AI/ML.</p>
-<p>🎓 <b>Undergrad:</b> University of Kelaniya '29<br>
-🎯 <b>Goal:</b> 2027 SE / AI-ML Internship<br>
-💡 <b>Philosophy:</b> "Code is poetry, logic is art."</p>
-</td>
-<td align="center" width="30%">
-<img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="220px" alt="Coding GIF"/>
-</td>
-</tr>
-</table>
-</div>
-
-<!-- 🌐 SOCIAL CONNECT & RESUME -->
-<p align="center">
+<td align="left" width="68%">
+<h3>Hi there! 👋 I'm Dulana Chathurma</h3>
+<p>I blend <b>logical problem-solving</b> with <b>aesthetic UI/UX</b> to build robust software systems. Currently mastering Full-Stack Development while diving deep into the world of AI/ML and cloud-native open-source engineering.</p>
+<p>
+🎓 <b>Degree:</b> BSc (Hons) Software Engineering — University of Kelaniya '29<br>
+🎯 <b>Goal:</b> 2027 Software Engineering / AI-ML Internship<br>
+💡 <b>Philosophy:</b> <i>"Code is poetry, logic is art."</i>
+</p>
+<p>
 <a href="https://www.linkedin.com/in/dulana-chathurma-97748331a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:dulanachathurma99@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://medium.com/@dulanachathurma99"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
 <a href="https://dulanaportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-252F3F?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://wa.me/94767574844"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
 </p>
-
-<!-- 📄 FEATURED RESUME / CV BUTTON -->
-<p align="center">
-<a href="Dulana_Chathurma_Resume.pdf" target="_blank"><img src="https://img.shields.io/badge/📄_Review_Executive_CV-0E75B6?style=for-the-badge&logo=googledrive&logoColor=white" alt="Review CV"/></a>
+<p>
+<a href="Dulana_Chathurma_Resume.pdf" target="_blank"><img src="https://img.shields.io/badge/📄_Review_Executive_CV-0E75B6?style=for-the-badge&logo=googledrive&logoColor=white" alt="Review Executive CV"/></a>
 </p>
+</td>
+</tr>
+</table>
+</div>
 
-<br>
+<p align="right"><a href="#top">⬆️ Back to Top</a></p>
 <hr>
 <br>
 
-<!-- 🌐 OPEN SOURCE CONTRIBUTIONS -->
-<a id="open-source"></a>
-<h2 align="center">🚀 Open-Source Engineering &amp; Upstream Contributions</h2>
+<!-- 🧩 SKILLS BENTO-GRID (2x3 MATRIX) -->
+<div id="skills"></div>
+<h2 align="center">🧩 Engineering Skills &amp; Stack</h2>
+
+<div align="center">
+<table>
+<tr>
+<td width="33.3%" valign="top" align="center">
+<h3>💻 Languages</h3>
+<p><sub>Systems, object-oriented, web, and cloud-native integration languages.</sub></p>
+<p>
+<a href="https://skillicons.dev">
+<img src="https://skillicons.dev/icons?i=c,python,java,kotlin,js,ts,php,html,css&perline=5" alt="Languages" />
+</a>
+</p>
+<p>
+<img src="https://img.shields.io/badge/Ballerina-20B2AA?style=flat-square&logo=ballerina&logoColor=white" alt="Ballerina" />
+</p>
+</td>
+<td width="33.3%" valign="top" align="center">
+<h3>📱 Mobile Development</h3>
+<p><sub>Native Android engineering with declarative UI and clean state flows.</sub></p>
+<p>
+<a href="https://skillicons.dev">
+<img src="https://skillicons.dev/icons?i=kotlin,androidstudio,java" alt="Mobile Development" />
+</a>
+</p>
+<p><sub>Built native Android apps with <b>Kotlin</b>, <b>Jetpack Compose</b>, and <b>Java</b>.</sub></p>
+</td>
+<td width="33.3%" valign="top" align="center">
+<h3>🌐 Web Development</h3>
+<p><sub>Modern responsive interfaces, accessible design systems, and SPAs.</sub></p>
+<p>
+<a href="https://skillicons.dev">
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,js,ts,react,nextjs,nodejs,express,php&perline=6" alt="Web Development" />
+</a>
+</p>
+</td>
+</tr>
+<tr>
+<td width="33.3%" valign="top" align="center">
+<h3>🗄️ Databases &amp; Backend</h3>
+<p><sub>Relational &amp; NoSQL schemas, RESTful APIs, and JVM/Node services.</sub></p>
+<p>
+<a href="https://skillicons.dev">
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,ktor,nodejs,express,php&perline=4" alt="Databases & Backend" />
+</a>
+</p>
+</td>
+<td width="33.3%" valign="top" align="center">
+<h3>🤖 AI &amp; Computer Vision</h3>
+<p><sub>Real-time vision pipelines, gesture tracking, and LLM orchestration.</sub></p>
+<p>
+<img src="https://img.shields.io/badge/OPENCV-COMPUTER%20VISION-592E00?style=for-the-badge&logo=opencv&logoColor=white&labelColor=592E00&color=F78104" alt="OpenCV" /><br>
+<img src="https://img.shields.io/badge/MEDIAPIPE-HAND%20%26%20GESTURE%20TRACKING-592E00?style=for-the-badge&logo=google&logoColor=white&labelColor=592E00&color=F78104" alt="MediaPipe" /><br>
+<img src="https://img.shields.io/badge/GEMINI%20AI-LLM%20INTEGRATION-592E00?style=for-the-badge&logo=googlegemini&logoColor=white&labelColor=592E00&color=F78104" alt="Gemini AI" /><br>
+<img src="https://img.shields.io/badge/TENSORFLOW%20%26%20PYTORCH-DEEP%20LEARNING-592E00?style=for-the-badge&logo=tensorflow&logoColor=white&labelColor=592E00&color=F78104" alt="TensorFlow & PyTorch" />
+</p>
+</td>
+<td width="33.3%" valign="top" align="center">
+<h3>🧰 Tools &amp; IDEs</h3>
+<p><sub>Source control, API testing, UI design, cloud hosting, and OS environments.</sub></p>
+<p>
+<a href="https://skillicons.dev">
+<img src="https://skillicons.dev/icons?i=vscode,androidstudio,git,github,postman,figma,apple,linux,aws,vercel&perline=5" alt="Tools & IDEs" />
+</a>
+</p>
+</td>
+</tr>
+</table>
+</div>
+
+<p align="right"><a href="#top">⬆️ Back to Top</a></p>
+<hr>
+<br>
+
+<!-- 🏛️ OPEN-SOURCE ARCHITECTURE -->
+<div id="open-source"></div>
+<h2 align="center">🏛️ Open-Source Engineering &amp; Upstream Contributions</h2>
 
 <p align="center">
 <img src="https://img.shields.io/badge/Focus-Cloud--Native_%7C_Design_Systems_%7C_API_Mgmt-0F172A?style=for-the-badge" alt="Focus Areas"/>
@@ -117,23 +192,24 @@
 </p>
 
 <div align="center">
-<img src="assets/contributions-tree.svg" width="100%" alt="Open-Source Contribution Mango Tree separating Merged Contributions and Active Upstream PRs"/>
+<img src="assets/oss-architecture.svg" width="100%" alt="Open-Source Upstream Architecture Diagram"/>
 </div>
 
 <br>
 
+<h3 align="center">Merged Upstream Pull Requests</h3>
 <div align="center">
 <table>
 <thead>
 <tr>
-<th align="left" width="23%">Ecosystem &amp; Scope</th>
-<th align="center" width="17%">Pull Request</th>
-<th align="left" width="60%">Technical Contribution &amp; Impact</th>
+<th align="left" width="24%">Ecosystem &amp; Scope</th>
+<th align="center" width="18%">Pull Request</th>
+<th align="left" width="58%">Technical Contribution &amp; Impact</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td rowspan="3" valign="top">
+<td valign="top">
 <b>CNCF OpenChoreo</b><br>
 <sub><code>occ</code> CLI, API &amp; AuthZ (Go)</sub>
 </td>
@@ -146,6 +222,37 @@
 <td>Enforced duplicate release binding detection during environment promotion in <code>occ</code> CLI (Issue <a href="https://github.com/openchoreo/openchoreo/issues/5640">#5640</a>).</td>
 </tr>
 <tr>
+<td valign="top">
+<b>Doocs LeetCode</b> (36k+ ⭐)<br>
+<sub>Ranked <b>#22 Global Contributor</b></sub>
+</td>
+<td align="center">
+<a href="https://github.com/doocs/leetcode/pull/6231">
+<img src="https://img.shields.io/badge/PR_%236231-MERGED-7C3AED?style=flat-square&logo=github&logoColor=white" alt="PR #6231 Merged"/>
+</a>
+</td>
+<td>Authored optimal O(n) Dynamic Programming solution for <i>Trapping Rain Water</i>.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h3 align="center">Active Enterprise &amp; Upstream Pull Requests</h3>
+<div align="center">
+<table>
+<thead>
+<tr>
+<th align="left" width="24%">Ecosystem &amp; Scope</th>
+<th align="center" width="18%">Pull Request</th>
+<th align="left" width="58%">Technical Contribution &amp; Impact</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td rowspan="2" valign="top">
+<b>CNCF OpenChoreo</b><br>
+<sub><code>occ</code> CLI &amp; AuthZ (Go)</sub>
+</td>
 <td align="center">
 <a href="https://github.com/openchoreo/openchoreo/pull/5430">
 <img src="https://img.shields.io/badge/PR_%235430-UPSTREAM-0284C7?style=flat-square&logo=github&logoColor=white" alt="PR #5430 Upstream"/>
@@ -160,18 +267,6 @@
 </a>
 </td>
 <td>Added <code>resource.name</code> condition evaluation for fine-grained secret authorization policies.</td>
-</tr>
-<tr>
-<td valign="top">
-<b>Doocs LeetCode</b> (36k+ ⭐)<br>
-<sub>Ranked <b>#22 Global Contributor</b></sub>
-</td>
-<td align="center">
-<a href="https://github.com/doocs/leetcode/pull/6231">
-<img src="https://img.shields.io/badge/PR_%236231-MERGED-7C3AED?style=flat-square&logo=github&logoColor=white" alt="PR #6231 Merged"/>
-</a>
-</td>
-<td>Authored optimal O(n) Dynamic Programming solution for <i>Trapping Rain Water</i>.</td>
 </tr>
 <tr>
 <td rowspan="4" valign="top">
@@ -218,17 +313,17 @@
 </table>
 </div>
 
-<br>
+<p align="right"><a href="#top">⬆️ Back to Top</a></p>
 <hr>
 <br>
 
-<!-- 🏗️ FEATURED PROJECTS (6 FLAGSHIP + 6 EXPANDABLE) -->
-<a id="projects"></a>
-<h2 align="center">🔥 Featured Engineering Projects</h2>
+<!-- 🚀 FEATURED PROJECTS BENTO GRID -->
+<div id="projects"></div>
+<h2 align="center">🚀 Featured Engineering Projects</h2>
 
 <div align="center">
 <table>
-<!-- Flagship Row 1: Real-Time AI & Cloud-Native AIOps -->
+<!-- Flagship Row 1: Real-Time AI & HealthTech -->
 <tr>
 <td width="50%" valign="top">
 <h3><b>🎙️ VoxBridge AI System</b></h3>
@@ -244,37 +339,8 @@
 <a href="https://github.com/dulanachathurma/Realtime-Live-Videos-Translator">🔗 <b>View Source Code</b></a>
 </td>
 <td width="50%" valign="top">
-<h3><b>🌌 AstroPulse-AIOps Observability Gateway</b></h3>
-<p>Cloud-native integration gateway built with Ballerina and Python that ingests microservice telemetry logs and leverages Claude AI for real-time automated Root Cause Analysis (RCA) across distributed services.</p>
-<p>
-<img src="https://img.shields.io/badge/Ballerina-20B2AA?style=flat-square&logo=ballerina&logoColor=white" alt="Ballerina" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/Claude_AI-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude AI" />
-<img src="https://img.shields.io/badge/AIOps-6366F1?style=flat-square" alt="AIOps" />
-</p>
-<br />
-<a href="https://github.com/dulanachathurma/AstroPulse-AIOps">🔗 <b>View Source Code</b></a>
-</td>
-</tr>
-
-<!-- Flagship Row 2: Bare-Metal Systems & HealthTech -->
-<tr>
-<td width="50%" valign="top">
-<h3><b>💻 Bare-Metal x86 Operating System</b></h3>
-<p>Custom bare-metal x86 operating system built from scratch featuring a custom bootloader, round-robin process scheduler, multithreading, physical memory management (PMM and heap), and a RAM disk file system.</p>
-<p>
-<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
-<img src="https://img.shields.io/badge/Assembly-525252?style=flat-square" alt="Assembly" />
-<img src="https://img.shields.io/badge/QEMU-FF6600?style=flat-square" alt="QEMU" />
-<img src="https://img.shields.io/badge/Systems_Programming-334155?style=flat-square" alt="Systems Programming" />
-</p>
-<br />
-<a href="https://github.com/dulanachathurma/seng21213-os">🔗 <b>View Source Code</b></a>
-</td>
-<td width="50%" valign="top">
 <h3><b>🏥 HealthPulse AI — Mobile &amp; Web Companion</b></h3>
-<p>Full-stack trilingual (English, Sinhala, and Tamil) health platform featuring real-time BMI analytics, symptom-based doctor recommendations, health vitals tracking, and persistent user profile management.</p>
+<p>A full-stack trilingual (English, Sinhala, and Tamil) health platform featuring real-time BMI analytics, symptom-based doctor recommendations, health vitals tracking, and persistent user profile management.</p>
 <p>
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
 <img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
@@ -287,7 +353,7 @@
 </td>
 </tr>
 
-<!-- Flagship Row 3: Production AI SaaS & Computer Vision -->
+<!-- Flagship Row 2: Cloud-Native AIOps & Bare-Metal OS -->
 <tr>
 <td width="50%" valign="top">
 <h3><b>✨ SriSeta Astrology Platform</b></h3>
@@ -302,6 +368,22 @@
 <a href="https://sriseta.vercel.app/">🔗 <b>Live Demo</b></a> |
 <a href="https://github.com/dulanachathurma/sriseta-astrology-platform">💻 <b>Repository</b></a>
 </td>
+<td width="50%" valign="top">
+<h3><b>💻 Bare-Metal x86 Operating System</b></h3>
+<p>A custom-built bare-metal x86 operating system featuring a bootloader, round-robin process scheduler, multithreading, physical memory management (PMM and heap), and a RAM disk file system.</p>
+<p>
+<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
+<img src="https://img.shields.io/badge/Assembly-525252?style=flat-square" alt="Assembly" />
+<img src="https://img.shields.io/badge/QEMU-FF6600?style=flat-square" alt="QEMU" />
+<img src="https://img.shields.io/badge/Systems_Programming-334155?style=flat-square" alt="Systems Programming" />
+</p>
+<br />
+<a href="https://github.com/dulanachathurma/seng21213-os">🔗 <b>View Source Code</b></a>
+</td>
+</tr>
+
+<!-- Flagship Row 3: Computer Vision & Production AI SaaS -->
+<tr>
 <td width="50%" valign="top">
 <h3><b>🖐️ AuraTouch AI System</b></h3>
 <p>Team-based AI computer vision system enabling touchless desktop navigation and mouse control through real-time hand gesture tracking and low-latency landmark gesture mapping.</p>
@@ -321,6 +403,31 @@
 <div align="center">
 <details>
 <summary>📂 View Additional Projects (6)</summary>
+<br>
+<table>
+<!-- Additional Row 1: Computer Vision & CS50 Capstone -->
+<tr>
+<td width="50%" valign="top">
+<h3><b>✨ SriSeta Astrology Platform</b></h3>
+<p>A full-stack, AI-powered digital astrology platform featuring real-time Sinhala horoscope generation via Google Gemini, automated web scraping, JWT authentication, and seamless consultation booking.</p>
+<p>
+<img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/MongoDB_Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+<img src="https://img.shields.io/badge/Google_Gemini_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini AI" />
+</p>
+<br />
+<a href="https://sriseta.vercel.app/">🔗 <b>Live Demo</b></a> |
+<a href="https://github.com/dulanachathurma/sriseta-astrology-platform">💻 <b>Repository</b></a>
+</td>
+</tr>
+</table>
+</div>
+
+<div id="additional-projects"></div>
+<div align="center">
+<details>
+<summary>📂 Explore All Engineering Projects (+6 More)</summary>
 <br>
 <table>
 <!-- Additional Row 1: Computer Vision & CS50 Capstone -->
@@ -351,20 +458,8 @@
 </td>
 </tr>
 
-<!-- Additional Row 2: Task-Flow & AutoPartsLanka -->
+<!-- Additional Row 2: E-Commerce & Task Management -->
 <tr>
-<td width="50%" valign="top">
-<h3><b>📝 Task-Flow — MERN App</b></h3>
-<p>A modern, responsive full-stack task management application featuring JWT authentication and priority-based task sorting.</p>
-<p>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
-<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-</p>
-<br />
-<a href="https://github.com/dulanachathurma/Task-Flow">🔗 <b>View Source Code</b></a>
-</td>
 <td width="50%" valign="top">
 <h3><b>🚗 AutoPartsLanka — Spare Parts System</b></h3>
 <p>A full-stack vehicle spare parts e-commerce and management system designed to streamline inventory, product catalog, and order processes.</p>
@@ -376,6 +471,18 @@
 </p>
 <br />
 <a href="http://autopartslanka.wuaze.com/">🔗 <b>Visit Live Website</b></a>
+</td>
+<td width="50%" valign="top">
+<h3><b>📝 Task-Flow — MERN App</b></h3>
+<p>A modern, responsive full-stack task management application featuring JWT authentication and priority-based task sorting.</p>
+<p>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+</p>
+<br />
+<a href="https://github.com/dulanachathurma/Task-Flow">🔗 <b>View Source Code</b></a>
 </td>
 </tr>
 
@@ -409,69 +516,14 @@
 </details>
 </div>
 
-<br>
+<p align="right"><a href="#top">⬆️ Back to Top</a></p>
 <hr>
 <br>
 
-<!-- 🚀 TECH ARSENAL (CATEGORIZED & CENTERED) -->
-<a id="tech-stack"></a>
-<h2 align="center">🛠️ Tech Stack</h2>
-
-<h4 align="center">💻 Languages</h4>
-<p align="center">
-<a href="https://skillicons.dev">
-<img src="https://skillicons.dev/icons?i=c,python,java,kotlin,js,ts,php,html,css" alt="Languages" />
-</a>
-</p>
-
-<h4 align="center">📱 Mobile Development</h4>
-<p align="center">
-<a href="https://skillicons.dev">
-<img src="https://skillicons.dev/icons?i=kotlin,androidstudio,java" alt="Mobile Development" />
-</a>
-<br>
-<sub>Built native Android apps with <b>Kotlin</b>, <b>Jetpack Compose</b>, and <b>Java</b>.</sub>
-</p>
-
-<h4 align="center">🌐 Web Development</h4>
-<p align="center">
-<a href="https://skillicons.dev">
-<img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,js,ts,react,nextjs,nodejs,express,php" alt="Web Development" />
-</a>
-</p>
-
-<h4 align="center">🗄️ Databases &amp; Backend</h4>
-<p align="center">
-<a href="https://skillicons.dev">
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,ktor,nodejs,express,php" alt="Databases & Backend" />
-</a>
-</p>
-
-<h4 align="center">🤖 AI &amp; Computer Vision</h4>
-<p align="center">
-<img src="https://img.shields.io/badge/OPENCV-COMPUTER%20VISION-592E00?style=for-the-badge&logo=opencv&logoColor=white&labelColor=592E00&color=F78104" alt="OpenCV" />
-<br>
-<img src="https://img.shields.io/badge/MEDIAPIPE-HAND%20%26%20GESTURE%20TRACKING-592E00?style=for-the-badge&logo=google&logoColor=white&labelColor=592E00&color=F78104" alt="MediaPipe" />
-<br>
-<img src="https://img.shields.io/badge/GEMINI%20AI-LLM%20INTEGRATION-592E00?style=for-the-badge&logo=googlegemini&logoColor=white&labelColor=592E00&color=F78104" alt="Gemini AI" />
-<br>
-<img src="https://img.shields.io/badge/TENSORFLOW%20%26%20PYTORCH-DEEP%20LEARNING-592E00?style=for-the-badge&logo=tensorflow&logoColor=white&labelColor=592E00&color=F78104" alt="TensorFlow & PyTorch" />
-</p>
-
-<h4 align="center">🧰 Tools &amp; IDEs</h4>
-<p align="center">
-<a href="https://skillicons.dev">
-<img src="https://skillicons.dev/icons?i=vscode,androidstudio,git,github,postman,figma,apple,linux,aws,vercel" alt="Tools & IDEs" />
-</a>
-</p>
-
-<br>
-<hr>
-<br>
-
-<!-- 🎓 CERTIFICATIONS & SPECIALIZATIONS -->
-<a id="certifications"></a>
+<!-- 📜 VERIFIED CERTIFICATES -->
+<div id="certificates"></div>
 <h2 align="center">📜 Verified Certifications</h2>
+
 <div align="center">
 <table>
 <tr>
@@ -492,12 +544,12 @@
 </table>
 </div>
 
-<br>
+<p align="right"><a href="#top">⬆️ Back to Top</a></p>
 <hr>
 <br>
 
-<!-- 📊 GITHUB ANALYTICS -->
-<a id="analytics"></a>
+<!-- 📊 GITHUB ANALYTICS & WAKATIME -->
+<div id="analytics"></div>
 <h2 align="center">📊 GitHub Analytics</h2>
 
 <div align="center">
@@ -506,18 +558,40 @@
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=dulanachathurma&background=000000&border=00FF00&ring=00FF00&fire=00FF00&currStreakNum=00FF00&currStreakLabel=00FF00&sideNums=00FF00&sideLabels=00FF00&dates=9E9E9E" alt="GitHub Streak" width="500px"/>
 </div>
 
-<!-- ⏱️ WAKATIME SVG BUTTON -->
 <br>
+
 <div align="center">
 <a href="https://wakatime.com/@f3e20f11-b2d0-4443-8ac3-f774b2d759a8"><img src="assets/wakatime-btn.svg" width="400" alt="WakaTime Stats Button"/></a>
 </div>
 
-<!-- 🌟 FOOTER -->
-<h2 align="center">✍️ Random Dev Quote</h2>
+<p align="right"><a href="#top">⬆️ Back to Top</a></p>
+<hr>
+<br>
+
+<!-- ✉️ CONTACT & MINIMALIST PORTFOLIO FOOTER -->
+<div id="contact"></div>
+<h2 align="center">✉️ Connect &amp; Collaborate</h2>
+
+<p align="center">
+Open to <b>2027 Software Engineering &amp; AI/ML Internships</b>, cloud-native open-source collaboration, and full-stack product engineering.
+</p>
+
+<p align="center">
+<a href="https://www.linkedin.com/in/dulana-chathurma-97748331a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:dulanachathurma99@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://medium.com/@dulanachathurma99"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
+<a href="https://dulanaportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-252F3F?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://wa.me/94767574844"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
+</p>
+
 <div align="center">
 <i>"First, solve the problem. Then, write the code." – John Johnson</i>
 </div>
+
 <br>
+
 <div align="center">
-<img src="assets/footer.svg" width="100%" alt="Dulana Chathurma Footer"/>
+<img src="assets/portfolio-footer.svg" width="100%" alt="Dulana Chathurma Minimalist Portfolio Footer"/>
 </div>
+
+<p align="right"><a href="#top">⬆️ Back to Top</a></p>
