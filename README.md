@@ -34,25 +34,34 @@
 <h2 align="center">🧭 About Me</h2>
 
 <div align="center">
+<img src="assets/about-card.svg" width="100%" alt="About Dulana Chathurma — Ranked #34 Top Active GitHub Contributor in Sri Lanka"/>
+</div>
+
+<br>
+
+<div align="center">
 <table>
 <tr>
-<td align="center" width="38%">
-<img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="240px" alt="Auto-Typing Developer Animation"/>
+<td align="center" width="32%">
+<img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="210px" alt="Auto-Typing Developer Animation"/>
 </td>
-<td align="left" width="62%">
-<h3>Hi there! 👋 I'm Dulana</h3>
-<p>I blend <b>logical problem-solving</b> with <b>aesthetic UI/UX</b> to build robust software systems. Currently mastering Full-Stack Development while diving deep into the world of AI/ML.</p>
-<p>🎓 <b>Undergrad:</b> University of Kelaniya — BSc (Hons) Software Engineering '29<br>
-🎯 <b>Goal:</b> 2027 SE / AI-ML Internship<br>
-💡 <b>Philosophy:</b> <i>"Code is poetry, logic is art."</i></p>
+<td align="left" width="68%">
+<p>
+<a href="https://committers.top/sri_lanka" target="_blank"><img src="https://img.shields.io/badge/🏆_Ranked_%2334_Sri_Lanka-Top_Active_GitHub_Contributor_(2K%2B_Commits)-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="Ranked #34 GitHub Contributor in Sri Lanka"/></a>
+</p>
+<p>I build end-to-end <b>Full-Stack Web Platforms</b>, <b>Native Android &amp; Mobile Apps</b> (<b>Kotlin</b>, <b>Jetpack Compose</b>, &amp; cross-platform companions like <i>HealthPulse AI</i>), and <b>AI/ML &amp; Cloud-Native Systems</b>.</p>
+<p>
+<a href="https://www.linkedin.com/in/dulana-chathurma-97748331a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:dulanachathurma99@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://medium.com/@dulanachathurma99"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
+<a href="https://dulanaportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-252F3F?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://wa.me/94767574844"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
+<a href="Dulana_Chathurma_Resume.pdf" target="_blank"><img src="https://img.shields.io/badge/📄_Executive_CV-0E75B6?style=for-the-badge&logo=googledrive&logoColor=white" alt="Review CV"/></a>
+</p>
 </td>
 </tr>
 </table>
 </div>
-
-<p align="center">
-<a href="Dulana_Chathurma_Resume.pdf" target="_blank"><img src="https://img.shields.io/badge/📄_Review_Executive_CV-0E75B6?style=for-the-badge&logo=googledrive&logoColor=white" alt="Review CV"/></a>
-</p>
 
 <p align="right"><a href="#top">⬆️ Back to Top</a></p>
 <hr>

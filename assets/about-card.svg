@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 324" width="100%" role="img" aria-label="About Dulana Chathurma — Ranked #34 Top Active GitHub Contributor in Sri Lanka">
+  <defs>
+    <linearGradient id="aboutBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+
+    <linearGradient id="rankCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="55%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+
+    <pattern id="aboutGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="16" cy="16" r="0.9" fill="#cbd5e1" fill-opacity="0.45"/>
+    </pattern>
+
+    <filter id="cardShadow" x="-6%" y="-10%" width="112%" height="125%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    </style>
+  </defs>
+
+  <!-- Outer Card Frame -->
+  <rect x="2" y="2" width="996" height="320" rx="22" fill="url(#aboutBg)" stroke="#dbeafe" stroke-width="1.5"/>
+  <rect x="2" y="2" width="996" height="320" rx="22" fill="url(#aboutGrid)"/>
+
+  <!-- LEFT PANEL: Sri Lanka #34 Recognition Spotlight Card -->
+  <g transform="translate(24, 24)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="310" height="272" rx="16" fill="url(#rankCardBg)" stroke="#334155" stroke-width="1"/>
+
+    <!-- Top Badge -->
+    <rect x="20" y="20" width="212" height="24" rx="12" fill="#f59e0b" fill-opacity="0.16" stroke="#f59e0b" stroke-width="1"/>
+    <text x="126" y="36" text-anchor="middle" fill="#fde047" class="mono" font-size="10" font-weight="700">🏆 SRI LANKA TOP CONTRIBUTOR</text>
+
+    <!-- Big Rank Callout -->
+    <text x="20" y="96" fill="url(#goldGrad)" class="sans" font-size="48" font-weight="800" letter-spacing="-1">#34</text>
+    <text x="114" y="76" fill="#f8fafc" class="sans" font-size="14" font-weight="700">Ranked in Sri Lanka</text>
+    <text x="114" y="95" fill="#94a3b8" class="sans" font-size="11.5">committers.top • Nov 2026</text>
+
+    <!-- Divider -->
+    <line x1="20" y1="116" x2="290" y2="116" stroke="#334155" stroke-width="1"/>
+
+    <!-- Achievement Description -->
+    <text x="20" y="140" fill="#e2e8f0" class="sans" font-size="12" font-weight="600">2,000+ Commits &amp; Active OSS</text>
+    <text x="20" y="159" fill="#94a3b8" class="sans" font-size="11">Recognized among the most active</text>
+    <text x="20" y="175" fill="#94a3b8" class="sans" font-size="11">GitHub engineers in Sri Lanka for</text>
+    <text x="20" y="191" fill="#94a3b8" class="sans" font-size="11">sustained open-source dedication.</text>
+
+    <!-- Live Pill -->
+    <rect x="20" y="212" width="270" height="38" rx="10" fill="#0b1220" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="36" cy="231" r="4" fill="#22c55e">
+      <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="48" y="228" fill="#f8fafc" class="sans" font-size="11" font-weight="700">University of Kelaniya</text>
+    <text x="48" y="242" fill="#60a5fa" class="mono" font-size="9.5">BSc (Hons) Software Engineering '29</text>
+  </g>
+
+  <!-- RIGHT PANEL: Modern Bio & Engineering Focus Card -->
+  <g transform="translate(352, 24)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="620" height="272" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+
+    <!-- Heading -->
+    <text x="26" y="42" fill="#0f172a" class="sans" font-size="22" font-weight="800" letter-spacing="-0.4">
+      Hi there! 👋 I'm Dulana Chathurma
+    </text>
+
+    <!-- Bio Lines (Full-Stack + Mobile Apps + AI/ML + OSS) -->
+    <text x="26" y="74" fill="#334155" class="sans" font-size="13.2" font-weight="500">
+      I blend logical problem-solving with aesthetic UI/UX to build scalable Full-Stack Web,
+    </text>
+    <text x="26" y="95" fill="#334155" class="sans" font-size="13.2" font-weight="500">
+      Native Android &amp; Mobile Apps (Kotlin, Jetpack Compose), and applied AI/ML systems —
+    </text>
+    <text x="26" y="116" fill="#334155" class="sans" font-size="13.2" font-weight="500">
+      spanning bare-metal OS kernels, cloud-native Go CLIs, and enterprise React platforms.
+    </text>
+
+    <!-- 3 Modern Focus Mini-Cards -->
+    <g transform="translate(26, 138)">
+      <!-- Card 1: Mobile & Full-Stack -->
+      <rect x="0" y="0" width="182" height="72" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+      <text x="14" y="24" fill="#1d4ed8" class="sans" font-size="12" font-weight="700">📱 Mobile &amp; Web</text>
+      <text x="14" y="43" fill="#334155" class="sans" font-size="11">Kotlin, Jetpack Compose</text>
+      <text x="14" y="59" fill="#64748b" class="sans" font-size="10.5">React, Next.js, Node, Ktor</text>
+
+      <!-- Card 2: AI/ML & Systems -->
+      <rect x="193" y="0" width="182" height="72" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+      <text x="207" y="24" fill="#0f766e" class="sans" font-size="12" font-weight="700">🤖 AI/ML &amp; Systems</text>
+      <text x="207" y="43" fill="#334155" class="sans" font-size="11">Gemini, Claude, OpenCV</text>
+      <text x="207" y="59" fill="#64748b" class="sans" font-size="10.5">Bare-Metal x86 OS, Go CLI</text>
+
+      <!-- Card 3: 2027 Internship Goal -->
+      <rect x="386" y="0" width="182" height="72" rx="11" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+      <text x="400" y="24" fill="#1d4ed8" class="sans" font-size="12" font-weight="700">🎯 2027 Goal</text>
+      <text x="400" y="43" fill="#1e293b" class="sans" font-size="11" font-weight="600">SE / AI-ML Internship</text>
+      <text x="400" y="59" fill="#475569" class="sans" font-size="10.5">Full-Stack · Mobile · Cloud</text>
+    </g>
+
+    <!-- Bottom Philosophy Strip -->
+    <rect x="26" y="224" width="568" height="30" rx="8" fill="#0f172a"/>
+    <text x="42" y="243" fill="#f8fafc" class="sans" font-size="11.5" font-weight="600">
+      💡 Philosophy: <tspan fill="#93c5fd" font-style="italic">"Code is poetry, logic is art."</tspan>
+    </text>
+    <text x="580" y="243" text-anchor="end" fill="#4ade80" class="mono" font-size="10" font-weight="700">
+      #34 SRI LANKA • 2K+ COMMITS
+    </text>
+  </g>
+</svg>
