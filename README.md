@@ -9,7 +9,7 @@
 
 <!-- ⌨️ AUTO-TYPING TITLE -->
 <div align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF0000&center=true&vcenter=true&width=700&lines=AI-Integrated+Full-Stack+%26+UI%2FUX+Developer;React+%E2%80%A2+Node+%E2%80%A2+Python+%7C+AI%2FML;Mobile+App+%26+Cloud-Native+Builder;BSc+(Hons)+SE+Undergraduate+%40+UoK" alt="Typing Title"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=8B0000&center=true&vcenter=true&width=700&lines=AI-Integrated+Full-Stack+%26+UI%2FUX+Developer;React+%E2%80%A2+Node+%E2%80%A2+Python+%7C+AI%2FML;Mobile+App+%26+Cloud-Native+Builder;BSc+(Hons)+SE+Undergraduate+%40+UoK" alt="Typing Title"/></a>
 </div>
 
 <br>
@@ -46,42 +46,39 @@
 <br>
 
 <div align="center">
-<table width="100%" cellpadding="10" cellspacing="10" border="0">
-  <tr>
-    <td width="27%" align="center" valign="middle" bgcolor="#f7f4e1">
-      <table width="100%" cellpadding="12" cellspacing="0" border="2" bordercolor="#7dd3fc" bgcolor="#ffffff">
-        <tr>
-          <td bgcolor="#f1f5f9" align="left">
-            <code><b>🔴 🟡 🟢 &nbsp; ~/cv — runner</b></code>
-          </td>
-        </tr>
-        <tr>
-          <td align="center" bgcolor="#ffffff">
-            <br>
-            <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="180" alt="Auto-Typing Developer Animation" />
-            <br><br>
-            <a href="Dulana_Chathurma_Resume.pdf" target="_blank">
-              <img src="https://img.shields.io/badge/%20%20📄_EXECUTIVE_CV%20%20-0E75B6?style=for-the-badge&logo=googledrive&logoColor=white" alt="Review CV"/>
-            </a>
-            <br><br>
-            <code><b>&gt; ready</b> --resume.pdf</code>
-            <br>
-          </td>
-        </tr>
-      </table>
-    </td>
-    <td width="73%" align="center" valign="middle">
-      <a href="https://committers.top/sri_lanka" target="_blank">
-        <img src="./assets/about-card.svg" width="100%" alt="Dulana Chathurma Terminal Profile Card" />
-      </a>
-    </td>
-  </tr>
+<table width="100%">
+<tr>
+<td width="27%" valign="top" align="center" bgcolor="#f7f4e1">
+<table width="100%" border="2" bordercolor="#7dd3fc" bgcolor="#ffffff">
+<tr>
+<td align="left" bgcolor="#f1f5f9">
+<sub><b>🔴 🟡 🟢 &nbsp;&nbsp; ~/cv — runner</b></sub>
+</td>
+</tr>
+<tr>
+<td align="center" bgcolor="#ffffff">
+<br>
+<img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="180" alt="Auto-Typing Developer Animation"/>
+<br><br>
+<a href="Dulana_Chathurma_Resume.pdf" target="_blank"><img src="https://img.shields.io/badge/📄_EXECUTIVE_CV-0E75B6?style=for-the-badge&logo=googledrive&logoColor=white" alt="Executive CV"/></a>
+<br><br>
+<code>&gt; ready --resume.pdf</code>
+<br><br>
+</td>
+</tr>
+</table>
+</td>
+<td width="73%" valign="top" align="center">
+<a href="https://committers.top/sri_lanka" target="_blank"><img src="./assets/about-card.svg" width="100%" alt="Dulana Chathurma — Ranked #34 Sri Lanka Developer Profile Card"/></a>
+</td>
+</tr>
 </table>
 </div>
 
 <p align="right"><a href="#top">⬆️ Back to Top</a></p>
 <hr>
 <br>
+
 <!-- 🏛️ OPEN-SOURCE ARCHITECTURE -->
 <div id="open-source"></div>
 <h2 align="center">🏛️ Open-Source Engineering &amp; Upstream Contributions</h2>
@@ -576,11 +573,12 @@ Open to <b>2027 Software Engineering &amp; AI/ML Internships</b>, cloud-native o
 <a href="https://www.linkedin.com/in/dulana-chathurma-97748331a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:dulanachathurma99@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://medium.com/@dulanachathurma99"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
+<a href="https://dulanaportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-252F3F?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://wa.me/94767574844"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
 </p>
 
 <div align="center">
-<h3><i>"First, solve the problem. Then, write the code." – John Johnson</i></h3>
+<i>"First, solve the problem. Then, write the code." – John Johnson</i>
 </div>
 
 <br>
