@@ -7,7 +7,7 @@
   </defs>
 
   <!-- Soft Cream/Yellow Outer Frame -->
-  <rect x="2" y="2" width="1196" height="516" rx="22" fill="#f7f4e1" stroke="#e6d89c" stroke-width="2"/>
+  <rect x="0" y="0" width="1200" height="520" rx="18" ry="18" fill="#f7f4e1" stroke="#e6d89c" stroke-width="4"/>
 
   <!-- White Inner Terminal Window -->
   <rect x="22" y="22" width="1156" height="476" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
