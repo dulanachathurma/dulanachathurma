@@ -69,7 +69,7 @@
 </table>
 </td>
 <td width="67%" valign="middle" align="center">
-<a href="https://committers.top/sri_lanka" target="_blank"><img src="./assets/about-card.svg?v=6" width="100%" alt="Dulana Chathurma — Ranked #34 Sri Lanka Developer Profile Card"/></a>
+<a href="https://committers.top/sri_lanka" target="_blank"><img src="./assets/about-card.svg?v=7" width="100%" alt="Dulana Chathurma — Ranked #34 Sri Lanka Developer Profile Card"/></a>
 </td>
 </tr>
 </table>
