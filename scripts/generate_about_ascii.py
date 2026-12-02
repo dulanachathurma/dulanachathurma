@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Generate a dark glassmorphism neofetch-style SVG with an ASCII portrait.
+"""Generate a clean white-card neofetch SVG with a black-and-white ASCII portrait.
 
-Reads `assets/dulana-profile.jpg`, performs background masking, contrast/detail
-enhancement, and aspect-ratio-corrected ASCII mapping, and writes
-`assets/about-me-neofetch.svg` with exact monospace alignment.
+Reads `assets/dulana-profile.jpg`, masks the studio background, applies
+high-contrast monochrome ASCII conversion with aspect-ratio correction, and
+writes `assets/about-me-neofetch.svg` with large, crisp typography.
 """
 
 from __future__ import annotations
@@ -20,15 +20,14 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 INPUT_IMAGE = ROOT_DIR / "assets" / "dulana-profile.jpg"
 OUTPUT_SVG = ROOT_DIR / "assets" / "about-me-neofetch.svg"
 
-# Dense-to-sparse ASCII ramp for high-clarity portrait rendering
-ASCII_RAMP = "@%#*+=-:."
+# Classic high-contrast ASCII ramp (densest -> lightest)
+ASCII_RAMP = "@%#*+=-:. "
 
 # Portrait grid geometry (monospace char aspect ratio ~1.85 height/width)
-ASCII_COLS = 64
+ASCII_COLS = 58
 CHAR_ASPECT = 1.85
-FONT_SIZE = 9.2
-LINE_HEIGHT = 10.2
-CHAR_WIDTH = 5.55
+FONT_SIZE = 10.2
+LINE_HEIGHT = 11.4
 
 
 def detect_background_mask(rgb: np.ndarray, threshold: int = 232) -> np.ndarray:
@@ -70,64 +69,46 @@ def detect_background_mask(rgb: np.ndarray, threshold: int = 232) -> np.ndarray:
     return bg_mask
 
 
-def stylize_pixel_color(r: int, g: int, b: int, lum: float) -> tuple[str, str]:
-    """Return (ascii_char, hex_color) tuned for dark glassmorphism terminal."""
-    # White shirt / bright collar highlights
-    if lum > 205 and max(r, g, b) - min(r, g, b) < 28:
-        char_idx = 0 if lum > 235 else 1
-        return ASCII_RAMP[char_idx], "#e2e8f0"
+def monochrome_char_and_shade(lum: float) -> tuple[str, str]:
+    """Map grayscale luminance (0=black, 255=white) to B&W ASCII char & shade."""
+    norm = max(0.0, min(1.0, lum / 255.0))
+    # Slightly higher gamma deepens facial features (eyes, brows, nose, lips)
+    gamma = norm ** 1.12
+    idx = int(gamma * (len(ASCII_RAMP) - 1))
+    idx = max(0, min(len(ASCII_RAMP) - 1, idx))
+    ch = ASCII_RAMP[idx]
 
-    # Navy tie / blue accents (blue channel noticeably higher than red)
-    if b > r + 14 and b > 45 and lum < 130:
-        char = "%" if lum > 70 else "#"
-        return char, "#60a5fa"
-
-    # Dark hair & dark suit: keep visible with crisp slate-blue/cyan tones
-    if lum < 68:
-        if lum < 30:
-            return ":", "#334155" if b >= r else "#3b495e"
-        if lum < 48:
-            return "+", "#475569"
-        return "=", "#64748b" if b > r + 6 else "#7c8ea6"
-
-    # Skin & midtones: map facial shading with warm-gold/natural highlights
-    norm = (lum - 68.0) / (205.0 - 68.0)
-    norm = max(0.0, min(1.0, norm))
-    # Brighter skin features get denser ink so face & highlights read naturally
-    ramp_idx = int((1.0 - norm) * (len(ASCII_RAMP) - 3))
-    ramp_idx = max(0, min(len(ASCII_RAMP) - 1, ramp_idx))
-    char = ASCII_RAMP[ramp_idx]
-
-    # Blend subtle terminal warmth (gold/amber) with natural skin tone
-    sr = int(min(255, r * 0.88 + 38))
-    sg = int(min(255, g * 0.88 + 30))
-    sb = int(min(255, b * 0.82 + 24))
-    return char, f"#{sr:02x}{sg:02x}{sb:02x}"
+    if ch == " ":
+        return " ", "#ffffff"
+    if lum < 55:
+        return ch, "#090d16"
+    if lum < 110:
+        return ch, "#1e293b"
+    if lum < 165:
+        return ch, "#334155"
+    if lum < 210:
+        return ch, "#475569"
+    return ch, "#64748b"
 
 
 def build_ascii_rows(image_path: Path) -> list[list[tuple[str, str]]]:
-    """Load, crop, enhance, and convert the portrait into colored ASCII rows."""
+    """Load, crop, enhance, and convert the portrait into B&W ASCII rows."""
     img = Image.open(image_path).convert("RGB")
 
-    # Trim outer margins slightly so head, shirt, tie, and suit fill the frame
     w, h = img.size
-    crop_box = (int(w * 0.03), int(h * 0.04), int(w * 0.97), int(h * 0.98))
+    crop_box = (int(w * 0.04), int(h * 0.04), int(w * 0.96), int(h * 0.98))
     img = img.crop(crop_box)
 
     cw, ch = img.size
     rows = max(24, round(ASCII_COLS * (ch / cw) / CHAR_ASPECT))
 
-    # Enhance local contrast & facial sharpness before downsampling
-    enhanced = ImageEnhance.Contrast(img).enhance(1.22)
-    enhanced = ImageEnhance.Brightness(enhanced).enhance(1.04)
-    enhanced = enhanced.filter(ImageFilter.UnsharpMask(radius=1.8, percent=135, threshold=3))
+    # Enhance contrast & edge clarity so facial features pop in B&W ASCII
+    enhanced = ImageEnhance.Contrast(img).enhance(1.45)
+    enhanced = enhanced.filter(ImageFilter.UnsharpMask(radius=2.0, percent=175, threshold=2))
 
-    # Resize with LANCZOS for crisp downsampling
-    small_rgb = np.array(enhanced.resize((ASCII_COLS, rows), Image.Resampling.LANCZOS))
     gray_img = ImageOps.autocontrast(enhanced.convert("L"), cutoff=1)
     small_gray = np.array(gray_img.resize((ASCII_COLS, rows), Image.Resampling.LANCZOS), dtype=float)
 
-    # Detect background on the downsampled raw image
     raw_small = np.array(img.resize((ASCII_COLS, rows), Image.Resampling.LANCZOS))
     bg_mask = detect_background_mask(raw_small, threshold=230)
 
@@ -136,11 +117,9 @@ def build_ascii_rows(image_path: Path) -> list[list[tuple[str, str]]]:
         row_cells: list[tuple[str, str]] = []
         for x in range(ASCII_COLS):
             if bg_mask[y, x]:
-                row_cells.append((" ", "#0b1120"))
+                row_cells.append((" ", "#ffffff"))
             else:
-                r, g, b = (int(small_rgb[y, x, 0]), int(small_rgb[y, x, 1]), int(small_rgb[y, x, 2]))
-                lum = float(small_gray[y, x])
-                row_cells.append(stylize_pixel_color(r, g, b, lum))
+                row_cells.append(monochrome_char_and_shade(float(small_gray[y, x])))
         ascii_rows.append(row_cells)
 
     return ascii_rows
@@ -151,7 +130,7 @@ def render_ascii_svg_lines(
     start_x: float,
     start_y: float,
 ) -> list[str]:
-    """Group adjacent same-color characters into <tspan> runs per SVG <text> row."""
+    """Group adjacent same-shade characters into <tspan> runs per SVG <text> row."""
     svg_lines: list[str] = []
     for row_idx, row in enumerate(ascii_rows):
         y_pos = start_y + row_idx * LINE_HEIGHT
@@ -161,7 +140,6 @@ def render_ascii_svg_lines(
 
         for ch, color in row:
             if ch == " ":
-                # Spaces don't need color changes; keep in current run to minimize spans
                 cur_chars.append(" ")
                 continue
             if color == cur_color or not cur_chars:
@@ -174,7 +152,7 @@ def render_ascii_svg_lines(
                 cur_chars = [ch]
 
         if cur_chars:
-            runs.append((cur_color or "#94a3b8", "".join(cur_chars)))
+            runs.append((cur_color or "#1e293b", "".join(cur_chars)))
 
         tspans = "".join(
             f'<tspan fill="{color}">{escape(text.replace(" ", "\u00a0"))}</tspan>'
@@ -205,62 +183,62 @@ def wrap_words(text: str, max_chars: int) -> list[str]:
     return lines
 
 
-def build_info_block(start_x: float, start_y: float) -> list[str]:
-    """Build the neofetch-style developer info block with Dulana's exact details."""
+def build_info_block(start_x: float, start_y: float) -> tuple[list[str], float]:
+    """Build the neofetch-style developer info block with larger readable fonts."""
     lines: list[str] = []
     y = start_y
 
     # Header: user@host + full name + subtitle
     lines.append(
         f'  <text x="{start_x:.1f}" y="{y:.1f}" class="term-title" xml:space="preserve">'
-        f'<tspan fill="#22d3ee" font-weight="700">dulana</tspan>'
-        f'<tspan fill="#94a3b8">@</tspan>'
-        f'<tspan fill="#fbbf24" font-weight="700">kelaniya</tspan>'
-        f'<tspan fill="#64748b">  —  </tspan>'
-        f'<tspan fill="#f8fafc" font-weight="700">Dulana Chathurma</tspan>'
-        f'</text>'
-    )
-    y += 20
-    lines.append(
-        f'  <text x="{start_x:.1f}" y="{y:.1f}" class="term-sub" xml:space="preserve">'
-        f'<tspan fill="#60a5fa">BSc (Hons) Software Engineering @ University of Kelaniya</tspan>'
-        f'</text>'
-    )
-    y += 16
-    lines.append(
-        f'  <text x="{start_x:.1f}" y="{y:.1f}" class="term-line" fill="#334155" xml:space="preserve">'
-        f'────────────────────────────────────────────────────────────────────'
+        f'<tspan fill="#0284c7" font-weight="700">dulana</tspan>'
+        f'<tspan fill="#64748b">@</tspan>'
+        f'<tspan fill="#d97706" font-weight="700">kelaniya</tspan>'
+        f'<tspan fill="#94a3b8">  —  </tspan>'
+        f'<tspan fill="#0f172a" font-weight="700">Dulana Chathurma</tspan>'
         f'</text>'
     )
     y += 24
+    lines.append(
+        f'  <text x="{start_x:.1f}" y="{y:.1f}" class="term-sub" xml:space="preserve">'
+        f'<tspan fill="#1d4ed8" font-weight="600">BSc (Hons) Software Engineering @ University of Kelaniya</tspan>'
+        f'</text>'
+    )
+    y += 18
+    lines.append(
+        f'  <text x="{start_x:.1f}" y="{y:.1f}" class="term-line" fill="#cbd5e1" xml:space="preserve">'
+        f'───────────────────────────────────────────────────────────'
+        f'</text>'
+    )
+    y += 28
 
     entries: Iterable[tuple[str, str, str]] = [
-        ("Role & Focus", "#22d3ee", "AI-Integrated Full-Stack, UI/UX, Mobile & Systems Developer"),
-        ("Academic / Goal", "#fbbf24", "BSc (Hons) Software Engineering (UoK '29) | 2027 SE & AI-ML Intern"),
+        ("Role & Focus", "#0284c7", "AI-Integrated Full-Stack, UI/UX, Mobile & Systems Developer"),
+        ("Academic / Goal", "#d97706", "BSc (Hons) Software Engineering (UoK '29) | 2027 SE & AI-ML Intern"),
         (
             "Languages & Stack",
-            "#60a5fa",
+            "#1d4ed8",
             "Kotlin, Jetpack Compose, React, Next.js, Node.js, Express, Python, Go, Ballerina, C, Assembly (x86), Java, PHP",
         ),
         (
             "AI & Tools",
-            "#22d3ee",
+            "#0284c7",
             "Gemini API, OpenCV, MediaPipe, TensorFlow, VS Code, Android Studio, Git/GitHub CLI",
         ),
         (
             "Projects & OSS",
-            "#fbbf24",
+            "#d97706",
             "SuwaGo Mobile (HealthPulse AI), NextHalt, VoxBridge AI, x86 OS, AuraTouch AI, OpenChoreo / WSO2 / Ballerina PRs",
         ),
         (
             "Location & Club",
-            "#60a5fa",
+            "#1d4ed8",
             "Kelaniya & Beliatta, Sri Lanka | IEEE Student Member (#102613884), Gavel Club UoK, LED KLN",
         ),
     ]
 
-    val_x = start_x + 148
-    max_chars = 66
+    val_x = start_x + 174
+    max_chars = 52
 
     for label, accent, value in entries:
         wrapped = wrap_words(value, max_chars)
@@ -271,150 +249,144 @@ def build_info_block(start_x: float, start_y: float) -> list[str]:
             f'</text>'
         )
         lines.append(
-            f'  <text x="{start_x + 136:.1f}" y="{y:.1f}" class="term-kv" fill="#64748b" xml:space="preserve">:</text>'
+            f'  <text x="{start_x + 158:.1f}" y="{y:.1f}" class="term-kv" fill="#64748b" xml:space="preserve">:</text>'
         )
         lines.append(
-            f'  <text x="{val_x:.1f}" y="{y:.1f}" class="term-kv" fill="#e2e8f0" xml:space="preserve">{first_line}</text>'
+            f'  <text x="{val_x:.1f}" y="{y:.1f}" class="term-kv" fill="#0f172a" xml:space="preserve">{first_line}</text>'
         )
-        y += 19
+        y += 22
         for cont in wrapped[1:]:
             lines.append(
-                f'  <text x="{val_x:.1f}" y="{y:.1f}" class="term-kv" fill="#cbd5e1" xml:space="preserve">{escape(cont)}</text>'
+                f'  <text x="{val_x:.1f}" y="{y:.1f}" class="term-kv" fill="#1e293b" xml:space="preserve">{escape(cont)}</text>'
             )
-            y += 18
-        y += 8
+            y += 21
+        y += 9
 
     # Neofetch color palette swatches + prompt footer
-    y += 6
-    swatches = ["#0f172a", "#ef4444", "#22c55e", "#fbbf24", "#3b82f6", "#a855f7", "#22d3ee", "#f8fafc"]
+    y += 4
+    swatches = ["#0f172a", "#ef4444", "#16a34a", "#f59e0b", "#2563eb", "#7c3aed", "#06b6d4", "#e2e8f0"]
     for idx, color in enumerate(swatches):
-        sx = start_x + idx * 28
+        sx = start_x + idx * 32
         lines.append(
-            f'  <rect x="{sx:.1f}" y="{y:.1f}" width="22" height="12" rx="3" fill="{color}" stroke="#334155" stroke-width="0.6"/>'
+            f'  <rect x="{sx:.1f}" y="{y:.1f}" width="24" height="14" rx="3.5" fill="{color}" stroke="#cbd5e1" stroke-width="0.8"/>'
         )
 
-    y += 34
+    y += 38
     lines.append(
         f'  <text x="{start_x:.1f}" y="{y:.1f}" class="term-prompt" xml:space="preserve">'
-        f'<tspan fill="#22c55e" font-weight="700">❯</tspan> '
-        f'<tspan fill="#22d3ee">status</tspan> '
-        f'<tspan fill="#94a3b8">--open-to</tspan> '
-        f'<tspan fill="#fbbf24">"2027 Software Engineering &amp; AI-ML Internships"</tspan>'
+        f'<tspan fill="#16a34a" font-weight="700">❯</tspan> '
+        f'<tspan fill="#0284c7" font-weight="600">status</tspan> '
+        f'<tspan fill="#64748b">--open-to</tspan> '
+        f'<tspan fill="#b45309" font-weight="600">"2027 Software Engineering &amp; AI-ML Internships"</tspan>'
         f'</text>'
     )
-    return lines
+    return lines, y + 36
 
 
 def generate_svg(ascii_rows: list[list[tuple[str, str]]], output_path: Path) -> None:
-    """Assemble and write the complete responsive SVG document."""
+    """Assemble and write the complete responsive white-card SVG document."""
     width = 1140
     portrait_h = len(ascii_rows) * LINE_HEIGHT
-    height = max(530, int(portrait_h + 104))
+    info_x = 428.0
+    info_y = 88.0
 
-    portrait_x = 30.0
-    portrait_y = 74.0
-    info_x = 432.0
-    info_y = 84.0
+    info_lines, info_bottom = build_info_block(info_x, info_y)
+    height = max(int(portrait_h + 104), int(info_bottom))
+
+    # Vertically center the ASCII portrait inside the left panel
+    panel_top = 56.0
+    panel_h = height - 74.0
+    portrait_x = 32.0
+    portrait_y = panel_top + max(18.0, (panel_h - portrait_h) / 2.0) + 6.0
 
     ascii_svg = "\n".join(render_ascii_svg_lines(ascii_rows, portrait_x, portrait_y))
-    info_svg = "\n".join(build_info_block(info_x, info_y))
+    info_svg = "\n".join(info_lines)
 
-    svg_content = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="100%" role="img" aria-label="Dulana Chathurma — ASCII Portrait and Neofetch Developer Profile">
+    svg_content = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="100%" role="img" aria-label="Dulana Chathurma — Black and White ASCII Portrait and Developer Profile">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#060913"/>
-      <stop offset="50%" stop-color="#0b1120"/>
-      <stop offset="100%" stop-color="#0f172a"/>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
     </linearGradient>
 
-    <linearGradient id="glassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.48"/>
-      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.72"/>
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#f8fafc" stop-opacity="0.92"/>
     </linearGradient>
 
     <linearGradient id="borderAccent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.75"/>
-      <stop offset="50%" stop-color="#3b82f6" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0.75"/>
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#93c5fd" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fcd34d" stop-opacity="0.55"/>
     </linearGradient>
 
-    <radialGradient id="cyanGlow" cx="18%" cy="28%" r="48%">
-      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
-    </radialGradient>
-
-    <radialGradient id="goldGlow" cx="85%" cy="78%" r="45%">
-      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.11"/>
-      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
-    </radialGradient>
-
-    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="12" cy="12" r="0.8" fill="#38bdf8" fill-opacity="0.13"/>
+    <pattern id="dotGrid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="13" cy="13" r="0.85" fill="#cbd5e1" fill-opacity="0.45"/>
     </pattern>
 
-    <filter id="softGlow" x="-4%" y="-4%" width="108%" height="108%">
-      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#020617" flood-opacity="0.55"/>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.08"/>
     </filter>
 
     <style>
       .ascii {{
         font-family: 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, Courier, monospace;
         font-size: {FONT_SIZE}px;
+        font-weight: 700;
         letter-spacing: 0px;
       }}
       .term-bar {{
         font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, sans-serif;
-        font-size: 12px;
-        font-weight: 500;
+        font-size: 13px;
+        font-weight: 600;
       }}
       .term-title {{
-        font-family: 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace;
-        font-size: 15px;
+        font-family: 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, Courier, monospace;
+        font-size: 19px;
       }}
       .term-sub {{
-        font-family: 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace;
-        font-size: 12px;
+        font-family: 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, Courier, monospace;
+        font-size: 14.5px;
       }}
       .term-line {{
-        font-family: 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace;
-        font-size: 11px;
+        font-family: 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, Courier, monospace;
+        font-size: 12px;
       }}
       .term-kv {{
-        font-family: 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace;
-        font-size: 12.2px;
+        font-family: 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, Courier, monospace;
+        font-size: 14.8px;
       }}
       .term-prompt {{
-        font-family: 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace;
-        font-size: 12.2px;
+        font-family: 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, Courier, monospace;
+        font-size: 14.2px;
       }}
     </style>
   </defs>
 
-  <!-- Outer Glassmorphism Terminal Frame -->
-  <rect x="4" y="4" width="{width - 8}" height="{height - 8}" rx="18" fill="url(#bgGrad)" stroke="url(#borderAccent)" stroke-width="1.5" filter="url(#softGlow)"/>
+  <!-- Outer White Card Frame -->
+  <rect x="4" y="4" width="{width - 8}" height="{height - 8}" rx="18" fill="url(#cardBg)" stroke="url(#borderAccent)" stroke-width="1.5" filter="url(#cardShadow)"/>
   <rect x="4" y="4" width="{width - 8}" height="{height - 8}" rx="18" fill="url(#dotGrid)"/>
-  <rect x="4" y="4" width="{width - 8}" height="{height - 8}" rx="18" fill="url(#cyanGlow)"/>
-  <rect x="4" y="4" width="{width - 8}" height="{height - 8}" rx="18" fill="url(#goldGlow)"/>
 
-  <!-- Terminal Title Bar -->
-  <rect x="5" y="5" width="{width - 10}" height="38" rx="17" fill="#0f172a" fill-opacity="0.88"/>
-  <line x1="5" y1="43" x2="{width - 5}" y2="43" stroke="#1e293b" stroke-width="1"/>
-  <circle cx="28" cy="24" r="6" fill="#ef4444"/>
-  <circle cx="48" cy="24" r="6" fill="#f59e0b"/>
-  <circle cx="68" cy="24" r="6" fill="#22c55e"/>
-  <text x="{width / 2:.1f}" y="28" text-anchor="middle" fill="#94a3b8" class="term-bar">dulana@kelaniya: ~/about-me — neofetch</text>
-  <rect x="{width - 118}" y="14" width="96" height="20" rx="10" fill="#0ea5e9" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/>
-  <text x="{width - 70}" y="28" text-anchor="middle" fill="#38bdf8" class="term-bar" font-size="10.5">UoK SE '29</text>
+  <!-- Light Window Title Bar -->
+  <rect x="5" y="5" width="{width - 10}" height="40" rx="17" fill="#f1f5f9" fill-opacity="0.95"/>
+  <line x1="5" y1="45" x2="{width - 5}" y2="45" stroke="#e2e8f0" stroke-width="1"/>
+  <circle cx="28" cy="25" r="6" fill="#ef4444"/>
+  <circle cx="48" cy="25" r="6" fill="#f59e0b"/>
+  <circle cx="68" cy="25" r="6" fill="#22c55e"/>
+  <text x="{width / 2:.1f}" y="30" text-anchor="middle" fill="#475569" class="term-bar">dulana@kelaniya: ~/about-me — neofetch</text>
+  <rect x="{width - 122}" y="14" width="100" height="22" rx="11" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1"/>
+  <text x="{width - 72}" y="29" text-anchor="middle" fill="#0369a1" class="term-bar" font-size="11.5">UoK SE '29</text>
 
-  <!-- Left Glass Panel: ASCII Portrait -->
-  <rect x="18" y="55" width="382" height="{height - 73}" rx="12" fill="url(#glassGrad)" stroke="#1e293b" stroke-width="1"/>
+  <!-- Left White Panel: Black & White ASCII Portrait -->
+  <rect x="18" y="{panel_top:.1f}" width="380" height="{panel_h:.1f}" rx="12" fill="url(#panelBg)" stroke="#e2e8f0" stroke-width="1"/>
 {ascii_svg}
 
   <!-- Subtle Vertical Divider -->
-  <line x1="414" y1="62" x2="414" y2="{height - 24}" stroke="#1e293b" stroke-width="1"/>
+  <line x1="411" y1="64" x2="411" y2="{height - 26}" stroke="#e2e8f0" stroke-width="1.2"/>
 
-  <!-- Right Glass Panel: Terminal Info Block -->
-  <rect x="424" y="55" width="{width - 442}" height="{height - 73}" rx="12" fill="url(#glassGrad)" stroke="#1e293b" stroke-width="1"/>
+  <!-- Right White Panel: Developer Info Block -->
+  <rect x="422" y="{panel_top:.1f}" width="{width - 440}" height="{panel_h:.1f}" rx="12" fill="url(#panelBg)" stroke="#e2e8f0" stroke-width="1"/>
 {info_svg}
 </svg>
 """
