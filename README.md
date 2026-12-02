@@ -523,6 +523,12 @@
 <h2 align="center">📊 Engineering Analytics &amp; Grade Matrix</h2>
 
 <div align="center">
+<img src="assets/stats-grade-card.svg" width="540" alt="Dulana Chathurma's Live GitHub Stats and Engineering Grade"/>
+</div>
+
+<br>
+
+<div align="center">
 <img src="assets/commit-grade-chart.svg" width="100%" alt="Live Commit Activity and Engineering Grade Bar Chart"/>
 </div>
 
