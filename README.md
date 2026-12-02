@@ -59,12 +59,11 @@
   </tr>
 </table>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dulana-chathurma-97748331a/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dulanachathurma99@gmail.com)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@dulanachathurma99)
-[![Portfolio](https://img.shields.io/badge/Portfolio-252F3F?style=for-the-badge&logo=vercel&logoColor=white)](https://dulanaportfolio.vercel.app/)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/94767574844)
+<div align="center">
+
 [![Review CV](https://img.shields.io/badge/📄_Executive_CV-0E75B6?style=for-the-badge&logo=googledrive&logoColor=white)](Dulana_Chathurma_Resume.pdf)
+
+</div>
 </div>
 
 <p align="right"><a href="#top">⬆️ Back to Top</a></p>
@@ -564,12 +563,11 @@ Open to <b>2027 Software Engineering &amp; AI/ML Internships</b>, cloud-native o
 <a href="https://www.linkedin.com/in/dulana-chathurma-97748331a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:dulanachathurma99@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://medium.com/@dulanachathurma99"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
-<a href="https://dulanaportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-252F3F?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://wa.me/94767574844"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
 </p>
 
 <div align="center">
-<i>"First, solve the problem. Then, write the code." – John Johnson</i>
+<h1><i>"First, solve the problem. Then, write the code." – John Johnson</i></h1>h1>
 </div>
 
 <br>
