@@ -511,33 +511,25 @@
 <h2 align="center">📊 Engineering Analytics &amp; Grade Matrix</h2>
 
 <div align="center">
-<table>
-<tr>
-<td align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=dulanachathurma&show_icons=true&theme=dark&bg_color=151515&border_color=30363d&title_color=ff9800&icon_color=ff9800&text_color=ffffff&include_all_commits=true" alt="Dulana GitHub Commits & Grade Matrix" height="185"/>
-</td>
-<td align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=dulanachathurma&theme=dark&background=151515&border=30363d&ring=ff9800&fire=ff9800&currStreakLabel=ff9800" alt="Dulana GitHub Streak Stats" height="185"/>
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dulanachathurma&layout=compact&theme=dark&bg_color=151515&border_color=30363d&title_color=ff9800&text_color=ffffff&langs_count=8" alt="Top Languages" height="165"/>
-</td>
-</tr>
-</table>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dulanachathurma&theme=dark&background=151515&border=30363d&ring=ff9800&fire=ff9800&currStreakLabel=ff9800" alt="Dulana GitHub Streak Stats" height="190"/>
 </div>
 
 <br>
 
 <div align="center">
-<img src="assets/commit-grade-chart.svg" width="100%" alt="Live Commit Activity and Engineering Grade Bar Chart"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=dulanachathurma&theme=radical&no-frame=true&no-bg=true&margin-w=4&row=1&column=6" alt="GitHub Trophies"/>
 </div>
 
 <br>
 
 <div align="center">
-<a href="https://wakatime.com/@f3e20f11-b2d0-4443-8ac3-f774b2d759a8"><img src="assets/wakatime-btn.svg" width="400" alt="WakaTime Stats Button"/></a>
+  <img src="assets/commit-grade-chart.svg" width="100%" alt="Live Commit Activity and Engineering Grade Bar Chart"/>
+</div>
+
+<br>
+
+<div align="center">
+  <a href="https://wakatime.com/@f3e20f11-b2d0-4443-8ac3-f774b2d759a8"><img src="assets/wakatime-btn.svg" width="400" alt="WakaTime Stats Button"/></a>
 </div>
 
 <p align="right"><a href="#top">⬆️ Back to Top</a></p>
