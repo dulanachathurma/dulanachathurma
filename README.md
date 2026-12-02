@@ -55,7 +55,7 @@
 <td width="66%" valign="top">
 <h3>👋 Hi there! I'm <b>Dulana Chathurma</b></h3>
 <p>
-I am an <b>AI-Integrated Full-Stack &amp; UI/UX Developer</b> (<b>React • Node • Python</b>) and <b>AI/ML</b> enthusiast pursuing a <b>BSc (Hons) in Software Engineering at the University of Kelaniya</b>. I combine intuitive <b>UI/UX</b> design with scalable <b>Mobile Apps</b> (<b>Kotlin</b>, <b>Jetpack Compose</b> &amp; cross-platform companions like <i><b>HealthPulse AI</b></i>), <b>AI/ML</b> pipelines, and cloud-native systems.
+I am an <b>AI-Integrated Full-Stack &amp; UI/UX Developer</b> (<b>React • Node • Python</b>) and <b>AI/ML</b> enthusiast pursuing a <b>BSc (Hons) in Software Engineering at the University of Kelaniya</b>. I combine intuitive <b>UI/UX</b> design with scalable <b>Mobile Apps</b> (<b>Kotlin</b>, <b>Jetpack Compose</b> &amp; cross-platform companions like <i><b>HealthPulse AI</b></i>), <b>AI/ML</b> pipelines and cloud-native systems.
 </p>
 <p>
 <img src="https://img.shields.io/badge/📱_Mobile_Apps-Kotlin_%7C_Compose_%7C_Companions-16A34A?style=flat-square" alt="Mobile Apps"/>
@@ -84,7 +84,7 @@ I am an <b>AI-Integrated Full-Stack &amp; UI/UX Developer</b> (<b>React • Node
 <a href="https://committers.top/sri_lanka" target="_blank"><img src="https://img.shields.io/badge/🏆_Ranked_%2334_Sri_Lanka-Top_Active_GitHub_Contributor_(2K%2B_Commits)-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="Ranked #34 GitHub Contributor in Sri Lanka"/></a>
 </p>
 <p>
-I am a <b>BSc (Hons) Software Engineering Undergraduate @ University of Kelaniya</b> and an <b>AI-Integrated Full-Stack &amp; UI/UX Developer</b> working with <b>React</b>, <b>Node</b>, and <b>Python</b> across <b>AI/ML</b>. I build end-to-end <b>AI-Integrated Full-Stack Web &amp; UI/UX Platforms</b>, <b>Mobile Apps</b> (native Android with <b>Kotlin</b> &amp; <b>Jetpack Compose</b> alongside cross-platform companions like <i><b>HealthPulse AI</b></i>), and <b>AI/ML &amp; Cloud-Native Systems</b>.
+I am a <b>BSc (Hons) Software Engineering Undergraduate @ University of Kelaniya</b> and an <b>AI-Integrated Full-Stack &amp; UI/UX Developer</b> working with <b>React</b>, <b>Node</b> and <b>Python</b> across <b>AI/ML</b>. I build end-to-end <b>AI-Integrated Full-Stack Web &amp; UI/UX Platforms</b>, <b>Mobile Apps</b> (native Android with <b>Kotlin</b> &amp; <b>Jetpack Compose</b> alongside cross-platform companions like <i><b>HealthPulse AI</b></i>) and <b>AI/ML &amp; Cloud-Native Systems</b>.
 </p>
 <p>
 <a href="https://www.linkedin.com/in/dulana-chathurma-97748331a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
