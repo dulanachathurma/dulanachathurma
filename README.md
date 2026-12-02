@@ -580,7 +580,7 @@ Open to <b>2027 Software Engineering &amp; AI/ML Internships</b>, cloud-native o
 </p>
 
 <div align="center">
-<h5><i>"First, solve the problem. Then, write the code." – John Johnson</i></h5>
+<h3><i>"First, solve the problem. Then, write the code." – John Johnson</i></h3>
 </div>
 
 <br>
