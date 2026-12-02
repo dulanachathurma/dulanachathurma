@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="100%" role="img" aria-label="Dulana Chathurma Live Commit Activity and Engineering Grade Bar Chart">
+  <defs>
+    <linearGradient id="chartBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+
+    <linearGradient id="barGreen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+
+    <linearGradient id="barBlue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+
+    <linearGradient id="barAmber" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+
+    <pattern id="chartGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="16" cy="16" r="0.9" fill="#cbd5e1" fill-opacity="0.45"/>
+    </pattern>
+
+    <filter id="cardShadow" x="-8%" y="-12%" width="116%" height="132%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="2" y="2" width="996" height="316" rx="20" fill="url(#chartBg)" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="2" y="2" width="996" height="316" rx="20" fill="url(#chartGrid)"/>
+
+  <!-- Header -->
+  <text x="34" y="38" fill="#0f172a" class="sans" font-size="18" font-weight="800" letter-spacing="-0.3">
+    Commit Activity &amp; Engineering Grade Matrix
+  </text>
+  <text x="34" y="57" fill="#475569" class="sans" font-size="11.5" font-weight="500">
+    Live activity distribution across Open Source, Full-Stack AI, Systems &amp; CS50x Foundations
+  </text>
+
+  <!-- Live Status Badge Top-Right -->
+  <g transform="translate(796, 22)">
+    <rect x="0" y="0" width="170" height="24" rx="12" fill="#ecfdf5" stroke="#22c55e" stroke-width="1"/>
+    <circle cx="16" cy="12" r="4" fill="#22c55e">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="93" y="16" text-anchor="middle" fill="#15803d" class="mono" font-size="10" font-weight="700">LIVE METRICS ACTIVE</text>
+  </g>
+
+  <!-- LEFT PANEL: Animated Commit Bar Chart -->
+  <g transform="translate(30, 76)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="590" height="218" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+
+    <!-- Horizontal Grid Lines -->
+    <g stroke="#f1f5f9" stroke-width="1">
+      <line x1="48" y1="36" x2="564" y2="36"/>
+      <line x1="48" y1="74" x2="564" y2="74"/>
+      <line x1="48" y1="112" x2="564" y2="112"/>
+      <line x1="48" y1="150" x2="564" y2="150"/>
+      <line x1="48" y1="180" x2="564" y2="180" stroke="#cbd5e1" stroke-width="1.2"/>
+    </g>
+
+    <!-- Y-Axis Labels -->
+    <text x="38" y="40" text-anchor="end" fill="#94a3b8" class="mono" font-size="9.5">100%</text>
+    <text x="38" y="78" text-anchor="end" fill="#94a3b8" class="mono" font-size="9.5">75%</text>
+    <text x="38" y="116" text-anchor="end" fill="#94a3b8" class="mono" font-size="9.5">50%</text>
+    <text x="38" y="154" text-anchor="end" fill="#94a3b8" class="mono" font-size="9.5">25%</text>
+
+    <!-- Bar 1: Open Source (Grade A) -->
+    <g>
+      <rect x="70" y="42" width="48" height="138" rx="6" fill="url(#barGreen)">
+        <animate attributeName="height" values="110;138;126;138" dur="3.6s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="70;42;54;42" dur="3.6s" repeatCount="indefinite"/>
+      </rect>
+      <text x="94" y="34" text-anchor="middle" fill="#15803d" class="mono" font-size="10.5" font-weight="800">A</text>
+      <text x="94" y="198" text-anchor="middle" fill="#334155" class="sans" font-size="10" font-weight="600">OSS PRs</text>
+    </g>
+
+    <!-- Bar 2: Full-Stack AI (Grade A) -->
+    <g>
+      <rect x="152" y="48" width="48" height="132" rx="6" fill="url(#barGreen)">
+        <animate attributeName="height" values="105;132;120;132" dur="3.8s" begin="0.3s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="75;48;60;48" dur="3.8s" begin="0.3s" repeatCount="indefinite"/>
+      </rect>
+      <text x="176" y="40" text-anchor="middle" fill="#15803d" class="mono" font-size="10.5" font-weight="800">A</text>
+      <text x="176" y="198" text-anchor="middle" fill="#334155" class="sans" font-size="10" font-weight="600">AI / Web</text>
+    </g>
+
+    <!-- Bar 3: Cloud & Go CLI (Grade A) -->
+    <g>
+      <rect x="234" y="60" width="48" height="120" rx="6" fill="url(#barBlue)">
+        <animate attributeName="height" values="95;120;108;120" dur="3.5s" begin="0.6s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="85;60;72;60" dur="3.5s" begin="0.6s" repeatCount="indefinite"/>
+      </rect>
+      <text x="258" y="52" text-anchor="middle" fill="#1d4ed8" class="mono" font-size="10.5" font-weight="800">A</text>
+      <text x="258" y="198" text-anchor="middle" fill="#334155" class="sans" font-size="10" font-weight="600">Cloud/Go</text>
+    </g>
+
+    <!-- Bar 4: Testing & WCAG (Grade B) -->
+    <g>
+      <rect x="316" y="76" width="48" height="104" rx="6" fill="url(#barBlue)">
+        <animate attributeName="height" values="84;104;94;104" dur="4s" begin="0.4s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="96;76;86;76" dur="4s" begin="0.4s" repeatCount="indefinite"/>
+      </rect>
+      <text x="340" y="68" text-anchor="middle" fill="#1d4ed8" class="mono" font-size="10.5" font-weight="800">B</text>
+      <text x="340" y="198" text-anchor="middle" fill="#334155" class="sans" font-size="10" font-weight="600">QA / A11y</text>
+    </g>
+
+    <!-- Bar 5: Systems & OS (Grade B) -->
+    <g>
+      <rect x="398" y="88" width="48" height="92" rx="6" fill="url(#barBlue)">
+        <animate attributeName="height" values="76;92;84;92" dur="3.7s" begin="0.8s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="104;88;96;88" dur="3.7s" begin="0.8s" repeatCount="indefinite"/>
+      </rect>
+      <text x="422" y="80" text-anchor="middle" fill="#1d4ed8" class="mono" font-size="10.5" font-weight="800">B</text>
+      <text x="422" y="198" text-anchor="middle" fill="#334155" class="sans" font-size="10" font-weight="600">Systems</text>
+    </g>
+
+    <!-- Bar 6: R&D / CV (Grade C) -->
+    <g>
+      <rect x="480" y="106" width="48" height="74" rx="6" fill="url(#barAmber)">
+        <animate attributeName="height" values="60;74;66;74" dur="3.9s" begin="0.2s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="120;106;114;106" dur="3.9s" begin="0.2s" repeatCount="indefinite"/>
+      </rect>
+      <text x="504" y="98" text-anchor="middle" fill="#b45309" class="mono" font-size="10.5" font-weight="800">C</text>
+      <text x="504" y="198" text-anchor="middle" fill="#334155" class="sans" font-size="10" font-weight="600">R&amp;D / CV</text>
+    </g>
+  </g>
+
+  <!-- RIGHT PANEL: Recruiter Grade Breakdown Cards (A, B, C) -->
+  <g transform="translate(640, 76)">
+    <!-- Grade A Card -->
+    <g filter="url(#cardShadow)">
+      <rect x="0" y="0" width="328" height="64" rx="12" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.3"/>
+      <rect x="14" y="14" width="36" height="36" rx="10" fill="#dcfce7" stroke="#22c55e" stroke-width="1.2"/>
+      <text x="32" y="39" text-anchor="middle" fill="#15803d" class="sans" font-size="19" font-weight="800">A</text>
+      <text x="64" y="28" fill="#0f172a" class="sans" font-size="12.5" font-weight="700">Production Delivery &amp; OSS</text>
+      <text x="64" y="46" fill="#475569" class="sans" font-size="10.5">Merged upstream PRs, CS50x 100%, full-stack AI</text>
+    </g>
+
+    <!-- Grade B Card -->
+    <g transform="translate(0, 77)" filter="url(#cardShadow)">
+      <rect x="0" y="0" width="328" height="64" rx="12" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.3"/>
+      <rect x="14" y="14" width="36" height="36" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+      <text x="32" y="39" text-anchor="middle" fill="#1d4ed8" class="sans" font-size="19" font-weight="800">B</text>
+      <text x="64" y="28" fill="#0f172a" class="sans" font-size="12.5" font-weight="700">Testing, Accessibility &amp; Systems</text>
+      <text x="64" y="46" fill="#475569" class="sans" font-size="10.5">Vitest, Jest, WCAG 2.1 AA, x86 OS &amp; Go CLIs</text>
+    </g>
+
+    <!-- Grade C Card -->
+    <g transform="translate(0, 154)" filter="url(#cardShadow)">
+      <rect x="0" y="0" width="328" height="64" rx="12" fill="#ffffff" stroke="#fde68a" stroke-width="1.3"/>
+      <rect x="14" y="14" width="36" height="36" rx="10" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.2"/>
+      <text x="32" y="39" text-anchor="middle" fill="#b45309" class="sans" font-size="19" font-weight="800">C</text>
+      <text x="64" y="28" fill="#0f172a" class="sans" font-size="12.5" font-weight="700">Active R&amp;D &amp; Emerging Tech</text>
+      <text x="64" y="46" fill="#475569" class="sans" font-size="10.5">Computer Vision, AIOps RCA &amp; experimental stacks</text>
+    </g>
+  </g>
+</svg>
