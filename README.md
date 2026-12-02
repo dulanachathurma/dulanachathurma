@@ -46,88 +46,44 @@
 <br>
 
 <div align="center">
-<table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color: #f4f8e6; border: 1px solid #93c5fd; border-radius: 14px;">
+<table width="100%" cellpadding="14" cellspacing="0" border="1">
   <tr>
-    <td width="30%" align="center" valign="middle" bgcolor="#eef6fb" style="padding: 16px;">
-      <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="200" alt="Auto-Typing Developer Animation" />
+    <td width="28%" align="center" valign="middle" bgcolor="#eef6fb">
+      <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="190" alt="Auto-Typing Developer Animation" />
     </td>
-    <td width="70%" align="left" valign="middle" bgcolor="#f8fafc" style="padding: 16px;">
+    <td width="72%" align="left" valign="middle" bgcolor="#ffffff">
 
-      <!-- Terminal Style Box (GitHub Safe Table) -->
-      <table width="100%" cellpadding="0" cellspacing="0" border="1" bordercolor="#cbd5e1" bgcolor="#ffffff" style="border-collapse: collapse; border: 1px solid #cbd5e1;">
-        
-        <!-- Top Bar -->
-        <tr>
-          <td bgcolor="#f1f5f9" style="padding: 10px 16px; border-bottom: 1px solid #e2e8f0;">
-            <table width="100%" cellpadding="0" cellspacing="0" border="0">
-              <tr>
-                <td align="left" style="font-family: monospace; font-size: 13px; color: #475569;">
-                  <b>dulana@kelaniya: ~/about-me — profile</b>
-                </td>
-                <td align="right" style="font-family: sans-serif; font-size: 12px; color: #0284c7;">
-                  <b>[ UoK SE '29 ]</b>
-                </td>
-              </tr>
-            </table>
-          </td>
-        </tr>
+### `dulana@kelaniya` — Dulana Chathurma &nbsp; `UoK SE '29`
 
-        <!-- Main Body -->
-        <tr>
-          <td bgcolor="#ffffff" style="padding: 18px 20px;">
+[![Ranked #34 Sri Lanka](https://img.shields.io/badge/🏆_Ranked_%2334_Sri_Lanka-Top_Active_GitHub_Contributor_(2K%2B_Commits)-F59E0B?style=for-the-badge&logo=github&logoColor=white)](https://committers.top/sri_lanka)
 
-            <!-- Rank Badge -->
-            <p style="margin-top: 0; margin-bottom: 12px;">
-              <a href="https://committers.top/sri_lanka" target="_blank">
-                <img src="https://img.shields.io/badge/🏆_Ranked_%2334_Sri_Lanka-Top_Active_GitHub_Contributor_(2K%2B_Commits)-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="Ranked #34 GitHub Contributor in Sri Lanka" />
-              </a>
-            </p>
+#### **BSc (Hons) Software Engineering Undergraduate @ University of Kelaniya**
 
-            <!-- Terminal Title -->
-            <p style="margin-top: 0; margin-bottom: 12px; font-family: monospace; font-size: 17px; color: #0f172a;">
-              <b style="color: #0284c7;">dulana</b>@<b style="color: #d97706;">kelaniya</b> — <b>Dulana Chathurma</b>
-            </p>
+#### I am an **AI-Integrated Full-Stack & UI/UX Developer** working with **React**, **Node** and **Python** across **AI/ML**. I build end-to-end **AI-Integrated Full-Stack Web & UI/UX Platforms**, **Mobile Apps** (native Android with **Kotlin** & **Jetpack Compose** alongside cross-platform companions like ***HealthPulse AI***) and **AI/ML & Cloud-Native Systems**.
 
-            <!-- Bio Paragraph (Larger Font Size) -->
-            <p style="margin-top: 0; margin-bottom: 16px; font-size: 16px; line-height: 1.7; color: #1e293b;">
-              I am a <b style="color: #0284c7;">BSc (Hons) Software Engineering Undergraduate @ University of Kelaniya</b> and an <b style="color: #0f172a;">AI-Integrated Full-Stack &amp; UI/UX Developer</b> working with <b style="color: #0369a1;">React</b>, <b style="color: #15803d;">Node</b> and <b style="color: #b45309;">Python</b> across <b style="color: #0f172a;">AI/ML</b>. I build end-to-end <b style="color: #0f172a;">AI-Integrated Full-Stack Web &amp; UI/UX Platforms</b>, <b style="color: #0f172a;">Mobile Apps</b> (native Android with <b style="color: #7c3aed;">Kotlin</b> &amp; <b style="color: #7c3aed;">Jetpack Compose</b> alongside cross-platform companions like <i><b style="color: #0284c7;">HealthPulse AI</b></i>) and <b style="color: #0f172a;">AI/ML &amp; Cloud-Native Systems</b>.
-            </p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dulana-chathurma-97748331a/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dulanachathurma99@gmail.com)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@dulanachathurma99)
+[![Portfolio](https://img.shields.io/badge/Portfolio-252F3F?style=for-the-badge&logo=vercel&logoColor=white)](https://dulanaportfolio.vercel.app/)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/94767574844)
+[![Review CV](https://img.shields.io/badge/📄_Executive_CV-0E75B6?style=for-the-badge&logo=googledrive&logoColor=white)](Dulana_Chathurma_Resume.pdf)
 
-            <!-- Social Badges -->
-            <p style="margin-top: 0; margin-bottom: 16px;">
-              <a href="https://www.linkedin.com/in/dulana-chathurma-97748331a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-              <a href="mailto:dulanachathurma99@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-              <a href="https://medium.com/@dulanachathurma99"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
-              <a href="https://dulanaportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-252F3F?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-              <a href="https://wa.me/94767574844"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-              <a href="Dulana_Chathurma_Resume.pdf" target="_blank"><img src="https://img.shields.io/badge/📄_Executive_CV-0E75B6?style=for-the-badge&logo=googledrive&logoColor=white" alt="Review CV" /></a>
-            </p>
+![#0f172a](https://img.shields.io/badge/-0f172a?style=flat-square)
+![#ef4444](https://img.shields.io/badge/-ef4444?style=flat-square)
+![#10b981](https://img.shields.io/badge/-10b981?style=flat-square)
+![#f59e0b](https://img.shields.io/badge/-f59e0b?style=flat-square)
+![#3b82f6](https://img.shields.io/badge/-3b82f6?style=flat-square)
+![#8b5cf6](https://img.shields.io/badge/-8b5cf6?style=flat-square)
+![#06b6d4](https://img.shields.io/badge/-06b6d4?style=flat-square)
+![#e2e8f0](https://img.shields.io/badge/-e2e8f0?style=flat-square)
 
-            <!-- Neofetch Color Squares (Using Badges/Emojis so GitHub never strips them) -->
-            <p style="margin-top: 0; margin-bottom: 10px;">
-              <img src="https://img.shields.io/badge/-0f172a?style=flat-square" alt="" />
-              <img src="https://img.shields.io/badge/-ef4444?style=flat-square" alt="" />
-              <img src="https://img.shields.io/badge/-10b981?style=flat-square" alt="" />
-              <img src="https://img.shields.io/badge/-f59e0b?style=flat-square" alt="" />
-              <img src="https://img.shields.io/badge/-3b82f6?style=flat-square" alt="" />
-              <img src="https://img.shields.io/badge/-8b5cf6?style=flat-square" alt="" />
-              <img src="https://img.shields.io/badge/-06b6d4?style=flat-square" alt="" />
-              <img src="https://img.shields.io/badge/-e2e8f0?style=flat-square" alt="" />
-            </p>
-
-            <!-- Status Line -->
-            <p style="margin: 0; font-family: monospace; font-size: 14px; color: #334155;">
-              <b style="color: #16a34a;">&gt; status</b> --open-to <b style="color: #b45309;">"2027 Software Engineering &amp; AI-ML Internships"</b>
-            </p>
-
-          </td>
-        </tr>
-      </table>
+> **`> status`** `--open-to` **"2027 Software Engineering & AI-ML Internships"**
 
     </td>
   </tr>
 </table>
 </div>
+
 <p align="right"><a href="#top">⬆️ Back to Top</a></p>
 <hr>
 <br>
