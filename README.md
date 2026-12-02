@@ -424,15 +424,6 @@
 <a href="https://wakatime.com/@f3e20f11-b2d0-4443-8ac3-f774b2d759a8"><img src="assets/wakatime-btn.svg" width="400" alt="WakaTime Stats Button"/></a>
 </div>
 
-<!-- 🐍 CONTRIBUTION SNAKE -->
-<h2 align="center">🌌 Contribution Galaxy (Snake)</h2>
-<div align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dulanachathurma/dulanachathurma/output/github-contribution-grid-snake-dark.svg">
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dulanachathurma/dulanachathurma/output/github-contribution-grid-snake.svg">
-<img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/dulanachathurma/dulanachathurma/output/github-contribution-grid-snake.svg" width="100%">
-</picture>
-</div>
 
 <!-- 🌟 FOOTER -->
 <h2 align="center">✍️ Random Dev Quote</h2>
