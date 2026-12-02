@@ -506,18 +506,18 @@
 <hr>
 <br>
 
-<!-- 📊 ANALYTICS & LIVE COMMIT / GRADE / STREAK MATRIX -->
+<!-- 📊 ANALYTICS: STATS & GRADE CARD (TOP) + STREAK CARD (BELOW) -->
 <div id="analytics"></div>
 <h2 align="center">📊 Engineering Analytics &amp; Grade Matrix</h2>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dulanachathurma&theme=dark&background=151515&border=30363d&ring=ff9800&fire=ff9800&currStreakLabel=ff9800" alt="Dulana GitHub Streak Stats" height="190"/>
+  <img src="assets/stats-grade-card.svg" width="520" alt="Dulana GitHub Stats & Grade Card"/>
 </div>
 
 <br>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=dulanachathurma&theme=radical&no-frame=true&no-bg=true&margin-w=4&row=1&column=6" alt="GitHub Trophies"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dulanachathurma&theme=dark&background=151515&border=30363d&ring=ff9800&fire=ff9800&currStreakLabel=ff9800" height="190" alt="Dulana GitHub Streak Stats"/>
 </div>
 
 <br>
