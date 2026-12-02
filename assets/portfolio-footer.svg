@@ -1,50 +1,79 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 128" width="100%" role="img" aria-label="Dulana Chathurma Minimalist Portfolio Footer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 156" width="100%" role="img" aria-label="Dulana Chathurma Minimalist Portfolio Footer">
   <defs>
     <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="50%" stop-color="#f8fafc"/>
-      <stop offset="100%" stop-color="#f1f5f9"/>
+      <stop offset="55%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
     </linearGradient>
+
+    <radialGradient id="footerGlow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.10"/>
+      <stop offset="70%" stop-color="#3b82f6" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+
     <linearGradient id="accentRule" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#e2e8f0" stop-opacity="0"/>
-      <stop offset="30%" stop-color="#bfdbfe"/>
+      <stop offset="25%" stop-color="#93c5fd"/>
       <stop offset="50%" stop-color="#2563eb"/>
-      <stop offset="70%" stop-color="#bfdbfe"/>
+      <stop offset="75%" stop-color="#93c5fd"/>
       <stop offset="100%" stop-color="#e2e8f0" stop-opacity="0"/>
     </linearGradient>
+
+    <pattern id="footerGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="16" cy="16" r="0.9" fill="#cbd5e1" fill-opacity="0.45"/>
+    </pattern>
+
+    <filter id="pillShadow" x="-10%" y="-20%" width="120%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.14"/>
+    </filter>
+
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
     </style>
   </defs>
 
-  <rect x="2" y="2" width="996" height="124" rx="18" fill="url(#footerBg)" stroke="#e2e8f0" stroke-width="1.5"/>
-  <rect x="140" y="18" width="720" height="2" rx="1" fill="url(#accentRule)"/>
+  <!-- Card Frame -->
+  <rect x="2" y="2" width="996" height="152" rx="20" fill="url(#footerBg)" stroke="#dbeafe" stroke-width="1.5"/>
+  <rect x="2" y="2" width="996" height="152" rx="20" fill="url(#footerGrid)"/>
+  <rect x="2" y="2" width="996" height="152" rx="20" fill="url(#footerGlow)"/>
+
+  <!-- Top Accent Rule -->
+  <rect x="120" y="18" width="760" height="2.5" rx="1.25" fill="url(#accentRule)"/>
 
   <!-- Subtle Geometric Edge Nodes -->
-  <g stroke="#cbd5e1" stroke-width="1" fill="none">
-    <path d="M 38,44 L 74,64 L 46,92"/>
-    <circle cx="38" cy="44" r="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.3"/>
-    <circle cx="74" cy="64" r="3.5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.3"/>
-    <circle cx="46" cy="92" r="2.8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+  <g stroke="#cbd5e1" stroke-width="1.2" fill="none">
+    <path d="M 42,46 L 86,78 L 48,114"/>
+    <circle cx="42" cy="46" r="3.5" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4"/>
+    <circle cx="86" cy="78" r="4.5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+    <circle cx="48" cy="114" r="3.5" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4"/>
 
-    <path d="M 962,44 L 926,64 L 954,92"/>
-    <circle cx="962" cy="44" r="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.3"/>
-    <circle cx="926" cy="64" r="3.5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.3"/>
-    <circle cx="954" cy="92" r="2.8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+    <path d="M 958,46 L 914,78 L 952,114"/>
+    <circle cx="958" cy="46" r="3.5" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4"/>
+    <circle cx="914" cy="78" r="4.5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+    <circle cx="952" cy="114" r="3.5" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4"/>
   </g>
 
-  <text x="500" y="52" text-anchor="middle" fill="#0f172a" class="sans" font-size="16" font-weight="700" letter-spacing="-0.2">
+  <!-- Main Heading & Subtitle (Larger Crisp Typography) -->
+  <text x="500" y="56" text-anchor="middle" fill="#0f172a" class="sans" font-size="20" font-weight="800" letter-spacing="-0.3">
     Dulana Chathurma — Engineering Clarity, Systems Precision &amp; Applied AI
   </text>
 
-  <text x="500" y="76" text-anchor="middle" fill="#475569" class="sans" font-size="12" font-weight="500">
+  <text x="500" y="84" text-anchor="middle" fill="#475569" class="sans" font-size="13.5" font-weight="500">
     University of Kelaniya '29  ·  2027 Software Engineering &amp; AI/ML Internships  ·  Open-Source Contributor
   </text>
 
-  <g transform="translate(310, 92)">
-    <rect x="0" y="0" width="380" height="22" rx="11" fill="#0f172a"/>
-    <text x="190" y="14.5" text-anchor="middle" fill="#e2e8f0" class="sans" font-size="10.2" font-weight="600">
-      <tspan fill="#60a5fa">dulanaportfolio.vercel.app</tspan>  •  github.com/dulanachathurma
+  <!-- Polished Dark-Slate CTA Pill -->
+  <g transform="translate(260, 102)" filter="url(#pillShadow)">
+    <rect x="0" y="0" width="480" height="32" rx="16" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="22" cy="16" r="4" fill="#22c55e">
+      <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="250" y="20.5" text-anchor="middle" fill="#e2e8f0" class="sans" font-size="12.5" font-weight="600">
+      <tspan fill="#60a5fa" font-weight="700">dulanaportfolio.vercel.app</tspan>
+      <tspan fill="#64748b">   •   </tspan>
+      <tspan fill="#f8fafc">github.com/dulanachathurma</tspan>
     </text>
   </g>
 </svg>
