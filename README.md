@@ -58,18 +58,18 @@
 <tr>
 <td align="center" bgcolor="#ffffff">
 <br>
-<img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="255" alt="Auto-Typing Developer Animation"/>
-<br><br>
+<img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="225" alt="Auto-Typing Developer Animation"/>
+<br>
 <a href="Dulana_Chathurma_Resume.pdf" target="_blank"><img src="https://img.shields.io/badge/📄_EXECUTIVE_CV-0E75B6?style=for-the-badge&logo=googledrive&logoColor=white" alt="Executive CV"/></a>
 <br><br>
 <code>&gt; ready --resume.pdf</code>
-<br><br>
+<br>
 </td>
 </tr>
 </table>
 </td>
 <td width="67%" valign="middle" align="center">
-<a href="https://committers.top/sri_lanka" target="_blank"><img src="./assets/about-card.svg?v=5" width="100%" alt="Dulana Chathurma — Ranked #34 Sri Lanka Developer Profile Card"/></a>
+<a href="https://committers.top/sri_lanka" target="_blank"><img src="./assets/about-card.svg?v=6" width="100%" alt="Dulana Chathurma — Ranked #34 Sri Lanka Developer Profile Card"/></a>
 </td>
 </tr>
 </table>
