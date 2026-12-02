@@ -9,7 +9,7 @@
 
 <!-- ⌨️ AUTO-TYPING TITLE -->
 <div align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=8B0000&center=true&vcenter=true&width=700&lines=Full-Stack+%26+UI%2FUX+Architect;AI+%26+Machine+Learning+Explorer;Actively+Seeking+2027+Internships;Crafting+Intelligent+Digital+Experiences" alt="Typing Title"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=8B0000&center=true&vcenter=true&width=700&lines=AI-Integrated+Full-Stack+%26+UI%2FUX+Developer;React+%E2%80%A2+Node+%E2%80%A2+Python+%7C+AI%2FML;Mobile+App+%26+Cloud-Native+Builder;BSc+(Hons)+SE+Undergraduate+%40+UoK" alt="Typing Title"/></a>
 </div>
 
 <br>
@@ -33,8 +33,44 @@
 <div id="about"></div>
 <h2 align="center">🧭 About Me</h2>
 
+<p align="center">
+<img src="https://img.shields.io/badge/AI--Integrated_Full--Stack_%26_UI%2FUX-7C3AED?style=for-the-badge&logo=react&logoColor=white" alt="AI-Integrated Full-Stack & UI/UX"/>
+<img src="https://img.shields.io/badge/React_%E2%80%A2_Node_%E2%80%A2_Python-0284C7?style=for-the-badge&logo=python&logoColor=white" alt="React Node Python"/>
+<img src="https://img.shields.io/badge/AI%2FML_%26_Mobile_Apps-EA580C?style=for-the-badge&logo=android&logoColor=white" alt="AI/ML & Mobile Apps"/>
+<img src="https://img.shields.io/badge/BSc_(Hons)_SE_%40_University_of_Kelaniya-0F766E?style=for-the-badge&logo=graduationcap&logoColor=white" alt="University of Kelaniya"/>
+</p>
+
+<!-- 🎨 COLOURFUL LIVE ABOUT SUMMARY CARD -->
 <div align="center">
-<img src="assets/about-card.svg" width="100%" alt="About Dulana Chathurma — Ranked #34 Top Active GitHub Contributor in Sri Lanka"/>
+<table>
+<tr>
+<td width="34%" valign="top">
+<p align="center">
+<img src="https://img.shields.io/badge/SRI_LANKA_TOP_CONTRIBUTOR-F59E0B?style=for-the-badge&logo=trophy&logoColor=white" alt="Sri Lanka Top Contributor"/>
+</p>
+<h3 align="center">#34 Ranked in Sri Lanka</h3>
+<p align="center"><sub><code>committers.top</code> • <b>2,000+ Commits</b> &amp; Active OSS</sub></p>
+<hr>
+<p>🎓 <b>University of Kelaniya</b><br><sub><b>BSc (Hons) Software Engineering</b> Undergraduate</sub></p>
+<p>🚀 <b>2027 Internship Focus</b><br><sub><b>Full-Stack</b> • <b>UI/UX</b> • <b>Mobile</b> • <b>AI/ML</b></sub></p>
+</td>
+<td width="66%" valign="top">
+<h3>👋 Hi there! I'm <b>Dulana Chathurma</b></h3>
+<p>
+I am an <b>AI-Integrated Full-Stack &amp; UI/UX Developer</b> (<b>React • Node • Python</b>) and <b>AI/ML</b> enthusiast pursuing a <b>BSc (Hons) in Software Engineering at the University of Kelaniya</b>. I combine intuitive <b>UI/UX</b> design with scalable <b>Mobile Apps</b> (<b>Kotlin</b>, <b>Jetpack Compose</b> &amp; cross-platform companions like <i><b>HealthPulse AI</b></i>), <b>AI/ML</b> pipelines, and cloud-native systems.
+</p>
+<p>
+<img src="https://img.shields.io/badge/📱_Mobile_Apps-Kotlin_%7C_Compose_%7C_Companions-16A34A?style=flat-square" alt="Mobile Apps"/>
+<img src="https://img.shields.io/badge/🌐_Full--Stack_%26_UI%2FUX-React_%7C_Node_%7C_Python-2563EB?style=flat-square" alt="Full-Stack & UI/UX"/>
+<img src="https://img.shields.io/badge/🤖_AI%2FML_%26_Systems-Gemini_%7C_CV_%7C_x86_%7C_Go-9333EA?style=flat-square" alt="AI/ML & Systems"/>
+<img src="https://img.shields.io/badge/🎯_2027_Goal-SE_%2F_AI--ML_Intern-E11D48?style=flat-square" alt="2027 Goal"/>
+</p>
+<p>
+💡 <b>Philosophy:</b> <i>"Code is poetry, logic is art."</i> &nbsp;|&nbsp; 🏆 <b>#34 Sri Lanka • 2K+ Commits</b>
+</p>
+</td>
+</tr>
+</table>
 </div>
 
 <br>
@@ -49,7 +85,9 @@
 <p>
 <a href="https://committers.top/sri_lanka" target="_blank"><img src="https://img.shields.io/badge/🏆_Ranked_%2334_Sri_Lanka-Top_Active_GitHub_Contributor_(2K%2B_Commits)-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="Ranked #34 GitHub Contributor in Sri Lanka"/></a>
 </p>
-<p>I build end-to-end <b>Full-Stack Web Platforms</b>, <b>Native Android &amp; Mobile Apps</b> (<b>Kotlin</b>, <b>Jetpack Compose</b> &amp; cross-platform companions like <i>HealthPulse AI</i>) and <b>AI/ML &amp; Cloud-Native Systems</b>.</p>
+<p>
+I am a <b>BSc (Hons) Software Engineering Undergraduate @ University of Kelaniya</b> and an <b>AI-Integrated Full-Stack &amp; UI/UX Developer</b> working with <b>React</b>, <b>Node</b>, and <b>Python</b> across <b>AI/ML</b>. I build end-to-end <b>AI-Integrated Full-Stack Web &amp; UI/UX Platforms</b>, <b>Mobile Apps</b> (native Android with <b>Kotlin</b> &amp; <b>Jetpack Compose</b> alongside cross-platform companions like <i><b>HealthPulse AI</b></i>), and <b>AI/ML &amp; Cloud-Native Systems</b>.
+</p>
 <p>
 <a href="https://www.linkedin.com/in/dulana-chathurma-97748331a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:dulanachathurma99@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -576,3 +614,5 @@ Open to <b>2027 Software Engineering &amp; AI/ML Internships</b>, cloud-native o
 </div>
 
 <p align="right"><a href="#top">⬆️ Back to Top</a></p>
+```[cite: 1]
+
