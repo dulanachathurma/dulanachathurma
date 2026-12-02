@@ -1,0 +1,341 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" width="100%" role="img" aria-label="Dulana Chathurma Open-Source Contributions Mango Tree">
+  <defs>
+    <!-- Deep Botanical Night Card Background (high contrast in both GitHub Light & Dark modes) -->
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07111a"/>
+      <stop offset="50%" stop-color="#0c1b28"/>
+      <stop offset="100%" stop-color="#07131d"/>
+    </linearGradient>
+
+    <!-- Canopy Ambient Glows -->
+    <radialGradient id="mergedGlow" cx="24%" cy="46%" r="34%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.18"/>
+      <stop offset="60%" stop-color="#f59e0b" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#07111a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="upstreamGlow" cx="75%" cy="48%" r="38%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#0ea5e9" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#07111a" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Wood Trunk & Branch Gradients -->
+    <linearGradient id="trunkGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4a2e1d"/>
+      <stop offset="38%" stop-color="#7c5236"/>
+      <stop offset="72%" stop-color="#5d3b24"/>
+      <stop offset="100%" stop-color="#362013"/>
+    </linearGradient>
+    <linearGradient id="limbLeftGrad" x1="100%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#6b442b"/>
+      <stop offset="100%" stop-color="#4d311f"/>
+    </linearGradient>
+    <linearGradient id="limbRightGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6b442b"/>
+      <stop offset="100%" stop-color="#4d311f"/>
+    </linearGradient>
+
+    <!-- Foliage Gradients -->
+    <radialGradient id="leafClusterDark" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#065f46" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#064e3b" stop-opacity="0.25"/>
+    </radialGradient>
+    <radialGradient id="leafClusterBright" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.38"/>
+      <stop offset="75%" stop-color="#059669" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#064e3b" stop-opacity="0.12"/>
+    </radialGradient>
+
+    <!-- Ripe Mango Gradient (Merged Contributions: Golden Emerald-Amber) -->
+    <linearGradient id="mangoMerged" x1="20%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#bef264"/>
+      <stop offset="32%" stop-color="#fde047"/>
+      <stop offset="72%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+
+    <!-- Ripening Mango Gradient (Active Upstream PRs: Saffron-Amber-Coral) -->
+    <linearGradient id="mangoUpstream" x1="20%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="38%" stop-color="#fbbf24"/>
+      <stop offset="78%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+
+    <!-- Leaf Accent Gradient -->
+    <linearGradient id="mangoLeaf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4ade80"/>
+      <stop offset="100%" stop-color="#15803d"/>
+    </linearGradient>
+
+    <!-- Subtle Ground Mound Gradient -->
+    <linearGradient id="soilGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#134e4a" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#07111a" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <!-- Soft Shadow for Nodes & Cards -->
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#020617" flood-opacity="0.65"/>
+    </filter>
+    <filter id="mangoGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#f59e0b" flood-opacity="0.35"/>
+    </filter>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+
+    <!-- Reusable Mango Fruit Symbol (origin near stem top 0,0) -->
+    <g id="mango-merged-shape" filter="url(#mangoGlow)">
+      <path d="M 0,-12 C 1,-6 0,-2 0,0" stroke="#a3e635" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <path d="M 1,-8 C 9,-14 17,-10 18,-3 C 11,-1 4,-3 1,-8 Z" fill="url(#mangoLeaf)"/>
+      <path d="M 0,0 C 12,-2 20,7 19,19 C 18,30 9,39 1,41 C -4,42 -6,39 -5,35 C -4,31 -11,26 -13,17 C -15,7 -8,-1 0,0 Z" fill="url(#mangoMerged)" stroke="#fef08a" stroke-width="0.9" stroke-opacity="0.75"/>
+      <path d="M -5,6 C -8,11 -8,18 -4,23" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-opacity="0.45" fill="none"/>
+    </g>
+
+    <g id="mango-upstream-shape" filter="url(#mangoGlow)">
+      <path d="M 0,-11 C 1,-6 0,-2 0,0" stroke="#fbbf24" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+      <path d="M 1,-7 C 8,-13 15,-9 16,-3 C 10,-1 4,-3 1,-7 Z" fill="url(#mangoLeaf)"/>
+      <path d="M 0,0 C 10,-2 17,6 16,16 C 15,25 8,33 1,35 C -3,36 -5,33 -4,30 C -3,26 -9,22 -11,14 C -13,6 -7,-1 0,0 Z" fill="url(#mangoUpstream)" stroke="#fed7aa" stroke-width="0.85" stroke-opacity="0.75"/>
+      <path d="M -4,5 C -7,10 -7,15 -3,20" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.42" fill="none"/>
+    </g>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="3" y="3" width="994" height="534" rx="18" fill="url(#cardBg)" stroke="#1e3a4c" stroke-width="1.5"/>
+  <rect x="3" y="3" width="994" height="534" rx="18" fill="url(#mergedGlow)"/>
+  <rect x="3" y="3" width="994" height="534" rx="18" fill="url(#upstreamGlow)"/>
+
+  <!-- Subtle Horizon Header Line -->
+  <g stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.55">
+    <line x1="28" y1="102" x2="972" y2="102"/>
+  </g>
+
+  <!-- Header -->
+  <text x="500" y="38" text-anchor="middle" fill="#f8fafc" class="sans" font-size="20" font-weight="800" letter-spacing="1.2">
+    OPEN-SOURCE CONTRIBUTION TREE
+  </text>
+  <text x="500" y="58" text-anchor="middle" fill="#94a3b8" class="sans" font-size="11.5" font-weight="500">
+    Upstream Engineering Canopy · Separating Merged Landings from Active Upstream Pull Requests
+  </text>
+
+  <!-- Top Legend Pills -->
+  <g transform="translate(278, 70)">
+    <rect x="0" y="0" width="194" height="24" rx="12" fill="#064e3b" fill-opacity="0.55" stroke="#10b981" stroke-width="1"/>
+    <circle cx="16" cy="12" r="5" fill="#34d399"/>
+    <text x="29" y="16" fill="#a7f3d0" class="mono" font-size="10.5" font-weight="700">MERGED LANDINGS (2)</text>
+
+    <rect x="210" y="0" width="234" height="24" rx="12" fill="#431407" fill-opacity="0.55" stroke="#f97316" stroke-width="1"/>
+    <circle cx="226" cy="12" r="5" fill="#fb923c"/>
+    <text x="239" y="16" fill="#fed7aa" class="mono" font-size="10.5" font-weight="700">ACTIVE UPSTREAM PRs (9)</text>
+  </g>
+
+  <!-- Foliage Canopy Backdrop (Layered organic ellipses) -->
+  <g>
+    <!-- Left Canopy (Merged) -->
+    <ellipse cx="195" cy="195" rx="145" ry="62" fill="url(#leafClusterDark)"/>
+    <ellipse cx="135" cy="245" rx="95" ry="52" fill="url(#leafClusterBright)"/>
+    <ellipse cx="285" cy="225" rx="90" ry="48" fill="url(#leafClusterDark)"/>
+    <ellipse cx="220" cy="310" rx="105" ry="48" fill="url(#leafClusterBright)"/>
+
+    <!-- Center Crown -->
+    <ellipse cx="445" cy="195" rx="85" ry="54" fill="url(#leafClusterDark)"/>
+    <ellipse cx="452" cy="235" rx="70" ry="42" fill="url(#leafClusterBright)"/>
+
+    <!-- Right Canopy (Active Upstream) -->
+    <ellipse cx="640" cy="175" rx="145" ry="58" fill="url(#leafClusterDark)"/>
+    <ellipse cx="810" cy="185" rx="135" ry="58" fill="url(#leafClusterBright)"/>
+    <ellipse cx="705" cy="265" rx="165" ry="68" fill="url(#leafClusterDark)"/>
+    <ellipse cx="835" cy="295" rx="115" ry="56" fill="url(#leafClusterBright)"/>
+    <ellipse cx="715" cy="370" rx="135" ry="54" fill="url(#leafClusterDark)"/>
+  </g>
+
+  <!-- Soil & Root Base -->
+  <path d="M 310,486 Q 448,462 586,486 L 586,498 L 310,498 Z" fill="url(#soilGrad)"/>
+  <ellipse cx="448" cy="488" rx="138" ry="10" fill="#0f292e" stroke="#1e4e55" stroke-width="1"/>
+
+  <!-- Tree Trunk & Sculpted Branching Limbs -->
+  <g>
+    <!-- Main Trunk -->
+    <path d="M 416,488
+             C 424,455 430,415 430,360
+             C 430,320 426,295 415,275
+             L 474,275
+             C 464,295 462,320 462,360
+             C 462,415 469,455 482,488
+             C 462,484 436,484 416,488 Z"
+          fill="url(#trunkGrad)" stroke="#2b190e" stroke-width="1.2"/>
+    <!-- Trunk Bark Highlight -->
+    <path d="M 442,475 C 444,430 445,365 444,295" stroke="#a17452" stroke-width="2.2" stroke-opacity="0.45" fill="none" stroke-linecap="round"/>
+
+    <!-- Left Primary Limb (Merged) -->
+    <path d="M 432,296
+             C 375,260 305,215 225,180
+             C 165,155 110,148 64,158
+             C 110,162 162,172 218,196
+             C 295,228 362,272 422,312 Z"
+          fill="url(#limbLeftGrad)" stroke="#2b190e" stroke-width="1"/>
+    <!-- Left Secondary Lower Limb -->
+    <path d="M 342,248
+             C 280,262 215,278 145,288
+             C 105,294 82,298 66,304
+             C 96,306 135,302 180,295
+             C 248,284 304,268 358,256 Z"
+          fill="url(#limbLeftGrad)"/>
+
+    <!-- Right Upper Limb (Active Upstream Row 1) -->
+    <path d="M 458,286
+             C 482,226 510,168 575,152
+             C 665,132 795,134 912,148
+             C 800,146 672,146 584,166
+             C 524,180 494,234 466,302 Z"
+          fill="url(#limbRightGrad)" stroke="#2b190e" stroke-width="1"/>
+
+    <!-- Right Middle Limb (Active Upstream Row 2) -->
+    <path d="M 462,310
+             C 505,274 560,250 650,244
+             C 745,238 835,242 912,250
+             C 835,254 745,252 652,256
+             C 572,262 518,284 466,324 Z"
+          fill="url(#limbRightGrad)"/>
+
+    <!-- Right Lower Limb (Active Upstream Row 3) -->
+    <path d="M 462,338
+             C 520,348 585,352 668,352
+             C 740,352 805,352 858,358
+             C 800,364 738,364 668,364
+             C 585,364 518,358 460,352 Z"
+          fill="url(#limbRightGrad)"/>
+  </g>
+
+  <!-- Branch Section Headers -->
+  <g>
+    <rect x="64" y="110" width="212" height="24" rx="6" fill="#064e3b" fill-opacity="0.85" stroke="#10b981" stroke-width="1"/>
+    <text x="170" y="126" text-anchor="middle" fill="#6ee7b7" class="mono" font-size="10.5" font-weight="700">✓ MERGED CONTRIBUTIONS</text>
+
+    <rect x="615" y="108" width="230" height="24" rx="6" fill="#431407" fill-opacity="0.85" stroke="#f97316" stroke-width="1"/>
+    <text x="730" y="124" text-anchor="middle" fill="#fdba74" class="mono" font-size="10.5" font-weight="700">⟳ ACTIVE UPSTREAM PRs</text>
+  </g>
+
+  <!-- ================= LEFT SIDE: MERGED MANGO NODES ================= -->
+
+  <!-- Merged Mango 1: CNCF OpenChoreo PR #5510 -->
+  <g>
+    <path d="M 102,158 Q 86,174 82,190" stroke="#6b442b" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <use href="#mango-merged-shape" x="82" y="198"/>
+
+    <g transform="translate(120, 168)" filter="url(#softShadow)">
+      <rect x="0" y="0" width="266" height="78" rx="10" fill="#0a1924" fill-opacity="0.94" stroke="#10b981" stroke-width="1.3"/>
+      <rect x="12" y="10" width="58" height="17" rx="4" fill="#10b981" fill-opacity="0.2" stroke="#10b981" stroke-width="0.8"/>
+      <text x="41" y="22" text-anchor="middle" fill="#34d399" class="mono" font-size="9.5" font-weight="700">MERGED</text>
+      <text x="78" y="22" fill="#e2e8f0" class="mono" font-size="10.5" font-weight="700">PR #5510</text>
+      <text x="254" y="22" text-anchor="end" fill="#6ee7b7" class="mono" font-size="9.5">02b2ca3</text>
+      <text x="12" y="44" fill="#f8fafc" class="sans" font-size="13" font-weight="700">CNCF OpenChoreo</text>
+      <text x="12" y="62" fill="#94a3b8" class="sans" font-size="10">occ CLI release binding guard · Issue #5640</text>
+    </g>
+  </g>
+
+  <!-- Merged Mango 2: Doocs LeetCode PR #6231 -->
+  <g>
+    <path d="M 102,300 Q 86,314 82,328" stroke="#6b442b" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <use href="#mango-merged-shape" x="82" y="336"/>
+
+    <g transform="translate(120, 304)" filter="url(#softShadow)">
+      <rect x="0" y="0" width="266" height="78" rx="10" fill="#0a1924" fill-opacity="0.94" stroke="#34d399" stroke-width="1.3"/>
+      <rect x="12" y="10" width="58" height="17" rx="4" fill="#10b981" fill-opacity="0.2" stroke="#10b981" stroke-width="0.8"/>
+      <text x="41" y="22" text-anchor="middle" fill="#34d399" class="mono" font-size="9.5" font-weight="700">MERGED</text>
+      <text x="78" y="22" fill="#e2e8f0" class="mono" font-size="10.5" font-weight="700">PR #6231</text>
+      <text x="254" y="22" text-anchor="end" fill="#fde047" class="mono" font-size="9.5">36k+ Stars</text>
+      <text x="12" y="44" fill="#f8fafc" class="sans" font-size="12.5" font-weight="700">Doocs LeetCode (#22 Global)</text>
+      <text x="12" y="62" fill="#94a3b8" class="sans" font-size="10">Optimal O(n) DP · Trapping Rain Water</text>
+    </g>
+  </g>
+
+  <!-- ================= RIGHT SIDE: ACTIVE UPSTREAM MANGO NODES ================= -->
+
+  <!-- Upstream Mango 1: WSO2 Oxygen UI PR #704 -->
+  <g>
+    <path d="M 526,182 Q 518,176 516,174" stroke="#6b442b" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+    <use href="#mango-upstream-shape" x="516" y="180"/>
+
+    <g transform="translate(544, 152)" filter="url(#softShadow)">
+      <rect x="0" y="0" width="188" height="68" rx="9" fill="#0d1824" fill-opacity="0.94" stroke="#f97316" stroke-width="1.2"/>
+      <rect x="10" y="9" width="60" height="15" rx="3.5" fill="#f97316" fill-opacity="0.2" stroke="#f97316" stroke-width="0.7"/>
+      <text x="40" y="20" text-anchor="middle" fill="#fdba74" class="mono" font-size="8.5" font-weight="700">UPSTREAM</text>
+      <text x="178" y="20" text-anchor="end" fill="#fb923c" class="mono" font-size="10" font-weight="700">PR #704</text>
+      <text x="10" y="40" fill="#f8fafc" class="sans" font-size="12" font-weight="700">WSO2 Oxygen UI</text>
+      <text x="10" y="56" fill="#94a3b8" class="sans" font-size="9.8">AIAssistant &amp; Copilot Suite</text>
+    </g>
+  </g>
+
+  <!-- Upstream Mango 2: WSO2 APIM Apps PR #1437 -->
+  <g>
+    <path d="M 762,146 Q 760,162 758,174" stroke="#6b442b" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+    <use href="#mango-upstream-shape" x="758" y="180"/>
+
+    <g transform="translate(786, 152)" filter="url(#softShadow)">
+      <rect x="0" y="0" width="188" height="68" rx="9" fill="#0d1824" fill-opacity="0.94" stroke="#f97316" stroke-width="1.2"/>
+      <rect x="10" y="9" width="60" height="15" rx="3.5" fill="#f97316" fill-opacity="0.2" stroke="#f97316" stroke-width="0.7"/>
+      <text x="40" y="20" text-anchor="middle" fill="#fdba74" class="mono" font-size="8.5" font-weight="700">UPSTREAM</text>
+      <text x="178" y="20" text-anchor="end" fill="#fb923c" class="mono" font-size="10" font-weight="700">PR #1437</text>
+      <text x="10" y="40" fill="#f8fafc" class="sans" font-size="12" font-weight="700">WSO2 APIM Apps</text>
+      <text x="10" y="56" fill="#94a3b8" class="sans" font-size="9.8">Scope Pagination &amp; Jest Tests</text>
+    </g>
+  </g>
+
+  <!-- Upstream Mango 3: WSO2 Docs-IS PRs #6442–#6446 -->
+  <g>
+    <path d="M 526,270 Q 518,272 516,274" stroke="#6b442b" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+    <use href="#mango-upstream-shape" x="516" y="280"/>
+
+    <g transform="translate(544, 252)" filter="url(#softShadow)">
+      <rect x="0" y="0" width="188" height="68" rx="9" fill="#0d1824" fill-opacity="0.94" stroke="#fb923c" stroke-width="1.2"/>
+      <rect x="10" y="9" width="60" height="15" rx="3.5" fill="#f97316" fill-opacity="0.2" stroke="#f97316" stroke-width="0.7"/>
+      <text x="40" y="20" text-anchor="middle" fill="#fdba74" class="mono" font-size="8.5" font-weight="700">UPSTREAM</text>
+      <text x="178" y="20" text-anchor="end" fill="#fb923c" class="mono" font-size="9.5" font-weight="700">#6442–#6446</text>
+      <text x="10" y="40" fill="#f8fafc" class="sans" font-size="12" font-weight="700">WSO2 Docs-IS (5 PRs)</text>
+      <text x="10" y="56" fill="#94a3b8" class="sans" font-size="9.8">Sentence-Case · master–5.11.0</text>
+    </g>
+  </g>
+
+  <!-- Upstream Mango 4: Ballerina Dev Website PR #10487 -->
+  <g>
+    <path d="M 762,254 Q 760,264 758,274" stroke="#6b442b" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+    <use href="#mango-upstream-shape" x="758" y="280"/>
+
+    <g transform="translate(786, 252)" filter="url(#softShadow)">
+      <rect x="0" y="0" width="188" height="68" rx="9" fill="#0d1824" fill-opacity="0.94" stroke="#14b8a6" stroke-width="1.2"/>
+      <rect x="10" y="9" width="60" height="15" rx="3.5" fill="#14b8a6" fill-opacity="0.2" stroke="#14b8a6" stroke-width="0.7"/>
+      <text x="40" y="20" text-anchor="middle" fill="#5eead4" class="mono" font-size="8.5" font-weight="700">UPSTREAM</text>
+      <text x="178" y="20" text-anchor="end" fill="#2dd4bf" class="mono" font-size="10" font-weight="700">PR #10487</text>
+      <text x="10" y="40" fill="#f8fafc" class="sans" font-size="12" font-weight="700">Ballerina Dev Website</text>
+      <text x="10" y="56" fill="#94a3b8" class="sans" font-size="9.8">Platform Guides &amp; Templates</text>
+    </g>
+  </g>
+
+  <!-- Upstream Mango 5: CNCF OpenChoreo PRs #5430 & #5509 -->
+  <g>
+    <path d="M 622,362 Q 612,370 606,380" stroke="#6b442b" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+    <use href="#mango-upstream-shape" x="606" y="386"/>
+
+    <g transform="translate(634, 358)" filter="url(#softShadow)">
+      <rect x="0" y="0" width="248" height="68" rx="9" fill="#0d1824" fill-opacity="0.94" stroke="#38bdf8" stroke-width="1.2"/>
+      <rect x="10" y="9" width="60" height="15" rx="3.5" fill="#0284c7" fill-opacity="0.25" stroke="#38bdf8" stroke-width="0.7"/>
+      <text x="40" y="20" text-anchor="middle" fill="#7dd3fc" class="mono" font-size="8.5" font-weight="700">UPSTREAM</text>
+      <text x="238" y="20" text-anchor="end" fill="#38bdf8" class="mono" font-size="10" font-weight="700">PRs #5430 &amp; #5509</text>
+      <text x="10" y="40" fill="#f8fafc" class="sans" font-size="12" font-weight="700">CNCF OpenChoreo (Go CLI)</text>
+      <text x="10" y="56" fill="#94a3b8" class="sans" font-size="9.8">occ apply stdin/dry-run &amp; AuthZ resource.name</text>
+    </g>
+  </g>
+
+  <!-- Ground Footer Pill -->
+  <g transform="translate(260, 496)">
+    <rect x="0" y="0" width="480" height="24" rx="12" fill="#0a1622" stroke="#1e3a4c" stroke-width="1"/>
+    <text x="240" y="16" text-anchor="middle" fill="#94a3b8" class="mono" font-size="10">
+      <tspan fill="#34d399" font-weight="700">CLA &amp; DCO SIGNED</tspan> · Go · TypeScript · React · WCAG 2.1 AA · Vitest · Jest
+    </text>
+  </g>
+</svg>
