@@ -49,7 +49,8 @@
 <table width="100%" cellpadding="12" cellspacing="0" border="0">
   <tr>
     <td width="27%" align="center" valign="middle">
-      <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="195" alt="Auto-Typing Developer Animation" />
+      <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="195" alt="Auto-Typing Developer Animation" /><br><br>
+      <a href="Dulana_Chathurma_Resume.pdf" target="_blank"><img src="https://img.shields.io/badge/📄_Executive_CV-0E75B6?style=for-the-badge&logo=googledrive&logoColor=white" alt="Review CV"/></a>
     </td>
     <td width="73%" align="center" valign="middle">
       <a href="https://committers.top/sri_lanka" target="_blank">
@@ -59,11 +60,6 @@
   </tr>
 </table>
 
-<div align="center">
-
-[![Review CV](https://img.shields.io/badge/%20%20%20%20📄_Executive_CV___Dulana_Chathurma%20%20%20%20-0E75B6?style=for-the-badge&logo=googledrive&logoColor=white)](Dulana_Chathurma_Resume.pdf)
-
-</div>
 </div>
 
 <p align="right"><a href="#top">⬆️ Back to Top</a></p>
