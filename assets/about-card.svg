@@ -1,119 +1,106 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 352" width="100%" role="img" aria-label="About Dulana Chathurma — Ranked #34 Top Active GitHub Contributor in Sri Lanka">
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="470" viewBox="0 0 820 470">
   <defs>
-    <linearGradient id="aboutBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="55%" stop-color="#f8fafc"/>
-      <stop offset="100%" stop-color="#eff6ff"/>
-    </linearGradient>
-
-    <linearGradient id="rankCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0f172a"/>
-      <stop offset="100%" stop-color="#1e293b"/>
-    </linearGradient>
-
-    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#fde047"/>
-      <stop offset="55%" stop-color="#f59e0b"/>
-      <stop offset="100%" stop-color="#ea580c"/>
-    </linearGradient>
-
-    <pattern id="aboutGrid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <circle cx="16" cy="16" r="0.9" fill="#cbd5e1" fill-opacity="0.45"/>
-    </pattern>
-
-    <filter id="cardShadow" x="-6%" y="-10%" width="112%" height="125%">
-      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.08"/>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.08" />
     </filter>
-
-    <style>
-      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
-      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
-    </style>
   </defs>
 
-  <!-- Outer Card Frame -->
-  <rect x="2" y="2" width="996" height="348" rx="22" fill="url(#aboutBg)" stroke="#dbeafe" stroke-width="1.5"/>
-  <rect x="2" y="2" width="996" height="348" rx="22" fill="url(#aboutGrid)"/>
+  
+  <rect x="6" y="6" width="808" height="458" rx="18" ry="18" fill="#f7f4e1" stroke="#e6d89c" stroke-width="2" filter="url(#cardShadow)" />
 
-  <!-- LEFT PANEL: Sri Lanka #34 Recognition Spotlight Card -->
-  <g transform="translate(22, 22)" filter="url(#cardShadow)">
-    <rect x="0" y="0" width="322" height="304" rx="16" fill="url(#rankCardBg)" stroke="#334155" stroke-width="1"/>
+  
+  <rect x="18" y="18" width="784" height="434" rx="12" ry="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" />
 
-    <!-- Top Badge -->
-    <rect x="20" y="20" width="234" height="26" rx="13" fill="#f59e0b" fill-opacity="0.18" stroke="#f59e0b" stroke-width="1.1"/>
-    <text x="137" y="37" text-anchor="middle" fill="#fde047" class="mono" font-size="11" font-weight="700">🏆 SRI LANKA TOP CONTRIBUTOR</text>
+  
+  <path d="M 18 30 Q 18 18 30 18 L 790 18 Q 802 18 802 30 L 802 58 L 18 58 Z" fill="#f1f5f9" />
+  <line x1="18" y1="58" x2="802" y2="58" stroke="#e2e8f0" stroke-width="1.2" />
 
-    <!-- Big Rank Callout -->
-    <text x="20" y="102" fill="url(#goldGrad)" class="sans" font-size="52" font-weight="800" letter-spacing="-1">#34</text>
-    <text x="122" y="80" fill="#ffffff" class="sans" font-size="16" font-weight="800">Ranked in Sri Lanka</text>
-    <text x="122" y="101" fill="#cbd5e1" class="sans" font-size="12.5" font-weight="500">committers.top • Nov 2026</text>
+  
+  <circle cx="38" cy="38" r="6" fill="#ff5f56" />
+  <circle cx="58" cy="38" r="6" fill="#ffbd2e" />
+  <circle cx="78" cy="38" r="6" fill="#27c93f" />
 
-    <!-- Divider -->
-    <line x1="20" y1="122" x2="302" y2="122" stroke="#334155" stroke-width="1.2"/>
+  
+  <text x="410" y="43" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" fill="#475569">
+    dulana@kelaniya: ~/about-me — profile
+  </text>
 
-    <!-- Achievement Description (High Contrast & Larger) -->
-    <text x="20" y="148" fill="#ffffff" class="sans" font-size="14" font-weight="700">2,000+ Commits &amp; Active OSS</text>
-    <text x="20" y="171" fill="#cbd5e1" class="sans" font-size="12.5" font-weight="500">Ranked among the most active</text>
-    <text x="20" y="190" fill="#cbd5e1" class="sans" font-size="12.5" font-weight="500">GitHub engineers in Sri Lanka for</text>
-    <text x="20" y="209" fill="#cbd5e1" class="sans" font-size="12.5" font-weight="500">consistent open-source impact.</text>
+  
+  <rect x="692" y="25" width="96" height="26" rx="13" ry="13" fill="#e0f2fe" stroke="#93c5fd" stroke-width="1" />
+  <text x="740" y="42" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12" font-weight="700" fill="#0284c7">
+    UoK SE '29
+  </text>
 
-    <!-- University Pill -->
-    <rect x="20" y="232" width="282" height="48" rx="12" fill="#0b1220" stroke="#334155" stroke-width="1"/>
-    <circle cx="38" cy="256" r="4.5" fill="#22c55e">
-      <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
-    </circle>
-    <text x="52" y="252" fill="#ffffff" class="sans" font-size="13" font-weight="700">University of Kelaniya</text>
-    <text x="52" y="270" fill="#93c5fd" class="mono" font-size="10.8" font-weight="600">BSc (Hons) Software Eng. '29</text>
-  </g>
+  
+  <rect x="34" y="72" width="752" height="364" rx="10" ry="10" fill="#ffffff" stroke="#7dd3fc" stroke-width="1.4" />
 
-  <!-- RIGHT PANEL: Modern Bio & Engineering Focus Card -->
-  <g transform="translate(362, 22)" filter="url(#cardShadow)">
-    <rect x="0" y="0" width="616" height="304" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  
+  <rect x="54" y="88" width="485" height="28" rx="6" ry="6" fill="#fef3c7" stroke="#f59e0b" stroke-width="1" />
+  <text x="66" y="107" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="13" font-weight="800" fill="#92400e">
+    🏆 Ranked #34 Sri Lanka  •  Top Active GitHub Contributor (2K+ Commits)
+  </text>
 
-    <!-- Heading -->
-    <text x="26" y="44" fill="#0f172a" class="sans" font-size="25" font-weight="800" letter-spacing="-0.4">
-      Hi there! 👋 I'm Dulana Chathurma
-    </text>
+  
+  <text x="54" y="144" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="800">
+    <tspan fill="#0284c7">dulana</tspan>
+    <tspan fill="#64748b">@</tspan>
+    <tspan fill="#d97706">kelaniya</tspan>
+    <tspan fill="#94a3b8">  —  </tspan>
+    <tspan fill="#0f172a">Dulana Chathurma</tspan>
+  </text>
 
-    <!-- Bio Lines (Larger & Darker for Instant Readability) -->
-    <text x="26" y="78" fill="#1e293b" class="sans" font-size="14.2" font-weight="500">
-      I blend logical problem-solving with clean UI/UX to build scalable Full-Stack
-    </text>
-    <text x="26" y="100" fill="#1e293b" class="sans" font-size="14.2" font-weight="500">
-      Web, Native Mobile Apps (Kotlin, Jetpack Compose) and AI/ML systems —
-    </text>
-    <text x="26" y="122" fill="#1e293b" class="sans" font-size="14.2" font-weight="500">
-      from bare-metal x86 OS kernels to cloud-native Go CLIs and React platforms.
-    </text>
+  
+  <text x="54" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="700" fill="#0284c7">
+    BSc (Hons) Software Engineering Undergraduate @ University of Kelaniya
+  </text>
 
-    <!-- 3 Modern Focus Mini-Cards (Larger & Crisper) -->
-    <g transform="translate(26, 146)">
-      <!-- Card 1: Mobile & Web -->
-      <rect x="0" y="0" width="180" height="84" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.1"/>
-      <text x="14" y="26" fill="#1d4ed8" class="sans" font-size="13.5" font-weight="800">📱 Mobile &amp; Web</text>
-      <text x="14" y="48" fill="#0f172a" class="sans" font-size="12" font-weight="600">Kotlin, Compose</text>
-      <text x="14" y="68" fill="#475569" class="sans" font-size="11.5" font-weight="500">React, Next, Node, Ktor</text>
+  
+  <text x="54" y="200" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="15.5" fill="#1e293b">
+    I am an <tspan font-weight="700" fill="#0f172a">AI-Integrated Full-Stack &amp; UI/UX Developer</tspan> working with
+  </text>
+  <text x="54" y="224" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="15.5" fill="#1e293b">
+    <tspan font-weight="700" fill="#0369a1">React</tspan>, <tspan font-weight="700" fill="#15803d">Node</tspan> and <tspan font-weight="700" fill="#b45309">Python</tspan> across <tspan font-weight="700" fill="#0f172a">AI/ML</tspan>. I build end-to-end <tspan font-weight="700" fill="#0f172a">AI-Integrated</tspan>
+  </text>
+  <text x="54" y="248" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="15.5" fill="#1e293b">
+    <tspan font-weight="700" fill="#0f172a">Full-Stack Web &amp; UI/UX Platforms</tspan>, <tspan font-weight="700" fill="#0f172a">Mobile Apps</tspan> (native Android
+  </text>
+  <text x="54" y="272" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="15.5" fill="#1e293b">
+    with <tspan font-weight="700" fill="#7c3aed">Kotlin</tspan> &amp; <tspan font-weight="700" fill="#7c3aed">Jetpack Compose</tspan> alongside <tspan font-weight="700" font-style="italic" fill="#0284c7">HealthPulse AI</tspan>)
+  </text>
+  <text x="54" y="296" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="15.5" fill="#1e293b">
+    and <tspan font-weight="700" fill="#0f172a">AI/ML &amp; Cloud-Native Systems</tspan>.
+  </text>
 
-      <!-- Card 2: AI/ML & Systems -->
-      <rect x="192" y="0" width="180" height="84" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.1"/>
-      <text x="206" y="26" fill="#0f766e" class="sans" font-size="13.5" font-weight="800">🤖 AI/ML &amp; OS</text>
-      <text x="206" y="48" fill="#0f172a" class="sans" font-size="12" font-weight="600">Gemini, Claude, CV</text>
-      <text x="206" y="68" fill="#475569" class="sans" font-size="11.5" font-weight="500">x86 OS, Go CLI, AIOps</text>
+  
+  <text x="54" y="330" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">
+    <tspan fill="#0a66c2">LinkedIn</tspan>
+    <tspan fill="#94a3b8">  •  </tspan>
+    <tspan fill="#d14836">Email</tspan>
+    <tspan fill="#94a3b8">  •  </tspan>
+    <tspan fill="#0f172a">Medium</tspan>
+    <tspan fill="#94a3b8">  •  </tspan>
+    <tspan fill="#0284c7">Portfolio</tspan>
+    <tspan fill="#94a3b8">  •  </tspan>
+    <tspan fill="#16a34a">WhatsApp</tspan>
+    <tspan fill="#94a3b8">  •  </tspan>
+    <tspan fill="#0e75b6">Executive CV</tspan>
+  </text>
 
-      <!-- Card 3: 2027 Internship Goal -->
-      <rect x="384" y="0" width="180" height="84" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
-      <text x="398" y="26" fill="#1d4ed8" class="sans" font-size="13.5" font-weight="800">🎯 2027 Goal</text>
-      <text x="398" y="48" fill="#0f172a" class="sans" font-size="12" font-weight="700">SE / AI-ML Intern</text>
-      <text x="398" y="68" fill="#334155" class="sans" font-size="11.5" font-weight="500">Full-Stack · Mobile</text>
-    </g>
+  
+  <rect x="54" y="350" width="24" height="12" rx="3" fill="#0f172a" />
+  <rect x="83" y="350" width="24" height="12" rx="3" fill="#ef4444" />
+  <rect x="112" y="350" width="24" height="12" rx="3" fill="#10b981" />
+  <rect x="141" y="350" width="24" height="12" rx="3" fill="#f59e0b" />
+  <rect x="170" y="350" width="24" height="12" rx="3" fill="#3b82f6" />
+  <rect x="199" y="350" width="24" height="12" rx="3" fill="#8b5cf6" />
+  <rect x="228" y="350" width="24" height="12" rx="3" fill="#06b6d4" />
+  <rect x="257" y="350" width="24" height="12" rx="3" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1" />
 
-    <!-- Bottom Philosophy Strip -->
-    <rect x="26" y="248" width="564" height="34" rx="9" fill="#0f172a"/>
-    <text x="42" y="269" fill="#ffffff" class="sans" font-size="12.5" font-weight="600">
-      💡 Philosophy: <tspan fill="#93c5fd" font-style="italic">"Code is poetry, logic is art."</tspan>
-    </text>
-    <text x="574" y="269" text-anchor="end" fill="#4ade80" class="mono" font-size="11" font-weight="700">
-      #34 SRI LANKA • 2K+ COMMITS
-    </text>
-  </g>
+  
+  <line x1="54" y1="378" x2="766" y2="378" stroke="#e2e8f0" stroke-width="1.2" stroke-dasharray="4 4" />
+  <text x="54" y="406" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="700">
+    <tspan fill="#16a34a">&gt; status</tspan>
+    <tspan fill="#334155"> --open-to </tspan>
+    <tspan fill="#d97706">"2027 Software Engineering &amp; AI-ML Internships"</tspan>
+  </text>
 </svg>
