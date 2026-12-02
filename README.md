@@ -327,7 +327,7 @@
 <tr>
 <td width="50%" valign="top">
 <h3><b>🎙️ VoxBridge AI System</b></h3>
-<p>An advanced, low-latency, real-time speech-to-speech interpreter that captures system audio from live streams and meetings. Powered by Google Gemini 2.5 Flash with dynamic VAD chunking and automatic audio ducking.</p>
+<p>Low-latency, real-time speech-to-speech interpreter capturing system audio from live streams and meetings. Engineered with Google Gemini 2.5 Flash, dynamic VAD chunking, and automatic audio ducking over WebRTC &amp; Socket.IO.</p>
 <p>
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
 <img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
@@ -356,17 +356,17 @@
 <!-- Flagship Row 2: Cloud-Native AIOps & Bare-Metal OS -->
 <tr>
 <td width="50%" valign="top">
-<h3><b>🌌 AstroPulse-AIOps Observability Gateway</b></h3>
-<p>A cloud-native integration gateway built with Ballerina and Python that uses Claude AI to analyze microservice telemetry logs and generate real-time automated Root Cause Analysis (RCA).</p>
+<h3><b>✨ SriSeta Astrology Platform</b></h3>
+<p>Full-stack AI-powered digital astrology platform featuring real-time Sinhala horoscope generation via Google Gemini, automated web scraping, JWT authentication, and seamless consultation booking.</p>
 <p>
-<img src="https://img.shields.io/badge/Ballerina-20B2AA?style=flat-square&logo=ballerina&logoColor=white" alt="Ballerina" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/Claude_AI-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude AI" />
-<img src="https://img.shields.io/badge/AIOps-6366F1?style=flat-square" alt="AIOps" />
+<img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/MongoDB_Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+<img src="https://img.shields.io/badge/Google_Gemini_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini AI" />
 </p>
 <br />
-<a href="https://github.com/dulanachathurma/AstroPulse-AIOps">🔗 <b>View Source Code</b></a>
+<a href="https://sriseta.vercel.app/">🔗 <b>Live Demo</b></a> |
+<a href="https://github.com/dulanachathurma/sriseta-astrology-platform">💻 <b>Repository</b></a>
 </td>
 <td width="50%" valign="top">
 <h3><b>💻 Bare-Metal x86 Operating System</b></h3>
@@ -386,7 +386,7 @@
 <tr>
 <td width="50%" valign="top">
 <h3><b>🖐️ AuraTouch AI System</b></h3>
-<p>A team-based AI computer vision system for touchless desktop navigation and mouse control through real-time hand gesture tracking. My role focused on computer vision and gesture mapping.</p>
+<p>Team-based AI computer vision system enabling touchless desktop navigation and mouse control through real-time hand gesture tracking and low-latency landmark gesture mapping.</p>
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
@@ -396,6 +396,17 @@
 <br />
 <a href="https://github.com/dulanachathurma/AI-Gesture-Mouse">🔗 <b>View Source Code</b></a>
 </td>
+</tr>
+</table>
+</div>
+
+<div align="center">
+<details>
+<summary>📂 View Additional Projects (6)</summary>
+<br>
+<table>
+<!-- Additional Row 1: Computer Vision & CS50 Capstone -->
+<tr>
 <td width="50%" valign="top">
 <h3><b>✨ SriSeta Astrology Platform</b></h3>
 <p>A full-stack, AI-powered digital astrology platform featuring real-time Sinhala horoscope generation via Google Gemini, automated web scraping, JWT authentication, and seamless consultation booking.</p>
