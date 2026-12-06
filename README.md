@@ -1,6 +1,6 @@
 <div id="top"></div>
 
-<!-- 🏛️ LIVEs ANIMATED PORTFOLIO HERO -->
+<!-- 🏛️ LIVE ANIMATED PORTFOLIO HERO -->
 <div align="center">
 <img src="assets/portfolio-hero.svg" width="100%" alt="Dulana Chathurma — Live Animated Portfolio Hero"/>
 </div>
