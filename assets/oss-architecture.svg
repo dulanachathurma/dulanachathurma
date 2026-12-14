@@ -105,29 +105,29 @@
   <rect x="32" y="184" width="996" height="174" rx="18" fill="url(#mergedContainerGreen)" stroke="#10b981" stroke-width="1.6" />
 
   <g transform="translate(52, 197)" filter="url(#softCard)">
-    <rect x="0" y="0" width="278" height="26" rx="13" fill="url(#brightGreenPill)" stroke="#047857" stroke-width="1.2" />
+    <rect x="0" y="0" width="292" height="26" rx="13" fill="url(#brightGreenPill)" stroke="#047857" stroke-width="1.2" />
     <circle cx="16" cy="13" r="4.2" fill="#a7f3d0" />
-    <text x="148" y="17" text-anchor="middle" fill="#ffffff" class="mono" font-size="11.5" font-weight="800">✓ MERGED IN UPSTREAM (3 PRs)</text>
+    <text x="155" y="17" text-anchor="middle" fill="#ffffff" class="mono" font-size="11.5" font-weight="800">✓ MERGED IN UPSTREAM (3 PRs)</text>
   </g>
 
-  <rect x="345" y="208" width="140" height="4" rx="2" fill="url(#mergeFlow)">
-    <animate attributeName="x" values="345;860;345" dur="3.4s" repeatCount="indefinite" />
+  <rect x="360" y="208" width="140" height="4" rx="2" fill="url(#mergeFlow)">
+    <animate attributeName="x" values="360;860;360" dur="3.4s" repeatCount="indefinite" />
   </rect>
 
   
   <g transform="translate(52, 232)" filter="url(#softCard)">
     <rect x="0" y="0" width="308" height="110" rx="14" fill="url(#yellowGrayMergedCard)" stroke="#eab308" stroke-width="1.5" />
     <rect x="0" y="14" width="5" height="82" rx="2.5" fill="#eab308" />
-    <g transform="translate(16, 16) scale(0.115)">
+    <g transform="translate(15, 17) scale(0.105)">
       <path d="M128 8 C123.6 8 120 11.6 120 16 L120 100 L102 100 C97.6 100 94 103.6 94 108 C94 112.4 97.6 116 102 116 L120 116 L120 220 L136 220 L136 164 L179 112.5 C182.8 108 179.6 100 173.5 100 L136 100 L136 16 C136 11.6 132.4 8 128 8 Z M136 116 L158.5 116 L136 143 Z" fill="#002b6b" />
       <path d="M14 196 L38 186 C58 178 78 192 98 192 C104 192 108 191 112 189.5 L112 206.5 C107.5 208 102.5 208.5 97.5 208.5 C77.5 208.5 57.5 194.5 37.5 202.5 L21 209.5 Z" fill="#0088ff" />
       <path d="M242 196 L218 186 C198 178 178 192 158 192 C152 192 148 191 144 189.5 L144 206.5 C148.5 208 153.5 208.5 158.5 208.5 C178.5 208.5 198.5 194.5 218.5 202.5 L235 209.5 Z" fill="#0088ff" />
       <path d="M56 232 C60 228 66 228 70 231 C90 245 110 245 128 242 C146 245 166 245 186 231 C190 228 196 228 200 232 C203 236 202 242 197 245 C173 261 149 261 128 258 C107 261 83 261 59 245 C54 242 53 236 56 232 Z" fill="#0088ff" />
     </g>
-    <text x="54" y="33" fill="#0f172a" class="sans" font-size="15.5" font-weight="800">CNCF OpenChoreo</text>
-    <text x="54" y="51" fill="#475569" class="mono" font-size="10.5">occ apply · Go · 0aefb04</text>
-    <rect x="196" y="15" width="100" height="23" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1" />
-    <text x="246" y="30" text-anchor="middle" fill="#065f46" class="mono" font-size="11" font-weight="800">PR #5430 ✓</text>
+    <text x="48" y="32" fill="#0f172a" class="sans" font-size="13.5" font-weight="800">CNCF OpenChoreo</text>
+    <text x="48" y="50" fill="#475569" class="mono" font-size="10">occ apply · Go · 0aefb04</text>
+    <rect x="206" y="15" width="88" height="22" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1" />
+    <text x="250" y="29.5" text-anchor="middle" fill="#065f46" class="mono" font-size="10.5" font-weight="800">PR #5430 ✓</text>
     <line x1="16" y1="64" x2="292" y2="64" stroke="#cbd5e1" stroke-width="1" />
     <text x="16" y="82.5" fill="#1e293b" class="sans" font-size="12" font-weight="600">stdin (-f -) &amp; --dry-run support</text>
     <text x="16" y="100" fill="#475569" class="sans" font-size="11.2">CLI apply streaming &amp; validation (#5371)</text>
@@ -137,16 +137,16 @@
   <g transform="translate(376, 232)" filter="url(#softCard)">
     <rect x="0" y="0" width="308" height="110" rx="14" fill="url(#yellowGrayMergedCard)" stroke="#eab308" stroke-width="1.5" />
     <rect x="0" y="14" width="5" height="82" rx="2.5" fill="#eab308" />
-    <g transform="translate(16, 16) scale(0.115)">
+    <g transform="translate(15, 17) scale(0.105)">
       <path d="M128 8 C123.6 8 120 11.6 120 16 L120 100 L102 100 C97.6 100 94 103.6 94 108 C94 112.4 97.6 116 102 116 L120 116 L120 220 L136 220 L136 164 L179 112.5 C182.8 108 179.6 100 173.5 100 L136 100 L136 16 C136 11.6 132.4 8 128 8 Z M136 116 L158.5 116 L136 143 Z" fill="#002b6b" />
       <path d="M14 196 L38 186 C58 178 78 192 98 192 C104 192 108 191 112 189.5 L112 206.5 C107.5 208 102.5 208.5 97.5 208.5 C77.5 208.5 57.5 194.5 37.5 202.5 L21 209.5 Z" fill="#0088ff" />
       <path d="M242 196 L218 186 C198 178 178 192 158 192 C152 192 148 191 144 189.5 L144 206.5 C148.5 208 153.5 208.5 158.5 208.5 C178.5 208.5 198.5 194.5 218.5 202.5 L235 209.5 Z" fill="#0088ff" />
       <path d="M56 232 C60 228 66 228 70 231 C90 245 110 245 128 242 C146 245 166 245 186 231 C190 228 196 228 200 232 C203 236 202 242 197 245 C173 261 149 261 128 258 C107 261 83 261 59 245 C54 242 53 236 56 232 Z" fill="#0088ff" />
     </g>
-    <text x="54" y="33" fill="#0f172a" class="sans" font-size="15.5" font-weight="800">CNCF OpenChoreo</text>
-    <text x="54" y="51" fill="#475569" class="mono" font-size="10.5">occ CLI · Go · 02b2ca3</text>
-    <rect x="196" y="15" width="100" height="23" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1" />
-    <text x="246" y="30" text-anchor="middle" fill="#065f46" class="mono" font-size="11" font-weight="800">PR #5510 ✓</text>
+    <text x="48" y="32" fill="#0f172a" class="sans" font-size="13.5" font-weight="800">CNCF OpenChoreo</text>
+    <text x="48" y="50" fill="#475569" class="mono" font-size="10">occ CLI · Go · 02b2ca3</text>
+    <rect x="206" y="15" width="88" height="22" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1" />
+    <text x="250" y="29.5" text-anchor="middle" fill="#065f46" class="mono" font-size="10.5" font-weight="800">PR #5510 ✓</text>
     <line x1="16" y1="64" x2="292" y2="64" stroke="#cbd5e1" stroke-width="1" />
     <text x="16" y="82.5" fill="#1e293b" class="sans" font-size="12" font-weight="600">Duplicate release binding guard</text>
     <text x="16" y="100" fill="#475569" class="sans" font-size="11.2">Environment promotion check (#5640)</text>
@@ -156,15 +156,15 @@
   <g transform="translate(700, 232)" filter="url(#softCard)">
     <rect x="0" y="0" width="308" height="110" rx="14" fill="url(#yellowGrayMergedCard)" stroke="#eab308" stroke-width="1.5" />
     <rect x="0" y="14" width="5" height="82" rx="2.5" fill="#eab308" />
-    <g transform="translate(16, 16) scale(1.2)">
+    <g transform="translate(15, 17) scale(1.15)">
       <path fill="#FFA116" d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .666-1.607c.014-.015.03-.03.045-.045l3.855-4.126 5.404-5.787c.541-.541.54-1.416-.002-1.957A1.373 1.373 0 0 0 13.483 0z" />
       <path fill="#262626" d="M16.02 11.458a1.38 1.38 0 0 1 .96.44l4.912 4.913c.541.541.541 1.417 0 1.958a1.38 1.38 0 0 1-1.958 0L14.022 13.86a1.38 1.38 0 0 1 .998-2.402z" />
       <path fill="#64748b" d="M22.9 8.2a1.38 1.38 0 0 0-1.38-1.38H11.52a1.38 1.38 0 1 0 0 2.76h10a1.38 1.38 0 0 0 1.38-1.38z" />
     </g>
-    <text x="54" y="33" fill="#0f172a" class="sans" font-size="15" font-weight="800">Doocs LeetCode (36k+ ★)</text>
-    <text x="54" y="51" fill="#475569" class="mono" font-size="10.5">#22 Global Contributor</text>
-    <rect x="196" y="15" width="100" height="23" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1" />
-    <text x="246" y="30" text-anchor="middle" fill="#065f46" class="mono" font-size="11" font-weight="800">PR #6231 ✓</text>
+    <text x="48" y="32" fill="#0f172a" class="sans" font-size="13.5" font-weight="800">Doocs LeetCode</text>
+    <text x="48" y="50" fill="#475569" class="mono" font-size="10">36k+ ★ · #22 Global</text>
+    <rect x="206" y="15" width="88" height="22" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1" />
+    <text x="250" y="29.5" text-anchor="middle" fill="#065f46" class="mono" font-size="10.5" font-weight="800">PR #6231 ✓</text>
     <line x1="16" y1="64" x2="292" y2="64" stroke="#cbd5e1" stroke-width="1" />
     <text x="16" y="82.5" fill="#1e293b" class="sans" font-size="12" font-weight="600">Optimal O(n) DP solution</text>
     <text x="16" y="100" fill="#475569" class="sans" font-size="11.2">Trapping Rain Water (Algorithms)</text>
