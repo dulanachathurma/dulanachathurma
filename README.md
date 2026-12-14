@@ -106,10 +106,19 @@
 </thead>
 <tbody>
 <tr>
-<td valign="top">
+<td rowspan="2" valign="top">
 <img src="assets/logo-openchoreo-BqAQcsSE.png" height="20" align="absmiddle" alt="OpenChoreo Logo"/> &nbsp;<b>CNCF OpenChoreo</b><br>
 <sub><code>occ</code> CLI, API &amp; AuthZ (Go)</sub>
 </td>
+<td align="center">
+<a href="https://github.com/openchoreo/openchoreo/pull/5430">
+<img src="https://img.shields.io/badge/PR_%235430-MERGED-22C55E?style=flat-square&logo=github&logoColor=white" alt="PR #5430 Merged"/>
+</a><br>
+<sub>Commit <code>0aefb04</code></sub>
+</td>
+<td>Implemented <code>stdin</code> (<code>-f -</code>) streaming &amp; <code>--dry-run</code> validation for <code>occ apply</code> in Go (Issue <a href="https://github.com/openchoreo/openchoreo/issues/5371">#5371</a>).</td>
+</tr>
+<tr>
 <td align="center">
 <a href="https://github.com/openchoreo/openchoreo/pull/5510">
 <img src="https://img.shields.io/badge/PR_%235510-MERGED-22C55E?style=flat-square&logo=github&logoColor=white" alt="PR #5510 Merged"/>
@@ -146,18 +155,10 @@
 </thead>
 <tbody>
 <tr>
-<td rowspan="2" valign="top">
+<td valign="top">
 <img src="assets/logo-openchoreo-BqAQcsSE.png" height="20" align="absmiddle" alt="OpenChoreo Logo"/> &nbsp;<b>CNCF OpenChoreo</b><br>
-<sub><code>occ</code> CLI &amp; AuthZ (Go)</sub>
+<sub>AuthZ Policies (Go)</sub>
 </td>
-<td align="center">
-<a href="https://github.com/openchoreo/openchoreo/pull/5430">
-<img src="https://img.shields.io/badge/PR_%235430-UPSTREAM-0284C7?style=flat-square&logo=github&logoColor=white" alt="PR #5430 Upstream"/>
-</a>
-</td>
-<td>Implemented <code>stdin</code> (<code>-f -</code>) streaming &amp; <code>--dry-run</code> validation for <code>occ apply</code> in Go.</td>
-</tr>
-<tr>
 <td align="center">
 <a href="https://github.com/openchoreo/openchoreo/pull/5509">
 <img src="https://img.shields.io/badge/PR_%235509-UPSTREAM-0284C7?style=flat-square&logo=github&logoColor=white" alt="PR #5509 Upstream"/>
