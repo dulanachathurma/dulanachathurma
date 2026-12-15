@@ -26,7 +26,7 @@
 
 <br>
 <hr>
-<!-- 👨‍💻 ABOUT SECTIONS -->
+<!-- 👨‍💻 ABOUT SECTION -->
 <div id="about"></div>
 <h2 align="center">🧭 About Me</h2>
 
