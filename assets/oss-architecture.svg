@@ -124,8 +124,8 @@
       <path d="M242 196 L218 186 C198 178 178 192 158 192 C152 192 148 191 144 189.5 L144 206.5 C148.5 208 153.5 208.5 158.5 208.5 C178.5 208.5 198.5 194.5 218.5 202.5 L235 209.5 Z" fill="#0088ff" />
       <path d="M56 232 C60 228 66 228 70 231 C90 245 110 245 128 242 C146 245 166 245 186 231 C190 228 196 228 200 232 C203 236 202 242 197 245 C173 261 149 261 128 258 C107 261 83 261 59 245 C54 242 53 236 56 232 Z" fill="#0088ff" />
     </g>
-    <text x="44" y="31.5" fill="#0f172a" class="sans" font-size="12.2" font-weight="700">CNCF OpenChoreo</text>
-    <text x="44" y="49.5" fill="#475569" class="mono" font-size="9.8">occ apply · Go · 0aefb04</text>
+    <text x="44" y="31.5" fill="#0f172a" class="sans" font-size="12.2" font-weight="700">CNCF OpenRiti</text>
+    <text x="44" y="49.5" fill="#475569" class="mono" font-size="9.5">ex-OpenChoreo · Go · 0aefb04</text>
     <rect x="212" y="15" width="82" height="22" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1" />
     <text x="253" y="29.5" text-anchor="middle" fill="#065f46" class="mono" font-size="10.2" font-weight="800">PR #5430 ✓</text>
     <line x1="16" y1="64" x2="292" y2="64" stroke="#cbd5e1" stroke-width="1" />
@@ -143,8 +143,8 @@
       <path d="M242 196 L218 186 C198 178 178 192 158 192 C152 192 148 191 144 189.5 L144 206.5 C148.5 208 153.5 208.5 158.5 208.5 C178.5 208.5 198.5 194.5 218.5 202.5 L235 209.5 Z" fill="#0088ff" />
       <path d="M56 232 C60 228 66 228 70 231 C90 245 110 245 128 242 C146 245 166 245 186 231 C190 228 196 228 200 232 C203 236 202 242 197 245 C173 261 149 261 128 258 C107 261 83 261 59 245 C54 242 53 236 56 232 Z" fill="#0088ff" />
     </g>
-    <text x="44" y="31.5" fill="#0f172a" class="sans" font-size="12.2" font-weight="700">CNCF OpenChoreo</text>
-    <text x="44" y="49.5" fill="#475569" class="mono" font-size="9.8">occ CLI · Go · 02b2ca3</text>
+    <text x="44" y="31.5" fill="#0f172a" class="sans" font-size="12.2" font-weight="700">CNCF OpenRiti</text>
+    <text x="44" y="49.5" fill="#475569" class="mono" font-size="9.5">ex-OpenChoreo · Go · 02b2ca3</text>
     <rect x="212" y="15" width="82" height="22" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1" />
     <text x="253" y="29.5" text-anchor="middle" fill="#065f46" class="mono" font-size="10.2" font-weight="800">PR #5510 ✓</text>
     <line x1="16" y1="64" x2="292" y2="64" stroke="#cbd5e1" stroke-width="1" />
@@ -176,84 +176,102 @@
   
   <rect x="32" y="382" width="996" height="232" rx="18" fill="#f8fafc" fill-opacity="0.78" stroke="#cbd5e1" stroke-width="1.4" />
 
-  <g transform="translate(52, 395)" filter="url(#softCard)">
-    <rect x="0" y="0" width="322" height="26" rx="13" fill="url(#brightBluePill)" stroke="#1e40af" stroke-width="1.2" />
-    <circle cx="16" cy="13" r="4.2" fill="#bfdbfe" />
-    <text x="170" y="17" text-anchor="middle" fill="#ffffff" class="mono" font-size="11.5" font-weight="800">ACTIVE ENTERPRISE UPSTREAM (9 PRs)</text>
+  <g transform="translate(52, 394)" filter="url(#softCard)">
+    <rect x="0" y="0" width="326" height="24" rx="12" fill="url(#brightBluePill)" stroke="#1e40af" stroke-width="1.2" />
+    <circle cx="16" cy="12" r="4" fill="#bfdbfe" />
+    <text x="172" y="16" text-anchor="middle" fill="#ffffff" class="mono" font-size="11" font-weight="800">ACTIVE ENTERPRISE UPSTREAM (10 PRs)</text>
   </g>
 
   
-  <g transform="translate(52, 430)" filter="url(#softCard)">
-    <rect x="0" y="0" width="308" height="80" rx="13" fill="url(#yellowGrayActiveCard)" stroke="#eab308" stroke-width="1.3" />
-    <rect x="0" y="12" width="4.5" height="56" rx="2.2" fill="#ca8a04" />
-    <g transform="translate(16, 12) scale(0.088)">
-      <circle cx="128" cy="128" r="110" fill="none" stroke="#eb4e27" stroke-width="24" />
-      <path d="M 48 134 L 94 134 L 116 66 L 146 186 L 168 134 L 210 134" fill="none" stroke="#eb4e27" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" />
-    </g>
-    <text x="46" y="28.5" fill="#0f172a" class="sans" font-size="14.8" font-weight="700">WSO2 Oxygen UI</text>
-    <rect x="224" y="12.5" width="70" height="20" rx="5" fill="#fef9c3" stroke="#ca8a04" stroke-width="0.9" />
-    <text x="259" y="26.5" text-anchor="middle" fill="#422006" class="mono" font-size="10.8" font-weight="700">PR #704</text>
-    <text x="16" y="53" fill="#1e293b" class="sans" font-size="12.2" font-weight="600">AIAssistant &amp; Copilot Suite</text>
-    <text x="16" y="69.5" fill="#475569" class="sans" font-size="11.2">WCAG 2.1 AA · Vitest · Storybook</text>
-  </g>
-
-  <g transform="translate(376, 430)" filter="url(#softCard)">
-    <rect x="0" y="0" width="308" height="80" rx="13" fill="url(#yellowGrayActiveCard)" stroke="#eab308" stroke-width="1.3" />
-    <rect x="0" y="12" width="4.5" height="56" rx="2.2" fill="#ca8a04" />
-    <g transform="translate(16, 12) scale(0.088)">
-      <circle cx="128" cy="128" r="110" fill="none" stroke="#eb4e27" stroke-width="24" />
-      <path d="M 48 134 L 94 134 L 116 66 L 146 186 L 168 134 L 210 134" fill="none" stroke="#eb4e27" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" />
-    </g>
-    <text x="46" y="28.5" fill="#0f172a" class="sans" font-size="14.8" font-weight="700">WSO2 APIM Apps</text>
-    <rect x="218" y="12.5" width="76" height="20" rx="5" fill="#fef9c3" stroke="#ca8a04" stroke-width="0.9" />
-    <text x="256" y="26.5" text-anchor="middle" fill="#422006" class="mono" font-size="10.8" font-weight="700">PR #1437</text>
-    <text x="16" y="53" fill="#1e293b" class="sans" font-size="12.2" font-weight="600">Dynamic Scope Pagination</text>
-    <text x="16" y="69.5" fill="#475569" class="sans" font-size="11.2">Null-Safety &amp; Jest Test Suites</text>
-  </g>
-
-  <g transform="translate(700, 430)" filter="url(#softCard)">
-    <rect x="0" y="0" width="308" height="80" rx="13" fill="url(#yellowGrayActiveCard)" stroke="#eab308" stroke-width="1.3" />
-    <rect x="0" y="12" width="4.5" height="56" rx="2.2" fill="#ca8a04" />
-    <g transform="translate(16, 12) scale(0.35)">
-      <rect x="2" y="2" width="60" height="60" rx="14" fill="#20B2AA" />
-      <path d="M22 14 L22 50 M22 22 L42 14 L32 30 L44 42 L22 50" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-      <circle cx="43" cy="14" r="3.2" fill="#FFFFFF" />
-    </g>
-    <text x="46" y="28.5" fill="#0f172a" class="sans" font-size="14.8" font-weight="700">Ballerina Docs</text>
-    <rect x="212" y="12.5" width="82" height="20" rx="5" fill="#fef9c3" stroke="#ca8a04" stroke-width="0.9" />
-    <text x="253" y="26.5" text-anchor="middle" fill="#422006" class="mono" font-size="10.8" font-weight="700">PR #10487</text>
-    <text x="16" y="53" fill="#1e293b" class="sans" font-size="12.2" font-weight="600">Official Platform Guides</text>
-    <text x="16" y="69.5" fill="#475569" class="sans" font-size="11.2">Resources &amp; Contributor Templates</text>
-  </g>
-
-  
-  <g transform="translate(52, 522)" filter="url(#softCard)">
-    <rect x="0" y="0" width="466" height="76" rx="13" fill="url(#yellowGrayActiveCard)" stroke="#eab308" stroke-width="1.3" />
-    <rect x="0" y="12" width="4.5" height="52" rx="2.2" fill="#ca8a04" />
-    <g transform="translate(16, 12) scale(0.088)">
-      <circle cx="128" cy="128" r="110" fill="none" stroke="#eb4e27" stroke-width="24" />
-      <path d="M 48 134 L 94 134 L 116 66 L 146 186 L 168 134 L 210 134" fill="none" stroke="#eb4e27" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" />
-    </g>
-    <text x="46" y="27.5" fill="#0f172a" class="sans" font-size="14.8" font-weight="700">WSO2 Docs-IS</text>
-    <rect x="356" y="12.5" width="94" height="20" rx="5" fill="#fef9c3" stroke="#ca8a04" stroke-width="0.9" />
-    <text x="403" y="26.5" text-anchor="middle" fill="#422006" class="mono" font-size="10.5" font-weight="700">#6442–#6446</text>
-    <text x="16" y="51" fill="#1e293b" class="sans" font-size="12.2" font-weight="600">5 Multi-Release PRs</text>
-    <text x="16" y="67.5" fill="#475569" class="sans" font-size="11.2">Sentence-Case · master &amp; 6.1–5.11</text>
-  </g>
-
-  <g transform="translate(542, 522)" filter="url(#softCard)">
-    <rect x="0" y="0" width="466" height="76" rx="13" fill="url(#yellowGrayActiveCard)" stroke="#eab308" stroke-width="1.3" />
-    <rect x="0" y="12" width="4.5" height="52" rx="2.2" fill="#ca8a04" />
-    <g transform="translate(16, 12) scale(0.086)">
+  <g transform="translate(52, 425)" filter="url(#softCard)">
+    <rect x="0" y="0" width="308" height="84" rx="13" fill="url(#yellowGrayActiveCard)" stroke="#eab308" stroke-width="1.3" />
+    <rect x="0" y="12" width="4.5" height="60" rx="2.2" fill="#ca8a04" />
+    <g transform="translate(15, 13) scale(0.082)">
       <path d="M128 8 C123.6 8 120 11.6 120 16 L120 100 L102 100 C97.6 100 94 103.6 94 108 C94 112.4 97.6 116 102 116 L120 116 L120 220 L136 220 L136 164 L179 112.5 C182.8 108 179.6 100 173.5 100 L136 100 L136 16 C136 11.6 132.4 8 128 8 Z M136 116 L158.5 116 L136 143 Z" fill="#002b6b" />
       <path d="M14 196 L38 186 C58 178 78 192 98 192 C104 192 108 191 112 189.5 L112 206.5 C107.5 208 102.5 208.5 97.5 208.5 C77.5 208.5 57.5 194.5 37.5 202.5 L21 209.5 Z" fill="#0088ff" />
       <path d="M242 196 L218 186 C198 178 178 192 158 192 C152 192 148 191 144 189.5 L144 206.5 C148.5 208 153.5 208.5 158.5 208.5 C178.5 208.5 198.5 194.5 218.5 202.5 L235 209.5 Z" fill="#0088ff" />
       <path d="M56 232 C60 228 66 228 70 231 C90 245 110 245 128 242 C146 245 166 245 186 231 C190 228 196 228 200 232 C203 236 202 242 197 245 C173 261 149 261 128 258 C107 261 83 261 59 245 C54 242 53 236 56 232 Z" fill="#0088ff" />
     </g>
-    <text x="46" y="27.5" fill="#0f172a" class="sans" font-size="14.8" font-weight="700">CNCF OpenChoreo (Go AuthZ)</text>
-    <rect x="356" y="12.5" width="94" height="20" rx="5" fill="#fef9c3" stroke="#ca8a04" stroke-width="0.9" />
-    <text x="403" y="26.5" text-anchor="middle" fill="#422006" class="mono" font-size="10.5" font-weight="700">PR #5509</text>
-    <text x="16" y="51" fill="#1e293b" class="sans" font-size="12.2" font-weight="600">resource.name condition evaluation</text>
-    <text x="16" y="67.5" fill="#475569" class="sans" font-size="11.2">Fine-grained secret authorization policies</text>
+    <text x="43" y="27" fill="#0f172a" class="sans" font-size="12.5" font-weight="700">OpenRiti Website</text>
+    <text x="43" y="42" fill="#64748b" class="mono" font-size="9.5">(formerly OpenChoreo)</text>
+    <rect x="206" y="13" width="88" height="20" rx="5" fill="#fef9c3" stroke="#ca8a04" stroke-width="0.9" />
+    <text x="250" y="27" text-anchor="middle" fill="#422006" class="mono" font-size="10.2" font-weight="700">WEB #1054</text>
+    <text x="16" y="60" fill="#1e293b" class="sans" font-size="11.8" font-weight="600">occ apply -f - &amp; --dry-run docs</text>
+    <text x="16" y="75.5" fill="#475569" class="sans" font-size="10.8">CLI reference, CI examples &amp; ~/.occ path</text>
+  </g>
+
+  <g transform="translate(376, 425)" filter="url(#softCard)">
+    <rect x="0" y="0" width="308" height="84" rx="13" fill="url(#yellowGrayActiveCard)" stroke="#eab308" stroke-width="1.3" />
+    <rect x="0" y="12" width="4.5" height="60" rx="2.2" fill="#ca8a04" />
+    <g transform="translate(16, 14) scale(0.088)">
+      <circle cx="128" cy="128" r="110" fill="none" stroke="#eb4e27" stroke-width="24" />
+      <path d="M 48 134 L 94 134 L 116 66 L 146 186 L 168 134 L 210 134" fill="none" stroke="#eb4e27" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <text x="46" y="29" fill="#0f172a" class="sans" font-size="14.2" font-weight="700">WSO2 Oxygen UI</text>
+    <rect x="224" y="13" width="70" height="20" rx="5" fill="#fef9c3" stroke="#ca8a04" stroke-width="0.9" />
+    <text x="259" y="27" text-anchor="middle" fill="#422006" class="mono" font-size="10.5" font-weight="700">PR #704</text>
+    <text x="16" y="57" fill="#1e293b" class="sans" font-size="12" font-weight="600">AIAssistant &amp; Copilot Suite</text>
+    <text x="16" y="73.5" fill="#475569" class="sans" font-size="11">WCAG 2.1 AA · Vitest · Storybook</text>
+  </g>
+
+  <g transform="translate(700, 425)" filter="url(#softCard)">
+    <rect x="0" y="0" width="308" height="84" rx="13" fill="url(#yellowGrayActiveCard)" stroke="#eab308" stroke-width="1.3" />
+    <rect x="0" y="12" width="4.5" height="60" rx="2.2" fill="#ca8a04" />
+    <g transform="translate(16, 14) scale(0.088)">
+      <circle cx="128" cy="128" r="110" fill="none" stroke="#eb4e27" stroke-width="24" />
+      <path d="M 48 134 L 94 134 L 116 66 L 146 186 L 168 134 L 210 134" fill="none" stroke="#eb4e27" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <text x="46" y="29" fill="#0f172a" class="sans" font-size="14.2" font-weight="700">WSO2 APIM Apps</text>
+    <rect x="218" y="13" width="76" height="20" rx="5" fill="#fef9c3" stroke="#ca8a04" stroke-width="0.9" />
+    <text x="256" y="27" text-anchor="middle" fill="#422006" class="mono" font-size="10.5" font-weight="700">PR #1437</text>
+    <text x="16" y="57" fill="#1e293b" class="sans" font-size="12" font-weight="600">Dynamic Scope Pagination</text>
+    <text x="16" y="73.5" fill="#475569" class="sans" font-size="11">Null-Safety &amp; Jest Test Suites</text>
+  </g>
+
+  
+  <g transform="translate(52, 519)" filter="url(#softCard)">
+    <rect x="0" y="0" width="308" height="82" rx="13" fill="url(#yellowGrayActiveCard)" stroke="#eab308" stroke-width="1.3" />
+    <rect x="0" y="12" width="4.5" height="58" rx="2.2" fill="#ca8a04" />
+    <g transform="translate(16, 13) scale(0.088)">
+      <circle cx="128" cy="128" r="110" fill="none" stroke="#eb4e27" stroke-width="24" />
+      <path d="M 48 134 L 94 134 L 116 66 L 146 186 L 168 134 L 210 134" fill="none" stroke="#eb4e27" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <text x="46" y="28" fill="#0f172a" class="sans" font-size="14.2" font-weight="700">WSO2 Docs-IS</text>
+    <rect x="204" y="12.5" width="90" height="20" rx="5" fill="#fef9c3" stroke="#ca8a04" stroke-width="0.9" />
+    <text x="249" y="26.5" text-anchor="middle" fill="#422006" class="mono" font-size="10" font-weight="700">#6442–#6446</text>
+    <text x="16" y="55" fill="#1e293b" class="sans" font-size="12" font-weight="600">5 Multi-Release PRs</text>
+    <text x="16" y="71.5" fill="#475569" class="sans" font-size="11">Sentence-Case · master &amp; 6.1–5.11</text>
+  </g>
+
+  <g transform="translate(376, 519)" filter="url(#softCard)">
+    <rect x="0" y="0" width="308" height="82" rx="13" fill="url(#yellowGrayActiveCard)" stroke="#eab308" stroke-width="1.3" />
+    <rect x="0" y="12" width="4.5" height="58" rx="2.2" fill="#ca8a04" />
+    <g transform="translate(16, 13) scale(0.35)">
+      <rect x="2" y="2" width="60" height="60" rx="14" fill="#20B2AA" />
+      <path d="M22 14 L22 50 M22 22 L42 14 L32 30 L44 42 L22 50" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+      <circle cx="43" cy="14" r="3.2" fill="#FFFFFF" />
+    </g>
+    <text x="46" y="28" fill="#0f172a" class="sans" font-size="14.2" font-weight="700">Ballerina Docs</text>
+    <rect x="212" y="12.5" width="82" height="20" rx="5" fill="#fef9c3" stroke="#ca8a04" stroke-width="0.9" />
+    <text x="253" y="26.5" text-anchor="middle" fill="#422006" class="mono" font-size="10.2" font-weight="700">PR #10487</text>
+    <text x="16" y="55" fill="#1e293b" class="sans" font-size="12" font-weight="600">Official Platform Guides</text>
+    <text x="16" y="71.5" fill="#475569" class="sans" font-size="11">Resources &amp; Contributor Templates</text>
+  </g>
+
+  <g transform="translate(700, 519)" filter="url(#softCard)">
+    <rect x="0" y="0" width="308" height="82" rx="13" fill="url(#yellowGrayActiveCard)" stroke="#eab308" stroke-width="1.3" />
+    <rect x="0" y="12" width="4.5" height="58" rx="2.2" fill="#ca8a04" />
+    <g transform="translate(15, 13) scale(0.082)">
+      <path d="M128 8 C123.6 8 120 11.6 120 16 L120 100 L102 100 C97.6 100 94 103.6 94 108 C94 112.4 97.6 116 102 116 L120 116 L120 220 L136 220 L136 164 L179 112.5 C182.8 108 179.6 100 173.5 100 L136 100 L136 16 C136 11.6 132.4 8 128 8 Z M136 116 L158.5 116 L136 143 Z" fill="#002b6b" />
+      <path d="M14 196 L38 186 C58 178 78 192 98 192 C104 192 108 191 112 189.5 L112 206.5 C107.5 208 102.5 208.5 97.5 208.5 C77.5 208.5 57.5 194.5 37.5 202.5 L21 209.5 Z" fill="#0088ff" />
+      <path d="M242 196 L218 186 C198 178 178 192 158 192 C152 192 148 191 144 189.5 L144 206.5 C148.5 208 153.5 208.5 158.5 208.5 C178.5 208.5 198.5 194.5 218.5 202.5 L235 209.5 Z" fill="#0088ff" />
+      <path d="M56 232 C60 228 66 228 70 231 C90 245 110 245 128 242 C146 245 166 245 186 231 C190 228 196 228 200 232 C203 236 202 242 197 245 C173 261 149 261 128 258 C107 261 83 261 59 245 C54 242 53 236 56 232 Z" fill="#0088ff" />
+    </g>
+    <text x="43" y="27" fill="#0f172a" class="sans" font-size="12.5" font-weight="700">OpenRiti Go AuthZ</text>
+    <text x="43" y="42" fill="#64748b" class="mono" font-size="9.5">(formerly OpenChoreo)</text>
+    <rect x="214" y="13" width="80" height="20" rx="5" fill="#fef9c3" stroke="#ca8a04" stroke-width="0.9" />
+    <text x="254" y="27" text-anchor="middle" fill="#422006" class="mono" font-size="10.2" font-weight="700">PR #5509</text>
+    <text x="16" y="60" fill="#1e293b" class="sans" font-size="11.8" font-weight="600">resource.name condition evaluation</text>
+    <text x="16" y="75.5" fill="#475569" class="sans" font-size="10.8">Fine-grained secret authorization policies</text>
   </g>
 </svg>
