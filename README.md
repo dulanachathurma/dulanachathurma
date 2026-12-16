@@ -107,8 +107,8 @@
 <tbody>
 <tr>
 <td rowspan="2" valign="top">
-<img src="assets/logo-openchoreo-BqAQcsSE.png" height="20" align="absmiddle" alt="OpenChoreo Logo"/> &nbsp;<b>CNCF OpenChoreo</b><br>
-<sub><code>occ</code> CLI, API &amp; AuthZ (Go)</sub>
+<img src="assets/logo-openchoreo-BqAQcsSE.png" height="20" align="absmiddle" alt="OpenRiti / OpenChoreo Logo"/> &nbsp;<b>CNCF OpenRiti</b><br>
+<sub>(formerly OpenChoreo) • <code>occ</code> CLI &amp; API (Go)</sub>
 </td>
 <td align="center">
 <a href="https://github.com/openchoreo/openchoreo/pull/5430">
@@ -155,10 +155,18 @@
 </thead>
 <tbody>
 <tr>
-<td valign="top">
-<img src="assets/logo-openchoreo-BqAQcsSE.png" height="20" align="absmiddle" alt="OpenChoreo Logo"/> &nbsp;<b>CNCF OpenChoreo</b><br>
-<sub>AuthZ Policies (Go)</sub>
+<td rowspan="2" valign="top">
+<img src="assets/logo-openchoreo-BqAQcsSE.png" height="20" align="absmiddle" alt="OpenRiti / OpenChoreo Logo"/> &nbsp;<b>CNCF OpenRiti</b><br>
+<sub>(formerly OpenChoreo) • Docs &amp; AuthZ</sub>
 </td>
+<td align="center">
+<a href="https://github.com/openriti-platform/website/pull/1054">
+<img src="https://img.shields.io/badge/website_%231054-UPSTREAM-0284C7?style=flat-square&logo=github&logoColor=white" alt="website PR #1054 Upstream"/>
+</a>
+</td>
+<td>Documented <code>occ apply -f -</code> (<code>stdin</code>) &amp; <code>--dry-run</code> CLI/CI workflows and updated <code>~/.occ/config.yaml</code> references (for <a href="https://github.com/openchoreo/openchoreo/pull/5430">#5430</a>).</td>
+</tr>
+<tr>
 <td align="center">
 <a href="https://github.com/openchoreo/openchoreo/pull/5509">
 <img src="https://img.shields.io/badge/PR_%235509-UPSTREAM-0284C7?style=flat-square&logo=github&logoColor=white" alt="PR #5509 Upstream"/>
