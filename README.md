@@ -7,7 +7,7 @@
 
 <br>
 
-<!-- ⌨️ AUTO-TYPING TITLE -->
+<!-- ⌨️ AUTO-TYPINGs TITLE -->
 <div align="center">
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF0000&center=true&vcenter=true&width=700&lines=AI-Integrated+Full-Stack+%26+UI%2FUX+Developer;React+%E2%80%A2+Node+%E2%80%A2+Python+%7C+AI%2FML;Mobile+App+%26+Cloud-Native+Builder;BSc+(Hons)+SE+Undergraduate+%40+UoK" alt="Typing Title"/></a>
 </div>
