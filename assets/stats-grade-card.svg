@@ -43,7 +43,7 @@
     <g transform="translate(0, 25)">
       <path d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z" fill="#ff9800" transform="translate(0, -11) scale(0.95)"/>
       <text x="24" y="0" class="label">Total Commits (1Y):</text>
-      <text x="242" y="0" class="val">2,258</text>
+      <text x="242" y="0" class="val">2,260</text>
     </g>
 
     <!-- Row 3: PRs -->
@@ -79,11 +79,11 @@
   <g transform="translate(432, 118)">
     <circle cx="0" cy="0" r="44" fill="none" stroke="#2c2c2c" stroke-width="8"/>
     <circle cx="0" cy="0" r="44" fill="none" stroke="url(#ringGrad)" stroke-width="8" stroke-linecap="round"
-            stroke-dasharray="276.46" stroke-dashoffset="0.00" transform="rotate(-90)"/>
+            stroke-dasharray="276.46" stroke-dashoffset="0.28" transform="rotate(-90)"/>
     <text x="0" y="6" text-anchor="middle" class="grade">A+</text>
-    <text x="0" y="25" text-anchor="middle" fill="#ffb74d" font-family="monospace" font-size="10.5" font-weight="700">100.0/100</text>
+    <text x="0" y="25" text-anchor="middle" fill="#ffb74d" font-family="monospace" font-size="10.5" font-weight="700">99.9/100</text>
   </g>
 
   <!-- Footer -->
-  <text x="24" y="211" class="sub">Total Contributions (1Y): 2,390  •  Updated 2026-12-21 23:54 UTC (GRAPHQL)</text>
+  <text x="24" y="211" class="sub">Total Contributions (1Y): 2,392  •  Updated 2026-12-22 04:48 UTC (GRAPHQL)</text>
 </svg>
