@@ -155,10 +155,19 @@
 </thead>
 <tbody>
 <tr>
-<td rowspan="2" valign="top">
+<td rowspan="3" valign="top">
 <img src="assets/logo-openchoreo-BqAQcsSE.png" height="20" align="absmiddle" alt="OpenRiti / OpenChoreo Logo"/> &nbsp;<b>CNCF OpenRiti</b><br>
-<sub>(formerly OpenChoreo) • Docs &amp; AuthZ</sub>
+<sub>(formerly OpenChoreo) • API, Docs &amp; AuthZ</sub>
 </td>
+<td align="center">
+<a href="https://github.com/openriti-platform/openriti/pull/5994">
+<img src="https://img.shields.io/badge/PR_%235994-AUTO--MERGE-16A34A?style=flat-square&logo=github&logoColor=white" alt="PR #5994 Auto-Merge"/>
+</a><br>
+<sub><code>ab8e223</code> • <code>44aaade</code></sub>
+</td>
+<td>Fixed pagination cursor validation in Go API (<code>*services.ValidationError</code> → HTTP 400, negative skip guard) &amp; workflow-plane handler mappings with 100% patch coverage.</td>
+</tr>
+<tr>
 <td align="center">
 <a href="https://github.com/openriti-platform/website/pull/1054">
 <img src="https://img.shields.io/badge/website_%231054-UPSTREAM-0284C7?style=flat-square&logo=github&logoColor=white" alt="website PR #1054 Upstream"/>
