@@ -71,7 +71,7 @@
     <g transform="translate(0, 125)">
       <path d="M8 0a8 8 0 110 16A8 8 0 018 0zm.5 4.75a.75.75 0 00-1.5 0v3.5a.75.75 0 00.471.696l2.5 1a.75.75 0 00.557-1.392L8.5 7.742V4.75z" fill="#ff9800" transform="translate(0, -11) scale(0.95)"/>
       <text x="24" y="0" class="label">Active Days (30d):</text>
-      <text x="242" y="0" class="val">29 / 30</text>
+      <text x="242" y="0" class="val">28 / 30</text>
     </g>
   </g>
 
@@ -79,11 +79,11 @@
   <g transform="translate(432, 118)">
     <circle cx="0" cy="0" r="44" fill="none" stroke="#2c2c2c" stroke-width="8"/>
     <circle cx="0" cy="0" r="44" fill="none" stroke="url(#ringGrad)" stroke-width="8" stroke-linecap="round"
-            stroke-dasharray="276.46" stroke-dashoffset="0.00" transform="rotate(-90)"/>
+            stroke-dasharray="276.46" stroke-dashoffset="0.83" transform="rotate(-90)"/>
     <text x="0" y="6" text-anchor="middle" class="grade">A+</text>
-    <text x="0" y="25" text-anchor="middle" fill="#ffb74d" font-family="monospace" font-size="10.5" font-weight="700">100.0/100</text>
+    <text x="0" y="25" text-anchor="middle" fill="#ffb74d" font-family="monospace" font-size="10.5" font-weight="700">99.7/100</text>
   </g>
 
   <!-- Footer -->
-  <text x="24" y="211" class="sub">Total Contributions (1Y): 2,397  •  Updated 2026-12-23 22:24 UTC (GRAPHQL)</text>
+  <text x="24" y="211" class="sub">Total Contributions (1Y): 2,397  •  Updated 2026-12-24 04:01 UTC (GRAPHQL)</text>
 </svg>
